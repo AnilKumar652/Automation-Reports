@@ -1,0 +1,25 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22816988]
+Title: Verify new person can be created successfully for Training module
+────────────────────────────────────────────────────────
+[2026-12-05T09:06:09.102Z] [INFO] [W1] [C22816988] [Admin] → Open Create Person form
+[2026-12-05T09:06:11.947Z] [INFO] [W1] [C22816988] [Admin] ✓ Open Create Person form (2845ms)
+[2026-12-05T09:06:11.948Z] [INFO] [W1] [C22816988] [Admin] → Is Create Person Form Open
+[2026-12-05T09:06:11.966Z] [INFO] [W1] [C22816988] [Admin] ✓ Is Create Person Form Open (18ms)
+[2026-12-05T09:06:11.969Z] [INFO] [W1] [C22816988] [Admin] → Fill person form for "Pedro Langworth"
+[2026-12-05T09:06:15.595Z] [INFO] [W1] [C22816988] [Admin] ✓ Fill person form for "Pedro Langworth" (3626ms)
+[2026-12-05T09:06:15.595Z] [INFO] [W1] [C22816988] [Admin] → Is Person System User Active
+[2026-12-05T09:06:15.603Z] [INFO] [W1] [C22816988] [Admin] ✓ Is Person System User Active (8ms)
+[2026-12-05T09:06:15.605Z] [INFO] [W1] [C22816988] [Admin] → Submit Create Person form
+[2026-12-05T09:06:17.681Z] [INFO] [W1] [C22816988] [Admin] ✓ Submit Create Person form (2076ms)
+[2026-12-05T09:06:17.682Z] [INFO] [W1] [C22816988] [Admin] → Person Created Success Message
+[2026-12-05T09:06:17.709Z] [INFO] [W1] [C22816988] [Admin] ✓ Person Created Success Message (27ms)
+[2026-12-05T09:06:17.711Z] [INFO] [W1] [C22816988] [Admin] → Open Personnel List page
+[2026-12-05T09:06:18.848Z] [INFO] [W1] [C22816988] [Admin] ✓ Open Personnel List page (1137ms)
+[2026-12-05T09:06:18.849Z] [INFO] [W1] [C22816988] [Admin] → Search personnel list for "Pedro Langworth"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22816988]
+Status: FAILED
+Duration: 40513ms
+[2026-12-05T09:06:49.498Z] [ERROR] [W1] [C22816988] [object Object]
+────────────────────────────────────────────────────────

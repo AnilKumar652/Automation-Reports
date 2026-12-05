@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22670979]
+Title: Verify Download CSV option is available on My Credentials grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:58:48.370Z] [INFO] [W0] [C22670979] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22670979]
+Status: FAILED
+Duration: 60558ms
+[2026-12-05T08:59:48.695Z] [ERROR] [W0] [C22670979] [object Object]
+────────────────────────────────────────────────────────

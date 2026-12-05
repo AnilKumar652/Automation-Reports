@@ -1,0 +1,34 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:11:22.923Z] [INFO] [W1] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-05T09:11:27.453Z] [INFO] [W1] [C21852435] [Admin] ✓ Open Training Setup Categories page (4530ms)
+[2026-12-05T09:11:27.454Z] [INFO] [W1] [C21852435] [Admin] → Create category "Frozen Tools"
+[2026-12-05T09:11:28.033Z] [INFO] [W1] [C21852435] [Admin] ✓ Create category "Frozen Tools" (579ms)
+[2026-12-05T09:11:28.034Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:11:28.231Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (197ms)
+[2026-12-05T09:11:28.231Z] [INFO] [W1] [C21852435] [Admin] → Search categories by name "Frozen Tools" (exact match)
+[2026-12-05T09:11:28.978Z] [INFO] [W1] [C21852435] [Admin] ✓ Search categories by name "Frozen Tools" (exact match) (747ms)
+[2026-12-05T09:11:28.978Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:11:29.004Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (26ms)
+[2026-12-05T09:11:29.005Z] [INFO] [W1] [C21852435] [Admin] → Visible Category Names
+[2026-12-05T09:11:29.043Z] [INFO] [W1] [C21852435] [Admin] ✓ Visible Category Names (38ms)
+[2026-12-05T09:11:29.047Z] [INFO] [W1] [C21852435] [Admin] → Change category Is Active filter to "No"
+[2026-12-05T09:11:29.857Z] [INFO] [W1] [C21852435] [Admin] ✓ Change category Is Active filter to "No" (810ms)
+[2026-12-05T09:11:29.857Z] [INFO] [W1] [C21852435] [Admin] → Read the applied Is Active filter value from the filter tag
+[2026-12-05T09:11:30.044Z] [INFO] [W1] [C21852435] [Admin] ✓ Read the applied Is Active filter value from the filter tag (187ms)
+[2026-12-05T09:11:30.045Z] [INFO] [W1] [C21852435] [Admin] → Clear category filters and restore the default grid
+[2026-12-05T09:11:30.198Z] [INFO] [W1] [C21852435] [Admin] ✓ Clear category filters and restore the default grid (153ms)
+[2026-12-05T09:11:30.199Z] [INFO] [W1] [C21852435] [Admin] → Open category filters panel
+[2026-12-05T09:11:30.581Z] [INFO] [W1] [C21852435] [Admin] ✓ Open category filters panel (382ms)
+[2026-12-05T09:11:30.581Z] [INFO] [W1] [C21852435] [Admin] → Category Search Field Value
+[2026-12-05T09:11:30.733Z] [INFO] [W1] [C21852435] [Admin] ✓ Category Search Field Value (152ms)
+[2026-12-05T09:11:30.733Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:11:30.818Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (85ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852435]
+Status: PASSED
+Duration: 8142ms
+────────────────────────────────────────────────────────

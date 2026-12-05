@@ -1,0 +1,16 @@
+[2026-12-05T08:27:21.346Z] [ERROR] [W1] [C45539] [Admin] ✗ Wait until Asset management setup list row for "Calhoun County Unit" is visible (60027ms)
+[2026-12-05T08:27:21.346Z] [ERROR] [W1] [C45539] Locator: role=cell[name="Calhoun County Unit"i]
+[2026-12-05T08:27:21.346Z] [ERROR] [W1] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Calhoun County Unit"i]') to be visible
+
+[2026-12-05T08:27:21.346Z] [ERROR] [W1] [C45539] [Admin] ✗ Save equipment group "Calhoun County Unit" (60099ms)
+[2026-12-05T08:27:21.346Z] [ERROR] [W1] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Calhoun County Unit"i]') to be visible
+
+[2026-12-05T08:27:21.348Z] [ERROR] [W1] [C45539] [Admin] ✗ Create equipment group "Calhoun County Unit" (60644ms)
+[2026-12-05T08:27:21.348Z] [ERROR] [W1] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Calhoun County Unit"i]') to be visible
+

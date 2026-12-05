@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:19:23.726Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2026-12-05T08:19:28.821Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (5095ms)
+[2026-12-05T08:19:28.822Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2026-12-05T08:19:28.929Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (107ms)
+[2026-12-05T08:19:28.955Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2026-12-05T08:19:30.725Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (1770ms)
+[2026-12-05T08:19:30.726Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Sports"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 68986ms
+[2026-12-05T08:20:32.446Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

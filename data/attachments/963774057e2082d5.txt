@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58113]
+Title: Verify second edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:40:27.670Z] [INFO] [W0] [C58113] [Admin] → Prepare and assign credential "solutions Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58113]
+Status: FAILED
+Duration: 36567ms
+[2026-12-05T08:41:04.009Z] [ERROR] [W0] [C58113] [object Object]
+────────────────────────────────────────────────────────

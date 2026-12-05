@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C54657]
+Title: Verify bulk delete removes multiple unused credentials
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:36:57.108Z] [INFO] [W1] [C54657] [Admin] → Open Agency Credentials page
+[2026-12-05T08:36:59.764Z] [INFO] [W1] [C54657] [Admin] ✓ Open Agency Credentials page (2656ms)
+[2026-12-05T08:36:59.764Z] [INFO] [W1] [C54657] [Admin] → Verify Agency Credentials page is ready
+[2026-12-05T08:36:59.787Z] [INFO] [W1] [C54657] [Admin] ✓ Agency Credentials page is ready (23ms)
+[2026-12-05T08:36:59.790Z] [INFO] [W1] [C54657] [Admin] → Create agency credential "Lueilwitz Group-1"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C54657]
+Status: FAILED
+Duration: 16866ms
+[2026-12-05T08:37:13.549Z] [ERROR] [W1] [C54657] [object Object]
+────────────────────────────────────────────────────────

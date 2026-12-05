@@ -1,0 +1,16 @@
+[2026-12-05T08:24:40.313Z] [ERROR] [W1] [C22779515] [Admin] ✗ Wait until Asset management setup list row for "Staffordshire Unit" is visible (60026ms)
+[2026-12-05T08:24:40.314Z] [ERROR] [W1] [C22779515] Locator: role=cell[name="Staffordshire Unit"i]
+[2026-12-05T08:24:40.314Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Staffordshire Unit"i]') to be visible
+
+[2026-12-05T08:24:40.314Z] [ERROR] [W1] [C22779515] [Admin] ✗ Save apparatus group "Staffordshire Unit" (60150ms)
+[2026-12-05T08:24:40.314Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Staffordshire Unit"i]') to be visible
+
+[2026-12-05T08:24:40.314Z] [ERROR] [W1] [C22779515] [Admin] ✗ Create apparatus group "Staffordshire Unit" (62127ms)
+[2026-12-05T08:24:40.318Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Staffordshire Unit"i]') to be visible
+

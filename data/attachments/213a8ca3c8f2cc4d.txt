@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22670981]
+Title: Verify empty state displays when no credentials match selected status tab
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:01:04.671Z] [INFO] [W0] [C22670981] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22670981]
+Status: FAILED
+Duration: 60575ms
+[2026-12-05T09:02:05.037Z] [ERROR] [W0] [C22670981] [object Object]
+────────────────────────────────────────────────────────

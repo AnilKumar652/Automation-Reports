@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58129]
+Title: Verify personnel removal from Admin Users reflects in Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:42:00.225Z] [INFO] [W1] [C58129] [Admin] → Prepare and assign credential "synergies Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58129]
+Status: FAILED
+Duration: 32049ms
+[2026-12-05T08:42:32.188Z] [ERROR] [W1] [C58129] [object Object]
+────────────────────────────────────────────────────────

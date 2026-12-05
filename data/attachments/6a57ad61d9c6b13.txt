@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45059]
+Title: Create/Edit Station Groups
+────────────────────────────────────────────────────────
+[2026-12-05T08:28:39.908Z] [INFO] [W0] [C45059] [Admin] → Open Asset Management Setup Location Groups page
+[2026-12-05T08:28:43.603Z] [INFO] [W0] [C45059] [Admin] ✓ Open Asset Management Setup Location Groups page (3695ms)
+[2026-12-05T08:28:43.604Z] [INFO] [W0] [C45059] [Admin] → Is Location Groups List Ready
+[2026-12-05T08:28:43.671Z] [INFO] [W0] [C45059] [Admin] ✓ Is Location Groups List Ready (67ms)
+[2026-12-05T08:28:43.678Z] [INFO] [W0] [C45059] [Admin] → Create location group "Tayside Unit"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45059]
+Status: FAILED
+Duration: 66432ms
+[2026-12-05T08:29:46.145Z] [ERROR] [W0] [C45059] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C52165]
+Title: Verify duplicate credential name validation on create
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:35:58.509Z] [INFO] [W1] [C52165] [Admin] → Open Agency Credentials page
+[2026-12-05T08:36:02.027Z] [INFO] [W1] [C52165] [Admin] ✓ Open Agency Credentials page (3518ms)
+[2026-12-05T08:36:02.027Z] [INFO] [W1] [C52165] [Admin] → Verify Agency Credentials page is ready
+[2026-12-05T08:36:02.050Z] [INFO] [W1] [C52165] [Admin] ✓ Agency Credentials page is ready (23ms)
+[2026-12-05T08:36:02.053Z] [INFO] [W1] [C52165] [Admin] → Create agency credential "architectures Certificate"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C52165]
+Status: FAILED
+Duration: 21680ms
+[2026-12-05T08:36:19.858Z] [ERROR] [W1] [C52165] [object Object]
+────────────────────────────────────────────────────────

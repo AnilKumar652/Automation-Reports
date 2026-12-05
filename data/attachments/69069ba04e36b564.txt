@@ -1,0 +1,21 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:09:31.824Z] [INFO] [W0] [C21852431] [Admin] → Open Training Setup Categories page
+[2026-12-05T09:09:34.063Z] [INFO] [W0] [C21852431] [Admin] ✓ Open Training Setup Categories page (2239ms)
+[2026-12-05T09:09:34.063Z] [INFO] [W0] [C21852431] [Admin] → Create category "Gorgeous Automotive"
+[2026-12-05T09:09:35.983Z] [INFO] [W0] [C21852431] [Admin] ✓ Create category "Gorgeous Automotive" (1920ms)
+[2026-12-05T09:09:35.983Z] [INFO] [W0] [C21852431] [Admin] → Search categories by name "Gorgeous Automotive" (exact match)
+[2026-12-05T09:09:36.956Z] [INFO] [W0] [C21852431] [Admin] ✓ Search categories by name "Gorgeous Automotive" (exact match) (973ms)
+[2026-12-05T09:09:36.956Z] [INFO] [W0] [C21852431] [Admin] → Edit Category
+[2026-12-05T09:09:37.522Z] [INFO] [W0] [C21852431] [Admin] ✓ Edit Category (566ms)
+[2026-12-05T09:09:37.523Z] [INFO] [W0] [C21852431] [Admin] → Search categories by name "Soft Clothing" (exact match)
+[2026-12-05T09:09:38.464Z] [INFO] [W0] [C21852431] [Admin] ✓ Search categories by name "Soft Clothing" (exact match) (941ms)
+[2026-12-05T09:09:38.464Z] [INFO] [W0] [C21852431] [Admin] → Category Row Visible
+[2026-12-05T09:09:38.470Z] [INFO] [W0] [C21852431] [Admin] ✓ Category Row Visible (6ms)
+[2026-12-05T09:09:38.471Z] [INFO] [W0] [C21852431] [Admin] → Open Edit Category Modal
+[2026-12-05T09:09:38.729Z] [INFO] [W0] [C21852431] [Admin] ✓ Open Edit Category Modal (258ms)
+[2026-12-05T09:09:38.729Z] [INFO] [W0] [C21852431] [Admin] → Category Modal Name Value
+[2026-12-05T09:09:38.747Z] [INFO] [W0] [C21852431] [Admin] ✓ Category Modal Name Value (18ms)

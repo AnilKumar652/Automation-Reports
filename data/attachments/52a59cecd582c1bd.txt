@@ -1,0 +1,16 @@
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] [Admin] ✗ Wait until Asset management setup list row for "Tyne and Wear Team" is visible (60005ms)
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] Locator: role=cell[name="Tyne and Wear Team"i]
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tyne and Wear Team"i]') to be visible
+
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] [Admin] ✗ Save equipment group "Tyne and Wear Team" (60305ms)
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tyne and Wear Team"i]') to be visible
+
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] [Admin] ✗ Create equipment group "Tyne and Wear Team" (62261ms)
+[2026-12-05T08:45:45.846Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tyne and Wear Team"i]') to be visible
+

@@ -1,0 +1,22 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:44:48.930Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2026-12-05T08:44:51.003Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (2073ms)
+[2026-12-05T08:44:51.006Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2026-12-05T08:44:51.056Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (50ms)
+[2026-12-05T08:44:51.061Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2026-12-05T08:44:53.224Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (2163ms)
+[2026-12-05T08:44:53.224Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2026-12-05T08:44:54.099Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (875ms)
+[2026-12-05T08:44:54.101Z] [INFO] [W0] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2026-12-05T08:44:55.051Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (950ms)
+[2026-12-05T08:44:55.058Z] [INFO] [W0] [C77675] [Admin] → Create fire station "North Caden Fire Station"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: FAILED
+Duration: 70091ms
+[2026-12-05T08:45:58.803Z] [ERROR] [W0] [C77675] [object Object]
+────────────────────────────────────────────────────────

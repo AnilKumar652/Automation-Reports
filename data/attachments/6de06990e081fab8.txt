@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:46:10.252Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2026-12-05T08:46:13.235Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (2983ms)
+[2026-12-05T08:46:13.235Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2026-12-05T08:46:13.342Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (107ms)
+[2026-12-05T08:46:13.345Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2026-12-05T08:46:19.108Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (5763ms)
+[2026-12-05T08:46:19.109Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2026-12-05T08:46:20.192Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (1083ms)
+[2026-12-05T08:46:20.193Z] [INFO] [W0] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2026-12-05T08:46:22.097Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (1904ms)
+[2026-12-05T08:46:22.098Z] [INFO] [W0] [C77675] [Admin] → Create fire station "East Orion Fire Station"
+[2026-12-05T08:46:26.213Z] [INFO] [W0] [C77675] [Admin] ✓ Create fire station "East Orion Fire Station" (4115ms)
+[2026-12-05T08:46:26.213Z] [INFO] [W0] [C77675] [Admin] → Search fire stations by name "East Orion Fire Station"
+[2026-12-05T08:46:29.973Z] [INFO] [W0] [C77675] [Admin] ✓ Search fire stations by name "East Orion Fire Station" (3760ms)
+[2026-12-05T08:46:29.974Z] [INFO] [W0] [C77675] [Admin] → Fire Station Row Visible
+[2026-12-05T08:46:30.032Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Row Visible (58ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: PASSED
+Duration: 20026ms
+────────────────────────────────────────────────────────

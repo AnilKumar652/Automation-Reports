@@ -1,0 +1,5 @@
+[2026-12-05T08:34:58.382Z] [ERROR] [W0] [C52161] [Admin] ✗ Search personnel list for "Ravi Last" (32741ms)
+[2026-12-05T08:34:58.382Z] [ERROR] [W0] [C52161] locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /(?=.*Ravi)(?=.*Last).*/i }).first() to be visible
+

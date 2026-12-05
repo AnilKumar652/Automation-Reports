@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58112]
+Title: Verify first edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:39:14.030Z] [INFO] [W1] [C58112] [Admin] → Prepare and assign credential "content Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58112]
+Status: FAILED
+Duration: 33481ms
+[2026-12-05T08:39:47.356Z] [ERROR] [W1] [C58112] [object Object]
+────────────────────────────────────────────────────────

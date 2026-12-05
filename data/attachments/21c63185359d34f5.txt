@@ -1,0 +1,16 @@
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] [Admin] ✗ Wait until Asset management setup list row for "County Tyrone Unit" is visible (60005ms)
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] Locator: role=cell[name="County Tyrone Unit"i]
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Tyrone Unit"i]') to be visible
+
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] [Admin] ✗ Save apparatus group "County Tyrone Unit" (60213ms)
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Tyrone Unit"i]') to be visible
+
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] [Admin] ✗ Create apparatus group "County Tyrone Unit" (60506ms)
+[2026-12-05T08:23:19.759Z] [ERROR] [W1] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Tyrone Unit"i]') to be visible
+

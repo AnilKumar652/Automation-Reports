@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22682824]
+Title: Verify User can submit Upload External Credential with valid required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:05:29.737Z] [INFO] [W1] [C22682824] [Admin] → Open Agency Credentials page
+[2026-12-05T09:05:34.011Z] [INFO] [W1] [C22682824] [Admin] ✓ Open Agency Credentials page (4274ms)
+[2026-12-05T09:05:34.012Z] [INFO] [W1] [C22682824] [Admin] → Verify Agency Credentials page is ready
+[2026-12-05T09:05:38.594Z] [INFO] [W1] [C22682824] [Admin] ✓ Agency Credentials page is ready (4582ms)
+[2026-12-05T09:05:38.601Z] [INFO] [W1] [C22682824] [Admin] → Create agency credential "systems Credential"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22682824]
+Status: FAILED
+Duration: 23351ms
+[2026-12-05T09:05:52.447Z] [ERROR] [W1] [C22682824] [object Object]
+────────────────────────────────────────────────────────

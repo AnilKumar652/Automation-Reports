@@ -1,0 +1,16 @@
+[2026-12-05T08:29:46.059Z] [ERROR] [W0] [C45059] [Admin] ✗ Wait until Asset management setup list row for "Tayside Unit" is visible (60034ms)
+[2026-12-05T08:29:46.059Z] [ERROR] [W0] [C45059] Locator: role=cell[name="Tayside Unit"i]
+[2026-12-05T08:29:46.059Z] [ERROR] [W0] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tayside Unit"i]') to be visible
+
+[2026-12-05T08:29:46.059Z] [ERROR] [W0] [C45059] [Admin] ✗ Save location group "Tayside Unit" (60171ms)
+[2026-12-05T08:29:46.060Z] [ERROR] [W0] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tayside Unit"i]') to be visible
+
+[2026-12-05T08:29:46.060Z] [ERROR] [W0] [C45059] [Admin] ✗ Create location group "Tayside Unit" (62382ms)
+[2026-12-05T08:29:46.060Z] [ERROR] [W0] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Tayside Unit"i]') to be visible
+

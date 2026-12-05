@@ -1,0 +1,11 @@
+[2026-12-05T09:08:44.047Z] [ERROR] [W1] [C2796236] [Admin] ✗ Wait until Scheduling setup list row for "North Yorkshire Team" is visible (60001ms)
+[2026-12-05T09:08:44.047Z] [ERROR] [W1] [C2796236] Locator: role=cell[name="North Yorkshire Team"i]
+[2026-12-05T09:08:44.047Z] [ERROR] [W1] [C2796236] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="North Yorkshire Team"i]') to be visible
+
+[2026-12-05T09:08:44.047Z] [ERROR] [W1] [C2796236] [Admin] ✗ Save group "North Yorkshire Team" (60078ms)
+[2026-12-05T09:08:44.047Z] [ERROR] [W1] [C2796236] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="North Yorkshire Team"i]') to be visible
+

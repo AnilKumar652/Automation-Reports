@@ -1,0 +1,24 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C2796236]
+Title: Create Group with toggle "show on shift board" ON
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:07:40.584Z] [INFO] [W1] [C2796236] [Admin] → Open Scheduling Setup Groups page
+[2026-12-05T09:07:42.715Z] [INFO] [W1] [C2796236] [Admin] ✓ Open Scheduling Setup Groups page (2131ms)
+[2026-12-05T09:07:42.715Z] [INFO] [W1] [C2796236] [Admin] → Is Groups Page Ready
+[2026-12-05T09:07:42.752Z] [INFO] [W1] [C2796236] [Admin] ✓ Is Groups Page Ready (37ms)
+[2026-12-05T09:07:42.757Z] [INFO] [W1] [C2796236] [Admin] → Open create group form
+[2026-12-05T09:07:43.815Z] [INFO] [W1] [C2796236] [Admin] ✓ Open create group form (1058ms)
+[2026-12-05T09:07:43.816Z] [INFO] [W1] [C2796236] [Admin] → Fill group form for "North Yorkshire Team"
+[2026-12-05T09:07:43.942Z] [INFO] [W1] [C2796236] [Admin] ✓ Fill group form for "North Yorkshire Team" (126ms)
+[2026-12-05T09:07:43.943Z] [INFO] [W1] [C2796236] [Admin] → Group Show On Shift Board Toggle State
+[2026-12-05T09:07:43.959Z] [INFO] [W1] [C2796236] [Admin] ✓ Group Show On Shift Board Toggle State (16ms)
+[2026-12-05T09:07:43.960Z] [INFO] [W1] [C2796236] [Admin] → Ensure group show on shift board toggle is on
+[2026-12-05T09:07:43.969Z] [INFO] [W1] [C2796236] [Admin] ✓ Ensure group show on shift board toggle is on (9ms)
+[2026-12-05T09:07:43.969Z] [INFO] [W1] [C2796236] [Admin] → Save group "North Yorkshire Team"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C2796236]
+Status: FAILED
+Duration: 63686ms
+[2026-12-05T09:08:44.083Z] [ERROR] [W1] [C2796236] [object Object]
+────────────────────────────────────────────────────────

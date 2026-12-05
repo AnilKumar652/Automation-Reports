@@ -1,0 +1,11 @@
+[2026-12-05T09:09:58.701Z] [ERROR] [W1] [C2796236] [Admin] ✗ Wait until Scheduling setup list row for "Pike County Group" is visible (60024ms)
+[2026-12-05T09:09:58.701Z] [ERROR] [W1] [C2796236] Locator: role=cell[name="Pike County Group"i]
+[2026-12-05T09:09:58.701Z] [ERROR] [W1] [C2796236] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Pike County Group"i]') to be visible
+
+[2026-12-05T09:09:58.701Z] [ERROR] [W1] [C2796236] [Admin] ✗ Save group "Pike County Group" (61436ms)
+[2026-12-05T09:09:58.701Z] [ERROR] [W1] [C2796236] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Pike County Group"i]') to be visible
+

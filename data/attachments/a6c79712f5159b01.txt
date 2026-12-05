@@ -1,0 +1,11 @@
+[2026-12-05T08:22:02.689Z] [ERROR] [W1] [C5877542] [Admin] ✗ Wait until Organization row for "Engineer" is visible (60080ms)
+[2026-12-05T08:22:02.689Z] [ERROR] [W1] [C5877542] Locator: role=gridcell[name="Engineer"i]
+[2026-12-05T08:22:02.689Z] [ERROR] [W1] [C5877542] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Engineer"i]') to be visible
+
+[2026-12-05T08:22:02.689Z] [ERROR] [W1] [C5877542] [Admin] ✗ Add organization rank "Engineer" (60999ms)
+[2026-12-05T08:22:02.689Z] [ERROR] [W1] [C5877542] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Engineer"i]') to be visible
+

@@ -1,0 +1,24 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C2796236]
+Title: Create Group with toggle "show on shift board" ON
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:08:51.496Z] [INFO] [W1] [C2796236] [Admin] → Open Scheduling Setup Groups page
+[2026-12-05T09:08:54.615Z] [INFO] [W1] [C2796236] [Admin] ✓ Open Scheduling Setup Groups page (3119ms)
+[2026-12-05T09:08:54.616Z] [INFO] [W1] [C2796236] [Admin] → Is Groups Page Ready
+[2026-12-05T09:08:54.699Z] [INFO] [W1] [C2796236] [Admin] ✓ Is Groups Page Ready (83ms)
+[2026-12-05T09:08:54.702Z] [INFO] [W1] [C2796236] [Admin] → Open create group form
+[2026-12-05T09:08:57.031Z] [INFO] [W1] [C2796236] [Admin] ✓ Open create group form (2329ms)
+[2026-12-05T09:08:57.031Z] [INFO] [W1] [C2796236] [Admin] → Fill group form for "Pike County Group"
+[2026-12-05T09:08:57.162Z] [INFO] [W1] [C2796236] [Admin] ✓ Fill group form for "Pike County Group" (131ms)
+[2026-12-05T09:08:57.162Z] [INFO] [W1] [C2796236] [Admin] → Group Show On Shift Board Toggle State
+[2026-12-05T09:08:57.221Z] [INFO] [W1] [C2796236] [Admin] ✓ Group Show On Shift Board Toggle State (59ms)
+[2026-12-05T09:08:57.222Z] [INFO] [W1] [C2796236] [Admin] → Ensure group show on shift board toggle is on
+[2026-12-05T09:08:57.265Z] [INFO] [W1] [C2796236] [Admin] ✓ Ensure group show on shift board toggle is on (43ms)
+[2026-12-05T09:08:57.265Z] [INFO] [W1] [C2796236] [Admin] → Save group "Pike County Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C2796236]
+Status: FAILED
+Duration: 67466ms
+[2026-12-05T09:09:58.805Z] [ERROR] [W1] [C2796236] [object Object]
+────────────────────────────────────────────────────────

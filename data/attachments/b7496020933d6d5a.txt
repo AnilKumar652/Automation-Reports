@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-05T08:24:55.391Z] [INFO] [W1] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-05T08:24:57.918Z] [INFO] [W1] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (2527ms)
+[2026-12-05T08:24:57.922Z] [INFO] [W1] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-05T08:24:57.934Z] [INFO] [W1] [C45539] [Admin] ✓ Is Equipment Groups List Ready (12ms)
+[2026-12-05T08:24:57.939Z] [INFO] [W1] [C45539] [Admin] → Create equipment group "Mid Glamorgan Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45539]
+Status: FAILED
+Duration: 64615ms
+[2026-12-05T08:25:59.824Z] [ERROR] [W1] [C45539] [object Object]
+────────────────────────────────────────────────────────

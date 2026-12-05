@@ -1,0 +1,11 @@
+[2026-12-05T09:09:01.637Z] [ERROR] [W0] [C22816991] [Admin] ✗ Wait until Add Activity Type link is visible within 60000ms (60068ms)
+[2026-12-05T09:09:01.637Z] [ERROR] [W0] [C22816991] Locator: role=link[name="Add Activity Type"i]
+[2026-12-05T09:09:01.637Z] [ERROR] [W0] [C22816991] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=link[name="Add Activity Type"i]') to be visible
+
+[2026-12-05T09:09:01.638Z] [ERROR] [W0] [C22816991] [Admin] ✗ Open Personnel Setup Activity Types page (62827ms)
+[2026-12-05T09:09:01.638Z] [ERROR] [W0] [C22816991] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=link[name="Add Activity Type"i]') to be visible
+

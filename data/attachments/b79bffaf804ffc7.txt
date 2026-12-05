@@ -1,0 +1,25 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22816988]
+Title: Verify new person can be created successfully for Training module
+────────────────────────────────────────────────────────
+[2026-12-05T09:06:51.410Z] [INFO] [W1] [C22816988] [Admin] → Open Create Person form
+[2026-12-05T09:06:57.039Z] [INFO] [W1] [C22816988] [Admin] ✓ Open Create Person form (5636ms)
+[2026-12-05T09:06:57.042Z] [INFO] [W1] [C22816988] [Admin] → Is Create Person Form Open
+[2026-12-05T09:06:57.055Z] [INFO] [W1] [C22816988] [Admin] ✓ Is Create Person Form Open (13ms)
+[2026-12-05T09:06:57.057Z] [INFO] [W1] [C22816988] [Admin] → Fill person form for "Ewald Cronin"
+[2026-12-05T09:07:02.253Z] [INFO] [W1] [C22816988] [Admin] ✓ Fill person form for "Ewald Cronin" (5196ms)
+[2026-12-05T09:07:02.253Z] [INFO] [W1] [C22816988] [Admin] → Is Person System User Active
+[2026-12-05T09:07:02.279Z] [INFO] [W1] [C22816988] [Admin] ✓ Is Person System User Active (26ms)
+[2026-12-05T09:07:02.280Z] [INFO] [W1] [C22816988] [Admin] → Submit Create Person form
+[2026-12-05T09:07:04.917Z] [INFO] [W1] [C22816988] [Admin] ✓ Submit Create Person form (2637ms)
+[2026-12-05T09:07:04.917Z] [INFO] [W1] [C22816988] [Admin] → Person Created Success Message
+[2026-12-05T09:07:04.989Z] [INFO] [W1] [C22816988] [Admin] ✓ Person Created Success Message (72ms)
+[2026-12-05T09:07:04.990Z] [INFO] [W1] [C22816988] [Admin] → Open Personnel List page
+[2026-12-05T09:07:07.691Z] [INFO] [W1] [C22816988] [Admin] ✓ Open Personnel List page (2701ms)
+[2026-12-05T09:07:07.691Z] [INFO] [W1] [C22816988] [Admin] → Search personnel list for "Ewald Cronin"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22816988]
+Status: FAILED
+Duration: 46838ms
+[2026-12-05T09:07:37.883Z] [ERROR] [W1] [C22816988] [object Object]
+────────────────────────────────────────────────────────

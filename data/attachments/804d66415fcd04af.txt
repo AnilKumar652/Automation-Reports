@@ -1,0 +1,16 @@
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] [Admin] ✗ Wait until Asset management setup list row for "Lincoln County Group" is visible (60025ms)
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] Locator: role=cell[name="Lincoln County Group"i]
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Lincoln County Group"i]') to be visible
+
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] [Admin] ✗ Save apparatus group "Lincoln County Group" (60206ms)
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Lincoln County Group"i]') to be visible
+
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] [Admin] ✗ Create apparatus group "Lincoln County Group" (60711ms)
+[2026-12-05T08:27:13.067Z] [ERROR] [W0] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Lincoln County Group"i]') to be visible
+

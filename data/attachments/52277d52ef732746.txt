@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22670974]
+Title: Verify column visibility can be managed on My Credentials grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:52:45.539Z] [INFO] [W1] [C22670974] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22670974]
+Status: FAILED
+Duration: 60569ms
+[2026-12-05T08:53:45.872Z] [ERROR] [W1] [C22670974] [object Object]
+────────────────────────────────────────────────────────

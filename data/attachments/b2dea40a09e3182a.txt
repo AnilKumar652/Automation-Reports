@@ -1,0 +1,11 @@
+[2026-12-05T08:23:12.272Z] [ERROR] [W0] [C5877543] [Admin] ✗ Wait until Organization row for "Central Division Designer" is visible (60003ms)
+[2026-12-05T08:23:12.272Z] [ERROR] [W0] [C5877543] Locator: role=gridcell[name="Central Division Designer"i]
+[2026-12-05T08:23:12.272Z] [ERROR] [W0] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Central Division Designer"i]') to be visible
+
+[2026-12-05T08:23:12.272Z] [ERROR] [W0] [C5877543] [Admin] ✗ Add organization position "Central Division Designer" (61448ms)
+[2026-12-05T08:23:12.272Z] [ERROR] [W0] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Central Division Designer"i]') to be visible
+

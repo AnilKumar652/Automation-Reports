@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:09:46.469Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-05T09:09:51.175Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (4706ms)
+[2026-12-05T09:09:51.176Z] [INFO] [W0] [C21852432] [Admin] → Create category "Batz and Sons Oriental Kids"
+[2026-12-05T09:09:51.808Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Batz and Sons Oriental Kids" (632ms)
+[2026-12-05T09:09:51.808Z] [INFO] [W0] [C21852432] [Admin] → Create category "Batz and Sons Ergonomic Books"
+[2026-12-05T09:09:52.453Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Batz and Sons Ergonomic Books" (645ms)
+[2026-12-05T09:09:52.453Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:52.488Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (35ms)
+[2026-12-05T09:09:52.488Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Batz and Sons" (matching results)
+[2026-12-05T09:09:53.364Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Batz and Sons" (matching results) (876ms)
+[2026-12-05T09:09:53.364Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2026-12-05T09:09:53.404Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (40ms)
+[2026-12-05T09:09:53.412Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-05T09:09:53.559Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (147ms)
+[2026-12-05T09:09:53.559Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:53.570Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (11ms)
+[2026-12-05T09:09:53.570Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:53.576Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (6ms)
+[2026-12-05T09:09:53.576Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-05T09:09:53.841Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (265ms)
+[2026-12-05T09:09:53.841Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-05T09:09:53.876Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (35ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852432]
+Status: FAILED
+Duration: 7680ms
+[2026-12-05T09:09:53.930Z] [ERROR] [W0] [C21852432] [object Object]
+────────────────────────────────────────────────────────

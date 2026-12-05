@@ -1,0 +1,5 @@
+[2026-12-05T09:06:49.346Z] [ERROR] [W1] [C22816988] [Admin] ✗ Search personnel list for "Pedro Langworth" (30497ms)
+[2026-12-05T09:06:49.346Z] [ERROR] [W1] [C22816988] locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /(?=.*Pedro)(?=.*Langworth).*/i }).first() to be visible
+

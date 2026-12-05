@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:41:49.740Z] [INFO] [W0] [C58122] [Admin] → Prepare and assign credential "metrics Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58122]
+Status: FAILED
+Duration: 33803ms
+[2026-12-05T08:42:23.300Z] [ERROR] [W0] [C58122] [object Object]
+────────────────────────────────────────────────────────

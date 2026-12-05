@@ -1,0 +1,27 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:09:39.171Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-05T09:09:41.917Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (2746ms)
+[2026-12-05T09:09:41.923Z] [INFO] [W0] [C21852432] [Admin] → Create category "Hyatt - Terry Handmade Games"
+[2026-12-05T09:09:43.471Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Hyatt - Terry Handmade Games" (1548ms)
+[2026-12-05T09:09:43.471Z] [INFO] [W0] [C21852432] [Admin] → Create category "Hyatt - Terry Luxurious Health"
+[2026-12-05T09:09:44.077Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Hyatt - Terry Luxurious Health" (606ms)
+[2026-12-05T09:09:44.077Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:44.085Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (8ms)
+[2026-12-05T09:09:44.086Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Hyatt - Terry" (matching results)
+[2026-12-05T09:09:44.787Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Hyatt - Terry" (matching results) (701ms)
+[2026-12-05T09:09:44.788Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2026-12-05T09:09:44.819Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (31ms)
+[2026-12-05T09:09:44.822Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-05T09:09:44.908Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (86ms)
+[2026-12-05T09:09:44.908Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:44.913Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (5ms)
+[2026-12-05T09:09:44.914Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-05T09:09:44.918Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (4ms)
+[2026-12-05T09:09:44.918Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-05T09:09:45.112Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (194ms)
+[2026-12-05T09:09:45.112Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-05T09:09:45.137Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (25ms)

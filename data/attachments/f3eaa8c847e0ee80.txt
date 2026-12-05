@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5883872]
+Title: Verify unique credential ID validation
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:42:51.221Z] [INFO] [W0] [C5883872] [Admin] → Open Agency Credentials page
+[2026-12-05T08:42:53.701Z] [INFO] [W0] [C5883872] [Admin] ✓ Open Agency Credentials page (2480ms)
+[2026-12-05T08:42:53.701Z] [INFO] [W0] [C5883872] [Admin] → Verify Agency Credentials page is ready
+[2026-12-05T08:42:53.990Z] [INFO] [W0] [C5883872] [Admin] ✓ Agency Credentials page is ready (289ms)
+[2026-12-05T08:42:54.005Z] [INFO] [W0] [C5883872] [Admin] → Create agency credential "channels Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5883872]
+Status: FAILED
+Duration: 17571ms
+[2026-12-05T08:43:08.559Z] [ERROR] [W0] [C5883872] [object Object]
+────────────────────────────────────────────────────────

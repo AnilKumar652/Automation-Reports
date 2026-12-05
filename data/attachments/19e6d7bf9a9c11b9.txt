@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C52162]
+Title: Verify credential status in Personnel matches Training Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T08:34:33.518Z] [INFO] [W1] [C52162] [Admin] → Prepare and assign credential "mindshare Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C52162]
+Status: FAILED
+Duration: 32844ms
+[2026-12-05T08:35:06.105Z] [ERROR] [W1] [C52162] [object Object]
+────────────────────────────────────────────────────────

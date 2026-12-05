@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-05T09:10:42.067Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2026-12-05T09:10:44.679Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (2612ms)
+[2026-12-05T09:10:44.682Z] [INFO] [W0] [C22680549] [Admin] → Create category "Generic Games"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22680549]
+Status: FAILED
+Duration: 64343ms
+[2026-12-05T09:11:46.199Z] [ERROR] [W0] [C22680549] [object Object]
+────────────────────────────────────────────────────────

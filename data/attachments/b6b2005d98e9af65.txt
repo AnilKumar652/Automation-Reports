@@ -1,0 +1,10 @@
+[2026-12-05T08:27:50.288Z] [ERROR] [W1] [C10485260] [Admin] ✗ Select first available linked training plan (10005ms)
+[2026-12-05T08:27:50.288Z] [ERROR] [W1] [C10485260] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-05T08:27:50.288Z] [ERROR] [W1] [C10485260] [Admin] ✗ Create agency credential "schemas Certification" (13590ms)
+[2026-12-05T08:27:50.288Z] [ERROR] [W1] [C10485260] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
