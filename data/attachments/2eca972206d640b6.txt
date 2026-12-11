@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45059]
+Title: Create/Edit Station Groups
+────────────────────────────────────────────────────────
+[2026-12-11T15:45:45.021Z] [INFO] [W1] [C45059] [Admin] → Open Asset Management Setup Location Groups page
+[2026-12-11T15:45:47.372Z] [INFO] [W1] [C45059] [Admin] ✓ Open Asset Management Setup Location Groups page (2350ms)
+[2026-12-11T15:45:47.372Z] [INFO] [W1] [C45059] [Admin] → Is Location Groups List Ready
+[2026-12-11T15:45:47.389Z] [INFO] [W1] [C45059] [Admin] ✓ Is Location Groups List Ready (17ms)
+[2026-12-11T15:45:47.396Z] [INFO] [W1] [C45059] [Admin] → Create location group "Suffolk Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45059]
+Status: FAILED
+Duration: 62788ms
+[2026-12-11T15:46:47.626Z] [ERROR] [W1] [C45059] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:27:06.177Z] [INFO] [W1] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:27:09.164Z] [INFO] [W1] [C21852435] [Admin] ✓ Open Training Setup Categories page (2987ms)
+[2026-12-11T16:27:09.165Z] [INFO] [W1] [C21852435] [Admin] → Create category "Electronic Automotive"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852435]
+Status: FAILED
+Duration: 67695ms
+[2026-12-11T16:28:13.676Z] [ERROR] [W1] [C21852435] [object Object]
+────────────────────────────────────────────────────────

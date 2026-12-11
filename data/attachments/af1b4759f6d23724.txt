@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58123]
+Title: Create Qualifier
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:24:22.711Z] [INFO] [W0] [C58123] [Admin] → Open Scheduling Setup Qualifiers page
+[2026-12-11T16:24:24.833Z] [INFO] [W0] [C58123] [Admin] ✓ Open Scheduling Setup Qualifiers page (2122ms)
+[2026-12-11T16:24:24.833Z] [INFO] [W0] [C58123] [Admin] → Is Qualifiers Page Ready
+[2026-12-11T16:24:24.875Z] [INFO] [W0] [C58123] [Admin] ✓ Is Qualifiers Page Ready (42ms)
+[2026-12-11T16:24:24.876Z] [INFO] [W0] [C58123] [Admin] → Create qualifier "Human Applications"
+[2026-12-11T16:24:26.640Z] [INFO] [W0] [C58123] [Admin] ✓ Create qualifier "Human Applications" (1764ms)
+[2026-12-11T16:24:26.640Z] [INFO] [W0] [C58123] [Admin] → Qualifier Created Success Message
+[2026-12-11T16:24:26.721Z] [INFO] [W0] [C58123] [Admin] ✓ Qualifier Created Success Message (81ms)
+[2026-12-11T16:24:26.723Z] [INFO] [W0] [C58123] [Admin] → Scheduling Setup Row Visible
+[2026-12-11T16:24:26.826Z] [INFO] [W0] [C58123] [Admin] ✓ Scheduling Setup Row Visible (103ms)

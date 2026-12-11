@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:28:29.837Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:28:32.681Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (2844ms)
+[2026-12-11T16:28:32.683Z] [INFO] [W0] [C22680549] [Admin] → Create category "Handmade Toys"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22680549]
+Status: FAILED
+Duration: 65089ms
+[2026-12-11T16:29:34.739Z] [ERROR] [W0] [C22680549] [object Object]
+────────────────────────────────────────────────────────

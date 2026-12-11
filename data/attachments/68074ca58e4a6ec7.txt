@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45556]
+Title: Create Apparatus Groups
+────────────────────────────────────────────────────────
+[2026-12-11T15:44:33.314Z] [INFO] [W1] [C45556] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-11T15:44:36.675Z] [INFO] [W1] [C45556] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (3361ms)
+[2026-12-11T15:44:36.676Z] [INFO] [W1] [C45556] [Admin] → Is Apparatus Groups List Ready
+[2026-12-11T15:44:36.689Z] [INFO] [W1] [C45556] [Admin] ✓ Is Apparatus Groups List Ready (13ms)
+[2026-12-11T15:44:36.691Z] [INFO] [W1] [C45556] [Admin] → Create apparatus group "Northumberland Unit"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45556]
+Status: FAILED
+Duration: 64187ms
+[2026-12-11T15:45:37.290Z] [ERROR] [W1] [C45556] [object Object]
+────────────────────────────────────────────────────────

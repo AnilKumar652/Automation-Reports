@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:25:52.123Z] [INFO] [W1] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:25:59.133Z] [INFO] [W1] [C21852435] [Admin] ✓ Open Training Setup Categories page (7010ms)
+[2026-12-11T16:25:59.136Z] [INFO] [W1] [C21852435] [Admin] → Create category "Refined Jewelry"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852435]
+Status: FAILED
+Duration: 68099ms
+[2026-12-11T16:27:00.092Z] [ERROR] [W1] [C21852435] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22670976]
+Title: Verify View row action opens credential details page
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:11:10.004Z] [INFO] [W0] [C22670976] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22670976]
+Status: FAILED
+Duration: 60603ms
+[2026-12-11T16:12:10.390Z] [ERROR] [W0] [C22670976] [object Object]
+────────────────────────────────────────────────────────

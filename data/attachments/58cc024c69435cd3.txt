@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45556]
+Title: Create Apparatus Groups
+────────────────────────────────────────────────────────
+[2026-12-11T15:43:23.584Z] [INFO] [W1] [C45556] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-11T15:43:26.061Z] [INFO] [W1] [C45556] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (2477ms)
+[2026-12-11T15:43:26.062Z] [INFO] [W1] [C45556] [Admin] → Is Apparatus Groups List Ready
+[2026-12-11T15:43:26.076Z] [INFO] [W1] [C45556] [Admin] ✓ Is Apparatus Groups List Ready (14ms)
+[2026-12-11T15:43:26.079Z] [INFO] [W1] [C45556] [Admin] → Create apparatus group "Dorset Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45556]
+Status: FAILED
+Duration: 63010ms
+[2026-12-11T15:44:26.405Z] [ERROR] [W1] [C45556] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,11 @@
+[2026-12-11T15:40:26.154Z] [ERROR] [W1] [C5877541] [Admin] ✗ Wait until Organization row for "B Shift" is visible (60010ms)
+[2026-12-11T15:40:26.154Z] [ERROR] [W1] [C5877541] Locator: role=gridcell[name="B Shift"i]
+[2026-12-11T15:40:26.154Z] [ERROR] [W1] [C5877541] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="B Shift"i]') to be visible
+
+[2026-12-11T15:40:26.155Z] [ERROR] [W1] [C5877541] [Admin] ✗ Add organization shift "B Shift" (60656ms)
+[2026-12-11T15:40:26.155Z] [ERROR] [W1] [C5877541] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="B Shift"i]') to be visible
+

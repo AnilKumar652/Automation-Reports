@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C52162]
+Title: Verify credential status in Personnel matches Training Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:51:43.517Z] [INFO] [W0] [C52162] [Admin] → Prepare and assign credential "paradigms License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C52162]
+Status: FAILED
+Duration: 32329ms
+[2026-12-11T15:52:15.728Z] [ERROR] [W0] [C52162] [object Object]
+────────────────────────────────────────────────────────

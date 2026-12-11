@@ -1,0 +1,10 @@
+[2026-12-11T15:54:53.863Z] [ERROR] [W0] [C5701947] [Admin] ✗ Enable Personnel Record for "halFD@firstduesizeup.com" (30148ms)
+[2026-12-11T15:54:53.864Z] [ERROR] [W0] [C5701947] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+
+[2026-12-11T15:54:53.864Z] [ERROR] [W0] [C5701947] [Admin] ✗ Prepare and assign credential "relationships Credential" to personnel "Ravi Last" (31757ms)
+[2026-12-11T15:54:53.864Z] [ERROR] [W0] [C5701947] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+

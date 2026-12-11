@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:57:49.562Z] [INFO] [W1] [C58122] [Admin] → Prepare and assign credential "AI Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58122]
+Status: FAILED
+Duration: 32743ms
+[2026-12-11T15:58:22.101Z] [ERROR] [W1] [C58122] [object Object]
+────────────────────────────────────────────────────────

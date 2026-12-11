@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:39:17.217Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2026-12-11T15:39:21.809Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (4592ms)
+[2026-12-11T15:39:21.811Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2026-12-11T15:39:21.876Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (65ms)
+[2026-12-11T15:39:21.884Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2026-12-11T15:39:22.036Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (152ms)
+[2026-12-11T15:39:22.037Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Kids"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 67450ms
+[2026-12-11T15:40:24.290Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

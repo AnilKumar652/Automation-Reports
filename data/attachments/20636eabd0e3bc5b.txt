@@ -1,0 +1,16 @@
+[2026-12-11T15:42:55.326Z] [ERROR] [W0] [C22779515] [Admin] ✗ Wait until Asset management setup list row for "County Antrim Unit" is visible (60001ms)
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] Locator: role=cell[name="County Antrim Unit"i]
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Antrim Unit"i]') to be visible
+
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] [Admin] ✗ Save apparatus group "County Antrim Unit" (60286ms)
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Antrim Unit"i]') to be visible
+
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] [Admin] ✗ Create apparatus group "County Antrim Unit" (60421ms)
+[2026-12-11T15:42:55.327Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Antrim Unit"i]') to be visible
+

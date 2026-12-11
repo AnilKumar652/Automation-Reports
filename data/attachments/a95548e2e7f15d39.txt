@@ -1,0 +1,11 @@
+[2026-12-11T16:01:59.251Z] [ERROR] [W1] [C77675] [Admin] ✗ Wait until Fire station list region is visible within 60000ms (60006ms)
+[2026-12-11T16:01:59.251Z] [ERROR] [W1] [C77675] Locator: [data-testid="fire_station_list"]
+[2026-12-11T16:01:59.251Z] [ERROR] [W1] [C77675] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="fire_station_list"]') to be visible
+
+[2026-12-11T16:01:59.251Z] [ERROR] [W1] [C77675] [Admin] ✗ Create fire station "Feilville Fire Station" (62679ms)
+[2026-12-11T16:01:59.252Z] [ERROR] [W1] [C77675] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="fire_station_list"]') to be visible
+

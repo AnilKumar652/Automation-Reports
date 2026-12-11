@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-11T15:44:12.906Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-11T15:44:15.318Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (2412ms)
+[2026-12-11T15:44:15.318Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-11T15:44:15.335Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (17ms)
+[2026-12-11T15:44:15.341Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "Shropshire Group"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 64277ms
+[2026-12-11T15:45:16.998Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

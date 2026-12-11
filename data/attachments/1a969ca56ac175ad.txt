@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22779515]
+Title: Verify apparatus can be created successfully with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:41:52.474Z] [INFO] [W0] [C22779515] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-11T15:41:54.906Z] [INFO] [W0] [C22779515] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (2432ms)
+[2026-12-11T15:41:54.906Z] [INFO] [W0] [C22779515] [Admin] → Create apparatus group "County Antrim Unit"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22779515]
+Status: FAILED
+Duration: 63068ms
+[2026-12-11T15:42:55.366Z] [ERROR] [W0] [C22779515] [object Object]
+────────────────────────────────────────────────────────

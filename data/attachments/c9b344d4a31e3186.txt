@@ -1,0 +1,4 @@
+[2026-12-11T15:58:40.872Z] [ERROR] [W1] [C5883872] [Admin] ✗ Toggle Credential Autogenerate (10139ms)
+[2026-12-11T15:58:40.873Z] [ERROR] [W1] [C5883872] page.waitForFunction: Timeout 10000ms exceeded.
+[2026-12-11T15:58:40.873Z] [ERROR] [W1] [C5883872] [Admin] ✗ Create agency credential "paradigms License" (12183ms)
+[2026-12-11T15:58:40.873Z] [ERROR] [W1] [C5883872] page.waitForFunction: Timeout 10000ms exceeded.

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58111]
+Title: Verify credential date range displays correctly in Personnel
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:54:47.566Z] [INFO] [W1] [C58111] [Admin] → Prepare and assign credential "functionalities Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58111]
+Status: FAILED
+Duration: 32189ms
+[2026-12-11T15:55:19.557Z] [ERROR] [W1] [C58111] [object Object]
+────────────────────────────────────────────────────────

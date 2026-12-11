@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:02:14.130Z] [INFO] [W1] [C77675] [Admin] → Open Fire Station list page
+[2026-12-11T16:02:18.168Z] [INFO] [W1] [C77675] [Admin] ✓ Open Fire Station list page (4038ms)
+[2026-12-11T16:02:18.168Z] [INFO] [W1] [C77675] [Admin] → Is Fire Station List Ready
+[2026-12-11T16:02:18.205Z] [INFO] [W1] [C77675] [Admin] ✓ Is Fire Station List Ready (37ms)
+[2026-12-11T16:02:18.207Z] [INFO] [W1] [C77675] [Admin] → Open new fire station form
+[2026-12-11T16:02:21.452Z] [INFO] [W1] [C77675] [Admin] ✓ Open new fire station form (3245ms)
+[2026-12-11T16:02:21.455Z] [INFO] [W1] [C77675] [Admin] → Is Fire Station Create Form Open
+[2026-12-11T16:02:22.304Z] [INFO] [W1] [C77675] [Admin] ✓ Is Fire Station Create Form Open (849ms)
+[2026-12-11T16:02:22.308Z] [INFO] [W1] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2026-12-11T16:02:24.987Z] [INFO] [W1] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (2679ms)
+[2026-12-11T16:02:24.988Z] [INFO] [W1] [C77675] [Admin] → Create fire station "South Gate Fire Station"
+[2026-12-11T16:02:28.218Z] [INFO] [W1] [C77675] [Admin] ✓ Create fire station "South Gate Fire Station" (3230ms)
+[2026-12-11T16:02:28.218Z] [INFO] [W1] [C77675] [Admin] → Search fire stations by name "South Gate Fire Station"
+[2026-12-11T16:02:31.882Z] [INFO] [W1] [C77675] [Admin] ✓ Search fire stations by name "South Gate Fire Station" (3664ms)
+[2026-12-11T16:02:31.882Z] [INFO] [W1] [C77675] [Admin] → Fire Station Row Visible
+[2026-12-11T16:02:31.929Z] [INFO] [W1] [C77675] [Admin] ✓ Fire Station Row Visible (47ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C77675]
+Status: PASSED
+Duration: 18241ms
+────────────────────────────────────────────────────────

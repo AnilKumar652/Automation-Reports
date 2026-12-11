@@ -1,0 +1,16 @@
+[2026-12-11T15:44:26.364Z] [ERROR] [W1] [C45556] [Admin] ✗ Wait until Asset management setup list row for "Dorset Group" is visible (60003ms)
+[2026-12-11T15:44:26.364Z] [ERROR] [W1] [C45556] Locator: role=cell[name="Dorset Group"i]
+[2026-12-11T15:44:26.364Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Dorset Group"i]') to be visible
+
+[2026-12-11T15:44:26.365Z] [ERROR] [W1] [C45556] [Admin] ✗ Save apparatus group "Dorset Group" (60125ms)
+[2026-12-11T15:44:26.365Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Dorset Group"i]') to be visible
+
+[2026-12-11T15:44:26.365Z] [ERROR] [W1] [C45556] [Admin] ✗ Create apparatus group "Dorset Group" (60286ms)
+[2026-12-11T15:44:26.365Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Dorset Group"i]') to be visible
+

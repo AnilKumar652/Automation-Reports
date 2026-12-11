@@ -1,0 +1,21 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22181796]
+Title: Verify validation messages when saving a credential with empty mandatory fields
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:51:05.265Z] [INFO] [W1] [C22181796] [Admin] → Open Agency Credentials page
+[2026-12-11T15:51:07.232Z] [INFO] [W1] [C22181796] [Admin] ✓ Open Agency Credentials page (1967ms)
+[2026-12-11T15:51:07.232Z] [INFO] [W1] [C22181796] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:51:07.247Z] [INFO] [W1] [C22181796] [Admin] ✓ Agency Credentials page is ready (15ms)
+[2026-12-11T15:51:07.251Z] [INFO] [W1] [C22181796] [Admin] → Open Add Credential form
+[2026-12-11T15:51:07.663Z] [INFO] [W1] [C22181796] [Admin] ✓ Open Add Credential form (412ms)
+[2026-12-11T15:51:07.663Z] [INFO] [W1] [C22181796] [Admin] → Submit Blank Agency Credential Form
+[2026-12-11T15:51:09.069Z] [INFO] [W1] [C22181796] [Admin] ✓ Submit Blank Agency Credential Form (1406ms)
+[2026-12-11T15:51:09.069Z] [INFO] [W1] [C22181796] [Admin] → Credential Validation Dialog Text
+[2026-12-11T15:51:09.078Z] [INFO] [W1] [C22181796] [Admin] ✓ Credential Validation Dialog Text (9ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22181796]
+Status: FAILED
+Duration: 4022ms
+[2026-12-11T15:51:09.171Z] [ERROR] [W1] [C22181796] [object Object]
+────────────────────────────────────────────────────────

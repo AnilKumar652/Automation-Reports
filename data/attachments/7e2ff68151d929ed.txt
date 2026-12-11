@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C54659]
+Title: Verify in-use credential cannot be deleted
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:54:29.123Z] [INFO] [W1] [C54659] [Admin] → Open Agency Credentials page
+[2026-12-11T15:54:31.692Z] [INFO] [W1] [C54659] [Admin] ✓ Open Agency Credentials page (2569ms)
+[2026-12-11T15:54:31.693Z] [INFO] [W1] [C54659] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:54:31.732Z] [INFO] [W1] [C54659] [Admin] ✓ Agency Credentials page is ready (39ms)
+[2026-12-11T15:54:31.736Z] [INFO] [W1] [C54659] [Admin] → Create agency credential "convergence Certification"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C54659]
+Status: FAILED
+Duration: 15513ms
+[2026-12-11T15:54:44.424Z] [ERROR] [W1] [C54659] [object Object]
+────────────────────────────────────────────────────────

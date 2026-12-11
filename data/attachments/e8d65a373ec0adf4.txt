@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:57:13.487Z] [INFO] [W1] [C58122] [Admin] → Prepare and assign credential "interfaces Certificate" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58122]
+Status: FAILED
+Duration: 32321ms
+[2026-12-11T15:57:45.604Z] [ERROR] [W1] [C58122] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877541]
+Title: Verify user can add an organization shift
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:40:37.909Z] [INFO] [W1] [C5877541] [Admin] → Open Agency Setup Organization page
+[2026-12-11T15:40:46.727Z] [INFO] [W1] [C5877541] [Admin] ✓ Open Agency Setup Organization page (8818ms)
+[2026-12-11T15:40:46.729Z] [INFO] [W1] [C5877541] [Admin] → Is Agency Setup Organization Ready
+[2026-12-11T15:40:47.011Z] [INFO] [W1] [C5877541] [Admin] ✓ Is Agency Setup Organization Ready (282ms)
+[2026-12-11T15:40:47.013Z] [INFO] [W1] [C5877541] [Admin] → Select Organization Shift tab
+[2026-12-11T15:40:47.420Z] [INFO] [W1] [C5877541] [Admin] ✓ Select Organization Shift tab (407ms)
+[2026-12-11T15:40:47.421Z] [INFO] [W1] [C5877541] [Admin] → Add organization shift "Evening Shift"
+[2026-12-11T15:40:48.290Z] [INFO] [W1] [C5877541] [Admin] ✓ Add organization shift "Evening Shift" (869ms)
+[2026-12-11T15:40:48.291Z] [INFO] [W1] [C5877541] [Admin] → Organization Row Visible
+[2026-12-11T15:40:48.613Z] [INFO] [W1] [C5877541] [Admin] ✓ Organization Row Visible (322ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877541]
+Status: PASSED
+Duration: 11167ms
+────────────────────────────────────────────────────────

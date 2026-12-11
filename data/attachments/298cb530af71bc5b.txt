@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5701947]
+Title: Verify filters in Credentials - Personnel
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:54:58.568Z] [INFO] [W0] [C5701947] [Admin] → Prepare and assign credential "niches Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5701947]
+Status: FAILED
+Duration: 34668ms
+[2026-12-11T15:55:32.990Z] [ERROR] [W0] [C5701947] [object Object]
+────────────────────────────────────────────────────────

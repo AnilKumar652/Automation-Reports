@@ -1,0 +1,36 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7283439]
+Title: Verify autogenerate toggle for credential ID during credential creation
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:00:37.612Z] [INFO] [W0] [C7283439] [Admin] → Open Agency Credentials page
+[2026-12-11T16:00:41.264Z] [INFO] [W0] [C7283439] [Admin] ✓ Open Agency Credentials page (3652ms)
+[2026-12-11T16:00:41.265Z] [INFO] [W0] [C7283439] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T16:00:41.414Z] [INFO] [W0] [C7283439] [Admin] ✓ Agency Credentials page is ready (149ms)
+[2026-12-11T16:00:41.422Z] [INFO] [W0] [C7283439] [Admin] → Open Add Credential form
+[2026-12-11T16:00:45.103Z] [INFO] [W0] [C7283439] [Admin] ✓ Open Add Credential form (3681ms)
+[2026-12-11T16:00:45.104Z] [INFO] [W0] [C7283439] [Admin] → Autogenerate Toggle State
+[2026-12-11T16:00:45.216Z] [INFO] [W0] [C7283439] [Admin] ✓ Autogenerate Toggle State (112ms)
+[2026-12-11T16:00:45.218Z] [INFO] [W0] [C7283439] [Admin] → Select "Fire (FIR)" from "Select type" dropdown
+[2026-12-11T16:00:45.832Z] [INFO] [W0] [C7283439] [Admin] ✓ Select "Fire (FIR)" from "Select type" dropdown (614ms)
+[2026-12-11T16:00:45.832Z] [INFO] [W0] [C7283439] [Admin] → Toggle Credential Autogenerate
+[2026-12-11T16:00:46.317Z] [INFO] [W0] [C7283439] [Admin] ✓ Toggle Credential Autogenerate (485ms)
+[2026-12-11T16:00:46.317Z] [INFO] [W0] [C7283439] [Admin] → Autogenerate Toggle State
+[2026-12-11T16:00:46.370Z] [INFO] [W0] [C7283439] [Admin] ✓ Autogenerate Toggle State (53ms)
+[2026-12-11T16:00:46.371Z] [INFO] [W0] [C7283439] [Admin] → Toggle Credential Autogenerate
+[2026-12-11T16:00:46.480Z] [INFO] [W0] [C7283439] [Admin] ✓ Toggle Credential Autogenerate (109ms)
+[2026-12-11T16:00:46.480Z] [INFO] [W0] [C7283439] [Admin] → Autogenerate Toggle State
+[2026-12-11T16:00:46.529Z] [INFO] [W0] [C7283439] [Admin] ✓ Autogenerate Toggle State (49ms)
+[2026-12-11T16:00:46.531Z] [INFO] [W0] [C7283439] [Admin] → Fill Credential ID field with ""
+[2026-12-11T16:00:46.599Z] [INFO] [W0] [C7283439] [Admin] ✓ Fill Credential ID field with "" (68ms)
+[2026-12-11T16:00:46.599Z] [INFO] [W0] [C7283439] [Admin] → Submit Blank Agency Credential Form
+[2026-12-11T16:00:46.740Z] [INFO] [W0] [C7283439] [Admin] ✓ Submit Blank Agency Credential Form (141ms)
+[2026-12-11T16:00:46.740Z] [INFO] [W0] [C7283439] [Admin] → Credential Validation Dialog Text
+[2026-12-11T16:00:46.769Z] [INFO] [W0] [C7283439] [Admin] ✓ Credential Validation Dialog Text (29ms)
+[2026-12-11T16:00:46.770Z] [INFO] [W0] [C7283439] [Admin] → Dismiss Credential Validation Dialog
+[2026-12-11T16:00:46.847Z] [INFO] [W0] [C7283439] [Admin] ✓ Dismiss Credential Validation Dialog (77ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7283439]
+Status: PASSED
+Duration: 9665ms
+────────────────────────────────────────────────────────

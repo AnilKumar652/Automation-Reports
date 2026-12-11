@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877542]
+Title: Verify user can add an organization rank
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:40:50.254Z] [INFO] [W1] [C5877542] [Admin] → Open Agency Setup Organization page
+[2026-12-11T15:40:53.030Z] [INFO] [W1] [C5877542] [Admin] ✓ Open Agency Setup Organization page (2776ms)
+[2026-12-11T15:40:53.031Z] [INFO] [W1] [C5877542] [Admin] → Is Agency Setup Organization Ready
+[2026-12-11T15:40:53.096Z] [INFO] [W1] [C5877542] [Admin] ✓ Is Agency Setup Organization Ready (65ms)
+[2026-12-11T15:40:53.098Z] [INFO] [W1] [C5877542] [Admin] → Select Organization Rank tab
+[2026-12-11T15:40:53.254Z] [INFO] [W1] [C5877542] [Admin] ✓ Select Organization Rank tab (156ms)
+[2026-12-11T15:40:53.254Z] [INFO] [W1] [C5877542] [Admin] → Add organization rank "Lieutenant"
+[2026-12-11T15:40:55.365Z] [INFO] [W1] [C5877542] [Admin] ✓ Add organization rank "Lieutenant" (2111ms)
+[2026-12-11T15:40:55.365Z] [INFO] [W1] [C5877542] [Admin] → Organization Row Visible
+[2026-12-11T15:40:55.416Z] [INFO] [W1] [C5877542] [Admin] ✓ Organization Row Visible (51ms)

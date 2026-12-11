@@ -1,0 +1,22 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7283439]
+Title: Verify autogenerate toggle for credential ID during credential creation
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:00:18.037Z] [INFO] [W0] [C7283439] [Admin] → Open Agency Credentials page
+[2026-12-11T16:00:20.992Z] [INFO] [W0] [C7283439] [Admin] ✓ Open Agency Credentials page (2955ms)
+[2026-12-11T16:00:20.993Z] [INFO] [W0] [C7283439] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T16:00:21.016Z] [INFO] [W0] [C7283439] [Admin] ✓ Agency Credentials page is ready (23ms)
+[2026-12-11T16:00:21.021Z] [INFO] [W0] [C7283439] [Admin] → Open Add Credential form
+[2026-12-11T16:00:22.319Z] [INFO] [W0] [C7283439] [Admin] ✓ Open Add Credential form (1298ms)
+[2026-12-11T16:00:22.319Z] [INFO] [W0] [C7283439] [Admin] → Autogenerate Toggle State
+[2026-12-11T16:00:22.499Z] [INFO] [W0] [C7283439] [Admin] ✓ Autogenerate Toggle State (180ms)
+[2026-12-11T16:00:22.501Z] [INFO] [W0] [C7283439] [Admin] → Select "Fire (FIR)" from "Select type" dropdown
+[2026-12-11T16:00:23.602Z] [INFO] [W0] [C7283439] [Admin] ✓ Select "Fire (FIR)" from "Select type" dropdown (1101ms)
+[2026-12-11T16:00:23.603Z] [INFO] [W0] [C7283439] [Admin] → Toggle Credential Autogenerate
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7283439]
+Status: FAILED
+Duration: 15993ms
+[2026-12-11T16:00:33.786Z] [ERROR] [W0] [C7283439] [object Object]
+────────────────────────────────────────────────────────

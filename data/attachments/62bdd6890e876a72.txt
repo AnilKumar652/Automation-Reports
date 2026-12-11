@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:24:55.103Z] [INFO] [W1] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:24:59.494Z] [INFO] [W1] [C21852432] [Admin] ✓ Open Training Setup Categories page (4391ms)
+[2026-12-11T16:24:59.497Z] [INFO] [W1] [C21852432] [Admin] → Create category "Beer and Sons Gorgeous Automotive"
+[2026-12-11T16:25:00.084Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Beer and Sons Gorgeous Automotive" (587ms)
+[2026-12-11T16:25:00.084Z] [INFO] [W1] [C21852432] [Admin] → Create category "Beer and Sons Generic Home"
+[2026-12-11T16:25:00.661Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Beer and Sons Generic Home" (576ms)
+[2026-12-11T16:25:00.661Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:00.671Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (10ms)
+[2026-12-11T16:25:00.671Z] [INFO] [W1] [C21852432] [Admin] → Search categories by name "Beer and Sons" (matching results)
+[2026-12-11T16:25:01.571Z] [INFO] [W1] [C21852432] [Admin] ✓ Search categories by name "Beer and Sons" (matching results) (900ms)
+[2026-12-11T16:25:01.572Z] [INFO] [W1] [C21852432] [Admin] → Visible Category Names
+[2026-12-11T16:25:01.602Z] [INFO] [W1] [C21852432] [Admin] ✓ Visible Category Names (30ms)
+[2026-12-11T16:25:01.605Z] [INFO] [W1] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-11T16:25:01.652Z] [INFO] [W1] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (47ms)
+[2026-12-11T16:25:01.652Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:01.656Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (4ms)
+[2026-12-11T16:25:01.657Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:01.663Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (6ms)
+[2026-12-11T16:25:01.663Z] [INFO] [W1] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-11T16:25:01.886Z] [INFO] [W1] [C21852432] [Admin] ✓ Toggle Header Row Selection (223ms)
+[2026-12-11T16:25:01.886Z] [INFO] [W1] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-11T16:25:01.900Z] [INFO] [W1] [C21852432] [Admin] ✓ Selected Category Row Count (14ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852432]
+Status: FAILED
+Duration: 7022ms
+[2026-12-11T16:25:01.967Z] [ERROR] [W1] [C21852432] [object Object]
+────────────────────────────────────────────────────────

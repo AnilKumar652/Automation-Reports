@@ -1,0 +1,7 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C78340]
+Title: Equipment List - Create an Equipment
+────────────────────────────────────────────────────────
+[2026-12-11T16:00:48.498Z] [INFO] [W0] [C78340] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-11T16:00:52.110Z] [INFO] [W0] [C78340] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3612ms)
+[2026-12-11T16:00:52.110Z] [INFO] [W0] [C78340] [Admin] → Create equipment group "Hampshire Group"

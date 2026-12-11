@@ -1,0 +1,21 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181791]
+Title: Verify State / Province is mandatory for Global Credentials when TRN-1853 is enabled
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:47:26.239Z] [INFO] [W0] [C22181791] [Super Admin] → Open Global Credentials page
+[2026-12-11T15:47:29.133Z] [INFO] [W0] [C22181791] [Super Admin] ✓ Open Global Credentials page (2893ms)
+[2026-12-11T15:47:29.134Z] [INFO] [W0] [C22181791] [Super Admin] → Is Global Credentials Page Ready
+[2026-12-11T15:47:29.232Z] [INFO] [W0] [C22181791] [Super Admin] ✓ Is Global Credentials Page Ready (98ms)
+[2026-12-11T15:47:29.234Z] [INFO] [W0] [C22181791] [Super Admin] → Open Add Global Credential form
+[2026-12-11T15:47:31.754Z] [INFO] [W0] [C22181791] [Super Admin] ✓ Open Add Global Credential form (2520ms)
+[2026-12-11T15:47:31.754Z] [INFO] [W0] [C22181791] [Super Admin] → Submit Global Credential Without State
+[2026-12-11T15:47:32.566Z] [INFO] [W0] [C22181791] [Super Admin] ✓ Submit Global Credential Without State (812ms)
+[2026-12-11T15:47:32.566Z] [INFO] [W0] [C22181791] [Super Admin] → Credential Validation Dialog Text
+[2026-12-11T15:47:32.598Z] [INFO] [W0] [C22181791] [Super Admin] ✓ Credential Validation Dialog Text (32ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181791]
+Status: FAILED
+Duration: 6609ms
+[2026-12-11T15:47:32.665Z] [ERROR] [W0] [C22181791] [object Object]
+────────────────────────────────────────────────────────

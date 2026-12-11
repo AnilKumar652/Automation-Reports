@@ -1,0 +1,11 @@
+[2026-12-11T16:08:50.905Z] [ERROR] [W0] [C22670974] [User] ✗ Wait until Upload External Credential button is visible within 60000ms (60005ms)
+[2026-12-11T16:08:50.905Z] [ERROR] [W0] [C22670974] Locator: [data-testid="my-credentials-upload-external"]
+[2026-12-11T16:08:50.905Z] [ERROR] [W0] [C22670974] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="my-credentials-upload-external"]') to be visible
+
+[2026-12-11T16:08:50.905Z] [ERROR] [W0] [C22670974] [User] ✗ Open My Credentials page (60303ms)
+[2026-12-11T16:08:50.905Z] [ERROR] [W0] [C22670974] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="my-credentials-upload-external"]') to be visible
+

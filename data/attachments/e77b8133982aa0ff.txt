@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5911763]
+Title: Verify filters in Training > Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:59:04.879Z] [INFO] [W1] [C5911763] [Admin] → Open Agency Credentials page
+[2026-12-11T15:59:06.766Z] [INFO] [W1] [C5911763] [Admin] ✓ Open Agency Credentials page (1887ms)
+[2026-12-11T15:59:06.767Z] [INFO] [W1] [C5911763] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:59:06.784Z] [INFO] [W1] [C5911763] [Admin] ✓ Agency Credentials page is ready (17ms)
+[2026-12-11T15:59:06.787Z] [INFO] [W1] [C5911763] [Admin] → Create agency credential "partnerships Credential"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5911763]
+Status: FAILED
+Duration: 14276ms
+[2026-12-11T15:59:19.040Z] [ERROR] [W1] [C5911763] [object Object]
+────────────────────────────────────────────────────────

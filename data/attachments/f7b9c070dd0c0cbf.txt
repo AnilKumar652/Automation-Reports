@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:27:19.666Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:27:21.936Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (2270ms)
+[2026-12-11T16:27:21.938Z] [INFO] [W0] [C22680549] [Admin] → Create category "Intelligent Jewelry"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22680549]
+Status: FAILED
+Duration: 64377ms
+[2026-12-11T16:28:23.646Z] [ERROR] [W0] [C22680549] [object Object]
+────────────────────────────────────────────────────────

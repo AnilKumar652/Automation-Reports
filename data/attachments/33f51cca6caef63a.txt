@@ -1,0 +1,16 @@
+[2026-12-11T15:45:16.965Z] [ERROR] [W0] [C45539] [Admin] ✗ Wait until Asset management setup list row for "Shropshire Group" is visible (60001ms)
+[2026-12-11T15:45:16.965Z] [ERROR] [W0] [C45539] Locator: role=cell[name="Shropshire Group"i]
+[2026-12-11T15:45:16.966Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Shropshire Group"i]') to be visible
+
+[2026-12-11T15:45:16.966Z] [ERROR] [W0] [C45539] [Admin] ✗ Save equipment group "Shropshire Group" (60314ms)
+[2026-12-11T15:45:16.966Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Shropshire Group"i]') to be visible
+
+[2026-12-11T15:45:16.966Z] [ERROR] [W0] [C45539] [Admin] ✗ Create equipment group "Shropshire Group" (61625ms)
+[2026-12-11T15:45:16.966Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Shropshire Group"i]') to be visible
+

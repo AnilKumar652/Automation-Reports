@@ -1,0 +1,16 @@
+[2026-12-11T15:46:47.589Z] [ERROR] [W1] [C45059] [Admin] ✗ Wait until Asset management setup list row for "Suffolk Group" is visible (60001ms)
+[2026-12-11T15:46:47.589Z] [ERROR] [W1] [C45059] Locator: role=cell[name="Suffolk Group"i]
+[2026-12-11T15:46:47.589Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Suffolk Group"i]') to be visible
+
+[2026-12-11T15:46:47.590Z] [ERROR] [W1] [C45059] [Admin] ✗ Save location group "Suffolk Group" (60085ms)
+[2026-12-11T15:46:47.590Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Suffolk Group"i]') to be visible
+
+[2026-12-11T15:46:47.590Z] [ERROR] [W1] [C45059] [Admin] ✗ Create location group "Suffolk Group" (60194ms)
+[2026-12-11T15:46:47.590Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Suffolk Group"i]') to be visible
+

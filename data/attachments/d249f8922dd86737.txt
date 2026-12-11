@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:25:03.123Z] [INFO] [W1] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:25:07.887Z] [INFO] [W1] [C21852432] [Admin] ✓ Open Training Setup Categories page (4764ms)
+[2026-12-11T16:25:07.889Z] [INFO] [W1] [C21852432] [Admin] → Create category "Pollich, Jacobson and Hyatt Handcrafted Tools"
+[2026-12-11T16:25:08.585Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Pollich, Jacobson and Hyatt Handcrafted Tools" (696ms)
+[2026-12-11T16:25:08.585Z] [INFO] [W1] [C21852432] [Admin] → Create category "Pollich, Jacobson and Hyatt Bespoke Garden"
+[2026-12-11T16:25:09.425Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Pollich, Jacobson and Hyatt Bespoke Garden" (840ms)
+[2026-12-11T16:25:09.426Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:09.645Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (219ms)
+[2026-12-11T16:25:09.648Z] [INFO] [W1] [C21852432] [Admin] → Search categories by name "Pollich, Jacobson and Hyatt" (matching results)
+[2026-12-11T16:25:10.439Z] [INFO] [W1] [C21852432] [Admin] ✓ Search categories by name "Pollich, Jacobson and Hyatt" (matching results) (791ms)
+[2026-12-11T16:25:10.440Z] [INFO] [W1] [C21852432] [Admin] → Visible Category Names
+[2026-12-11T16:25:10.470Z] [INFO] [W1] [C21852432] [Admin] ✓ Visible Category Names (30ms)
+[2026-12-11T16:25:10.477Z] [INFO] [W1] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-11T16:25:10.608Z] [INFO] [W1] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (131ms)
+[2026-12-11T16:25:10.609Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:10.620Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (11ms)
+[2026-12-11T16:25:10.621Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-11T16:25:10.627Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (6ms)
+[2026-12-11T16:25:10.627Z] [INFO] [W1] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-11T16:25:10.876Z] [INFO] [W1] [C21852432] [Admin] ✓ Toggle Header Row Selection (249ms)
+[2026-12-11T16:25:10.877Z] [INFO] [W1] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-11T16:25:10.910Z] [INFO] [W1] [C21852432] [Admin] ✓ Selected Category Row Count (33ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852432]
+Status: FAILED
+Duration: 8035ms
+[2026-12-11T16:25:10.955Z] [ERROR] [W1] [C21852432] [object Object]
+────────────────────────────────────────────────────────

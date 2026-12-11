@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:26:02.719Z] [INFO] [W0] [C21852431] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:26:07.713Z] [INFO] [W0] [C21852431] [Admin] ✓ Open Training Setup Categories page (4994ms)
+[2026-12-11T16:26:07.714Z] [INFO] [W0] [C21852431] [Admin] → Create category "Incredible Games"
+[2026-12-11T16:26:08.640Z] [INFO] [W0] [C21852431] [Admin] ✓ Create category "Incredible Games" (926ms)
+[2026-12-11T16:26:08.640Z] [INFO] [W0] [C21852431] [Admin] → Search categories by name "Incredible Games" (exact match)
+[2026-12-11T16:26:09.430Z] [INFO] [W0] [C21852431] [Admin] ✓ Search categories by name "Incredible Games" (exact match) (790ms)
+[2026-12-11T16:26:09.430Z] [INFO] [W0] [C21852431] [Admin] → Edit Category
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852431]
+Status: FAILED
+Duration: 67418ms
+[2026-12-11T16:27:09.992Z] [ERROR] [W0] [C21852431] [object Object]
+────────────────────────────────────────────────────────

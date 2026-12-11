@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-11T15:45:24.137Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-11T15:45:27.585Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3448ms)
+[2026-12-11T15:45:27.586Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-11T15:45:27.609Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (23ms)
+[2026-12-11T15:45:27.611Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "County Fermanagh Group"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 65776ms
+[2026-12-11T15:46:29.745Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

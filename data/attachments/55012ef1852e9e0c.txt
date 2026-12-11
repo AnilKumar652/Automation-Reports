@@ -1,0 +1,19 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852430]
+Title: Verify user can add a category with a required name and optional associations
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T16:24:39.414Z] [INFO] [W0] [C21852430] [Admin] → Open Training Setup Categories page
+[2026-12-11T16:24:41.683Z] [INFO] [W0] [C21852430] [Admin] ✓ Open Training Setup Categories page (2269ms)
+[2026-12-11T16:24:41.684Z] [INFO] [W0] [C21852430] [Admin] → Create category "Luxurious Industrial"
+[2026-12-11T16:24:43.661Z] [INFO] [W0] [C21852430] [Admin] ✓ Create category "Luxurious Industrial" (1977ms)
+[2026-12-11T16:24:43.661Z] [INFO] [W0] [C21852430] [Admin] → Search categories by name "Luxurious Industrial" (exact match)
+[2026-12-11T16:24:44.557Z] [INFO] [W0] [C21852430] [Admin] ✓ Search categories by name "Luxurious Industrial" (exact match) (896ms)
+[2026-12-11T16:24:44.557Z] [INFO] [W0] [C21852430] [Admin] → Category Row Visible
+[2026-12-11T16:24:44.596Z] [INFO] [W0] [C21852430] [Admin] ✓ Category Row Visible (39ms)
+[2026-12-11T16:24:44.602Z] [INFO] [W0] [C21852430] [Admin] → Open Edit Category Modal
+[2026-12-11T16:24:44.983Z] [INFO] [W0] [C21852430] [Admin] ✓ Open Edit Category Modal (381ms)
+[2026-12-11T16:24:44.983Z] [INFO] [W0] [C21852430] [Admin] → Is Edit Category Modal Open
+[2026-12-11T16:24:45.067Z] [INFO] [W0] [C21852430] [Admin] ✓ Is Edit Category Modal Open (84ms)
+[2026-12-11T16:24:45.068Z] [INFO] [W0] [C21852430] [Admin] → Category Modal Name Value
+[2026-12-11T16:24:45.110Z] [INFO] [W0] [C21852430] [Admin] ✓ Category Modal Name Value (42ms)

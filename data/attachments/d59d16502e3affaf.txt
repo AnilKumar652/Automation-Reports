@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181792]
+Title: Verify State / Province is optional when creating a regular credential
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:47:51.854Z] [INFO] [W0] [C22181792] [Admin] → Open Agency Credentials page
+[2026-12-11T15:47:54.219Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Agency Credentials page (2365ms)
+[2026-12-11T15:47:54.220Z] [INFO] [W0] [C22181792] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:47:54.262Z] [INFO] [W0] [C22181792] [Admin] ✓ Agency Credentials page is ready (42ms)
+[2026-12-11T15:47:54.269Z] [INFO] [W0] [C22181792] [Admin] → Open Add Credential form
+[2026-12-11T15:47:56.269Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Add Credential form (2000ms)
+[2026-12-11T15:47:56.270Z] [INFO] [W0] [C22181792] [Admin] → State Province Mandatory Indicator
+[2026-12-11T15:47:56.301Z] [INFO] [W0] [C22181792] [Admin] ✓ State Province Mandatory Indicator (31ms)
+[2026-12-11T15:47:56.303Z] [INFO] [W0] [C22181792] [Admin] → Create agency credential "models Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181792]
+Status: FAILED
+Duration: 16451ms
+[2026-12-11T15:48:08.130Z] [ERROR] [W0] [C22181792] [object Object]
+────────────────────────────────────────────────────────

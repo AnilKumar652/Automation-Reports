@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C52162]
+Title: Verify credential status in Personnel matches Training Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:52:21.107Z] [INFO] [W0] [C52162] [Admin] → Prepare and assign credential "ROI License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C52162]
+Status: FAILED
+Duration: 33049ms
+[2026-12-11T15:52:53.815Z] [ERROR] [W0] [C52162] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22779515]
+Title: Verify apparatus can be created successfully with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:43:01.918Z] [INFO] [W0] [C22779515] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-11T15:43:05.120Z] [INFO] [W0] [C22779515] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (3202ms)
+[2026-12-11T15:43:05.120Z] [INFO] [W0] [C22779515] [Admin] → Create apparatus group "Fayette County Unit"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22779515]
+Status: FAILED
+Duration: 63735ms
+[2026-12-11T15:44:05.429Z] [ERROR] [W0] [C22779515] [object Object]
+────────────────────────────────────────────────────────

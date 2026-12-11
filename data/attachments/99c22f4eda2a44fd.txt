@@ -1,0 +1,11 @@
+[2026-12-11T15:43:15.352Z] [ERROR] [W1] [C5877543] [Admin] ✗ Wait until Organization row for "Dynamic Research Supervisor" is visible (60036ms)
+[2026-12-11T15:43:15.352Z] [ERROR] [W1] [C5877543] Locator: role=gridcell[name="Dynamic Research Supervisor"i]
+[2026-12-11T15:43:15.352Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Dynamic Research Supervisor"i]') to be visible
+
+[2026-12-11T15:43:15.353Z] [ERROR] [W1] [C5877543] [Admin] ✗ Add organization position "Dynamic Research Supervisor" (60619ms)
+[2026-12-11T15:43:15.353Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Dynamic Research Supervisor"i]') to be visible
+

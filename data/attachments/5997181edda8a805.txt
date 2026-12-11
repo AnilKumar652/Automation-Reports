@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C54657]
+Title: Verify bulk delete removes multiple unused credentials
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:53:46.002Z] [INFO] [W0] [C54657] [Admin] → Open Agency Credentials page
+[2026-12-11T15:53:48.067Z] [INFO] [W0] [C54657] [Admin] ✓ Open Agency Credentials page (2065ms)
+[2026-12-11T15:53:48.067Z] [INFO] [W0] [C54657] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:53:48.076Z] [INFO] [W0] [C54657] [Admin] ✓ Agency Credentials page is ready (9ms)
+[2026-12-11T15:53:48.079Z] [INFO] [W0] [C54657] [Admin] → Create agency credential "Ortiz Group-1"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C54657]
+Status: FAILED
+Duration: 14751ms
+[2026-12-11T15:54:00.558Z] [ERROR] [W0] [C54657] [object Object]
+────────────────────────────────────────────────────────

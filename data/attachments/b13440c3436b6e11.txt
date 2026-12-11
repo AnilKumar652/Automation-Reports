@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C54657]
+Title: Verify bulk delete removes multiple unused credentials
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:54:02.988Z] [INFO] [W0] [C54657] [Admin] → Open Agency Credentials page
+[2026-12-11T15:54:05.408Z] [INFO] [W0] [C54657] [Admin] ✓ Open Agency Credentials page (2420ms)
+[2026-12-11T15:54:05.408Z] [INFO] [W0] [C54657] [Admin] → Verify Agency Credentials page is ready
+[2026-12-11T15:54:05.467Z] [INFO] [W0] [C54657] [Admin] ✓ Agency Credentials page is ready (59ms)
+[2026-12-11T15:54:05.474Z] [INFO] [W0] [C54657] [Admin] → Create agency credential "Sipes - Rutherford-1"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C54657]
+Status: FAILED
+Duration: 16420ms
+[2026-12-11T15:54:19.194Z] [ERROR] [W0] [C54657] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58113]
+Title: Verify second edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:56:34.901Z] [INFO] [W1] [C58113] [Admin] → Prepare and assign credential "smart contracts Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58113]
+Status: FAILED
+Duration: 33209ms
+[2026-12-11T15:57:07.900Z] [ERROR] [W1] [C58113] [object Object]
+────────────────────────────────────────────────────────

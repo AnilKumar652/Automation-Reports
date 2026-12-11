@@ -1,0 +1,10 @@
+[2026-12-11T15:54:19.160Z] [ERROR] [W0] [C54657] [Admin] ✗ Select first available linked training plan (10026ms)
+[2026-12-11T15:54:19.160Z] [ERROR] [W0] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-11T15:54:19.160Z] [ERROR] [W0] [C54657] [Admin] ✗ Create agency credential "Sipes - Rutherford-1" (13686ms)
+[2026-12-11T15:54:19.160Z] [ERROR] [W0] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

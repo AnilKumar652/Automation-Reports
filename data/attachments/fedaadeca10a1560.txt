@@ -1,0 +1,11 @@
+[2026-12-11T15:42:02.311Z] [ERROR] [W1] [C5877543] [Admin] ✗ Wait until Organization row for "Direct Directives Planner" is visible (60005ms)
+[2026-12-11T15:42:02.311Z] [ERROR] [W1] [C5877543] Locator: role=gridcell[name="Direct Directives Planner"i]
+[2026-12-11T15:42:02.311Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Direct Directives Planner"i]') to be visible
+
+[2026-12-11T15:42:02.311Z] [ERROR] [W1] [C5877543] [Admin] ✗ Add organization position "Direct Directives Planner" (60614ms)
+[2026-12-11T15:42:02.311Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Direct Directives Planner"i]') to be visible
+

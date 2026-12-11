@@ -1,0 +1,13 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C78340]
+Title: Equipment List - Create an Equipment
+────────────────────────────────────────────────────────
+[2026-12-11T16:02:08.117Z] [INFO] [W0] [C78340] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-11T16:02:14.054Z] [INFO] [W0] [C78340] [Admin] ✓ Open Asset Management Setup Equipment Groups page (5937ms)
+[2026-12-11T16:02:14.054Z] [INFO] [W0] [C78340] [Admin] → Create equipment group "County Armagh Team"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C78340]
+Status: FAILED
+Duration: 69129ms
+[2026-12-11T16:03:16.892Z] [ERROR] [W0] [C78340] [object Object]
+────────────────────────────────────────────────────────

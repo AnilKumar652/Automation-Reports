@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C52161]
+Title: Verify Credential Added in Training Appears in Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:52:01.558Z] [INFO] [W1] [C52161] [Admin] → Open Personnel List page
+[2026-12-11T15:52:03.826Z] [INFO] [W1] [C52161] [Admin] ✓ Open Personnel List page (2268ms)
+[2026-12-11T15:52:03.827Z] [INFO] [W1] [C52161] [Admin] → Search personnel list for "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C52161]
+Status: FAILED
+Duration: 32752ms
+[2026-12-11T15:52:34.109Z] [ERROR] [W1] [C52161] [object Object]
+────────────────────────────────────────────────────────

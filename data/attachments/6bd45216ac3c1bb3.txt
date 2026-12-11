@@ -1,0 +1,13 @@
+[2026-12-11T16:29:34.701Z] [ERROR] [W0] [C22680549] [Admin] ✗ Wait until Add Training Category modal heading is hidden (60023ms)
+[2026-12-11T16:29:34.702Z] [ERROR] [W0] [C22680549] Locator: text=Add Training Category
+[2026-12-11T16:29:34.702Z] [ERROR] [W0] [C22680549] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('text=Add Training Category') to be hidden
+    123 × locator resolved to visible <h2 class="header__container__title-section__title-container__title"> Add Training Category </h2>
+
+[2026-12-11T16:29:34.702Z] [ERROR] [W0] [C22680549] [Admin] ✗ Create category "Handmade Toys" (62019ms)
+[2026-12-11T16:29:34.702Z] [ERROR] [W0] [C22680549] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('text=Add Training Category') to be hidden
+    123 × locator resolved to visible <h2 class="header__container__title-section__title-container__title"> Add Training Category </h2>
+

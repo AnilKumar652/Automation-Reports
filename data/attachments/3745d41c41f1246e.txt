@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877543]
+Title: Verify user can add an organization position
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-11T15:42:09.115Z] [INFO] [W1] [C5877543] [Admin] → Open Agency Setup Organization page
+[2026-12-11T15:42:13.286Z] [INFO] [W1] [C5877543] [Admin] ✓ Open Agency Setup Organization page (4171ms)
+[2026-12-11T15:42:13.290Z] [INFO] [W1] [C5877543] [Admin] → Is Agency Setup Organization Ready
+[2026-12-11T15:42:14.381Z] [INFO] [W1] [C5877543] [Admin] ✓ Is Agency Setup Organization Ready (1091ms)
+[2026-12-11T15:42:14.383Z] [INFO] [W1] [C5877543] [Admin] → Select Organization Positions tab
+[2026-12-11T15:42:14.734Z] [INFO] [W1] [C5877543] [Admin] ✓ Select Organization Positions tab (351ms)
+[2026-12-11T15:42:14.734Z] [INFO] [W1] [C5877543] [Admin] → Add organization position "Dynamic Research Supervisor"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877543]
+Status: FAILED
+Duration: 66475ms
+[2026-12-11T15:43:15.388Z] [ERROR] [W1] [C5877543] [object Object]
+────────────────────────────────────────────────────────

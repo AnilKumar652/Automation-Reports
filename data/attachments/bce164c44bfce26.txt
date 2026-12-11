@@ -1,0 +1,11 @@
+[2026-12-11T16:25:31.814Z] [ERROR] [W1] [C21852434] [Admin] ✗ Click First row checkbox (10004ms)
+[2026-12-11T16:25:31.814Z] [ERROR] [W1] [C21852434] Locator: role=treegrid >> [aria-label="Grid body"i] >> role=checkbox >> nth=0
+[2026-12-11T16:25:31.814Z] [ERROR] [W1] [C21852434] locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('role=treegrid').locator('[aria-label="Grid body"i]').locator('role=checkbox').first()
+
+[2026-12-11T16:25:31.814Z] [ERROR] [W1] [C21852434] [Admin] ✗ Select First Category Row (10004ms)
+[2026-12-11T16:25:31.814Z] [ERROR] [W1] [C21852434] locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('role=treegrid').locator('[aria-label="Grid body"i]').locator('role=checkbox').first()
+

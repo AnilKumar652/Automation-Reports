@@ -1,0 +1,15 @@
+[2026-12-11T15:49:24.963Z] [ERROR] [W1] [C22181794] [Super Admin] ✗ Wait until Save global credential button is hidden (60005ms)
+[2026-12-11T15:49:24.964Z] [ERROR] [W1] [C22181794] Locator: [data-testid="global-credential-form-save"]
+[2026-12-11T15:49:24.964Z] [ERROR] [W1] [C22181794] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    3 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" disabled="disabled" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+    120 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+
+[2026-12-11T15:49:24.964Z] [ERROR] [W1] [C22181794] [Super Admin] ✗ Create global credential "blockchains Certificate" (63674ms)
+[2026-12-11T15:49:24.964Z] [ERROR] [W1] [C22181794] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    3 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" disabled="disabled" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+    120 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+

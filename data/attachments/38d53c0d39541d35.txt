@@ -1,0 +1,13 @@
+[2026-12-11T16:27:09.911Z] [ERROR] [W0] [C21852431] [Admin] ✗ Wait until Edit Training Category modal heading is hidden (60025ms)
+[2026-12-11T16:27:09.911Z] [ERROR] [W0] [C21852431] Locator: text=Edit Training Category
+[2026-12-11T16:27:09.911Z] [ERROR] [W0] [C21852431] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('text=Edit Training Category') to be hidden
+    123 × locator resolved to visible <h2 class="header__container__title-section__title-container__title"> Edit Training Category </h2>
+
+[2026-12-11T16:27:09.911Z] [ERROR] [W0] [C21852431] [Admin] ✗ Edit Category (60481ms)
+[2026-12-11T16:27:09.911Z] [ERROR] [W0] [C21852431] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('text=Edit Training Category') to be hidden
+    123 × locator resolved to visible <h2 class="header__container__title-section__title-container__title"> Edit Training Category </h2>
+
