@@ -1,0 +1,10 @@
+[2026-12-19T05:55:44.303Z] [ERROR] [W0] [C52165] [Admin] ✗ Select first available linked training plan (10006ms)
+[2026-12-19T05:55:44.303Z] [ERROR] [W0] [C52165] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-19T05:55:44.304Z] [ERROR] [W0] [C52165] [Admin] ✗ Create agency credential "smart contracts Credential" (14563ms)
+[2026-12-19T05:55:44.304Z] [ERROR] [W0] [C52165] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

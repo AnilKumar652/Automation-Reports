@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45059]
+Title: Create/Edit Station Groups
+────────────────────────────────────────────────────────
+[2026-12-19T05:47:14.110Z] [INFO] [W1] [C45059] [Admin] → Open Asset Management Setup Location Groups page
+[2026-12-19T05:47:24.375Z] [INFO] [W1] [C45059] [Admin] ✓ Open Asset Management Setup Location Groups page (10265ms)
+[2026-12-19T05:47:24.380Z] [INFO] [W1] [C45059] [Admin] → Is Location Groups List Ready
+[2026-12-19T05:47:24.428Z] [INFO] [W1] [C45059] [Admin] ✓ Is Location Groups List Ready (48ms)
+[2026-12-19T05:47:24.441Z] [INFO] [W1] [C45059] [Admin] → Create location group "Polk County Unit"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45059]
+Status: FAILED
+Duration: 71382ms
+[2026-12-19T05:48:25.222Z] [ERROR] [W1] [C45059] [object Object]
+────────────────────────────────────────────────────────

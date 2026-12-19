@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877543]
+Title: Verify user can add an organization position
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:42:42.233Z] [INFO] [W0] [C5877543] [Admin] → Open Agency Setup Organization page
+[2026-12-19T05:42:48.416Z] [INFO] [W0] [C5877543] [Admin] ✓ Open Agency Setup Organization page (6183ms)
+[2026-12-19T05:42:48.426Z] [INFO] [W0] [C5877543] [Admin] → Is Agency Setup Organization Ready
+[2026-12-19T05:42:48.492Z] [INFO] [W0] [C5877543] [Admin] ✓ Is Agency Setup Organization Ready (66ms)
+[2026-12-19T05:42:48.507Z] [INFO] [W0] [C5877543] [Admin] → Select Organization Positions tab
+[2026-12-19T05:42:52.737Z] [INFO] [W0] [C5877543] [Admin] ✓ Select Organization Positions tab (4230ms)
+[2026-12-19T05:42:52.737Z] [INFO] [W0] [C5877543] [Admin] → Add organization position "Global Factors Engineer"
+[2026-12-19T05:42:54.525Z] [INFO] [W0] [C5877543] [Admin] ✓ Add organization position "Global Factors Engineer" (1788ms)
+[2026-12-19T05:42:54.526Z] [INFO] [W0] [C5877543] [Admin] → Organization Row Visible
+[2026-12-19T05:42:54.592Z] [INFO] [W0] [C5877543] [Admin] ✓ Organization Row Visible (66ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877543]
+Status: PASSED
+Duration: 12636ms
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58113]
+Title: Verify second edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:59:47.414Z] [INFO] [W0] [C58113] [Admin] → Prepare and assign credential "paradigms License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58113]
+Status: FAILED
+Duration: 38723ms
+[2026-12-19T06:00:26.024Z] [ERROR] [W0] [C58113] [object Object]
+────────────────────────────────────────────────────────

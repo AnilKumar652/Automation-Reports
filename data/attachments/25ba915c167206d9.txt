@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181794]
+Title: Verify imported Global Credential does not require State / Province at agency level
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:50:07.135Z] [INFO] [W0] [C22181794] [Super Admin] → Open Global Credentials page
+[2026-12-19T05:50:12.016Z] [INFO] [W0] [C22181794] [Super Admin] ✓ Open Global Credentials page (4881ms)
+[2026-12-19T05:50:12.017Z] [INFO] [W0] [C22181794] [Super Admin] → Create global credential "users Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181794]
+Status: FAILED
+Duration: 74016ms
+[2026-12-19T05:51:20.271Z] [ERROR] [W0] [C22181794] [object Object]
+────────────────────────────────────────────────────────

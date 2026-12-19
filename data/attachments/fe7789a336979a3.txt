@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:30:47.200Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:30:54.659Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (7459ms)
+[2026-12-19T06:30:54.666Z] [INFO] [W0] [C21852432] [Admin] → Create category "Feil - Terry Luxurious Kids"
+[2026-12-19T06:30:56.898Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Feil - Terry Luxurious Kids" (2232ms)
+[2026-12-19T06:30:56.899Z] [INFO] [W0] [C21852432] [Admin] → Create category "Feil - Terry Incredible Automotive"
+[2026-12-19T06:30:58.420Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Feil - Terry Incredible Automotive" (1521ms)
+[2026-12-19T06:30:58.420Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:30:58.555Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (135ms)
+[2026-12-19T06:30:58.555Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Feil - Terry" (matching results)
+[2026-12-19T06:30:59.900Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Feil - Terry" (matching results) (1345ms)
+[2026-12-19T06:30:59.901Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2026-12-19T06:30:59.958Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (57ms)
+[2026-12-19T06:30:59.973Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-19T06:31:00.210Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (237ms)
+[2026-12-19T06:31:00.211Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:00.544Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (332ms)
+[2026-12-19T06:31:00.545Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:00.647Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (102ms)
+[2026-12-19T06:31:00.648Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-19T06:31:00.968Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (320ms)
+[2026-12-19T06:31:00.968Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-19T06:31:01.030Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (62ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852432]
+Status: FAILED
+Duration: 14076ms
+[2026-12-19T06:31:01.158Z] [ERROR] [W0] [C21852432] [object Object]
+────────────────────────────────────────────────────────

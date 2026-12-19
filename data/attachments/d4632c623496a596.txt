@@ -1,0 +1,10 @@
+[2026-12-19T05:57:39.260Z] [ERROR] [W1] [C5701947] [Admin] ✗ Enable Personnel Record for "halFD@firstduesizeup.com" (30177ms)
+[2026-12-19T05:57:39.260Z] [ERROR] [W1] [C5701947] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+
+[2026-12-19T05:57:39.264Z] [ERROR] [W1] [C5701947] [Admin] ✗ Prepare and assign credential "smart contracts Certificate" to personnel "Ravi Last" (32585ms)
+[2026-12-19T05:57:39.264Z] [ERROR] [W1] [C5701947] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+

@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852434]
+Title: Verify deactivate, delete confirmation cancel, and bulk delete affordance on category rows
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:31:34.320Z] [INFO] [W0] [C21852434] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:31:38.061Z] [INFO] [W0] [C21852434] [Admin] ✓ Open Training Setup Categories page (3741ms)
+[2026-12-19T06:31:38.062Z] [INFO] [W0] [C21852434] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:39.395Z] [INFO] [W0] [C21852434] [Admin] ✓ Categories grid contains records verified (1333ms)
+[2026-12-19T06:31:39.395Z] [INFO] [W0] [C21852434] [Admin] → Open First Row Delete Dialog
+[2026-12-19T06:31:39.525Z] [INFO] [W0] [C21852434] [Admin] ✓ Open First Row Delete Dialog (130ms)
+[2026-12-19T06:31:39.525Z] [INFO] [W0] [C21852434] [Admin] → Is Delete Category Modal Open
+[2026-12-19T06:31:39.578Z] [INFO] [W0] [C21852434] [Admin] ✓ Is Delete Category Modal Open (53ms)
+[2026-12-19T06:31:39.587Z] [INFO] [W0] [C21852434] [Admin] → Cancel Delete Category Dialog
+[2026-12-19T06:31:39.797Z] [INFO] [W0] [C21852434] [Admin] ✓ Cancel Delete Category Dialog (210ms)
+[2026-12-19T06:31:39.797Z] [INFO] [W0] [C21852434] [Admin] → Is Delete Category Modal Open
+[2026-12-19T06:31:39.825Z] [INFO] [W0] [C21852434] [Admin] ✓ Is Delete Category Modal Open (28ms)
+[2026-12-19T06:31:39.826Z] [INFO] [W0] [C21852434] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:39.847Z] [INFO] [W0] [C21852434] [Admin] ✓ Categories grid contains records verified (21ms)
+[2026-12-19T06:31:39.848Z] [INFO] [W0] [C21852434] [Admin] → Select First Category Row
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852434]
+Status: FAILED
+Duration: 15842ms
+[2026-12-19T06:31:49.913Z] [ERROR] [W0] [C21852434] [object Object]
+────────────────────────────────────────────────────────

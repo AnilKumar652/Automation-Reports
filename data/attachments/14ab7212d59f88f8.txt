@@ -1,0 +1,24 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:31:52.963Z] [INFO] [W0] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:31:55.817Z] [INFO] [W0] [C21852435] [Admin] ✓ Open Training Setup Categories page (2854ms)
+[2026-12-19T06:31:55.818Z] [INFO] [W0] [C21852435] [Admin] → Create category "Sleek Automotive"
+[2026-12-19T06:31:57.969Z] [INFO] [W0] [C21852435] [Admin] ✓ Create category "Sleek Automotive" (2151ms)
+[2026-12-19T06:31:57.969Z] [INFO] [W0] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:58.003Z] [INFO] [W0] [C21852435] [Admin] ✓ Categories grid contains records verified (34ms)
+[2026-12-19T06:31:58.003Z] [INFO] [W0] [C21852435] [Admin] → Search categories by name "Sleek Automotive" (exact match)
+[2026-12-19T06:31:58.747Z] [INFO] [W0] [C21852435] [Admin] ✓ Search categories by name "Sleek Automotive" (exact match) (744ms)
+[2026-12-19T06:31:58.748Z] [INFO] [W0] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:31:58.757Z] [INFO] [W0] [C21852435] [Admin] ✓ Categories grid contains records verified (9ms)
+[2026-12-19T06:31:58.758Z] [INFO] [W0] [C21852435] [Admin] → Visible Category Names
+[2026-12-19T06:31:58.800Z] [INFO] [W0] [C21852435] [Admin] ✓ Visible Category Names (42ms)
+[2026-12-19T06:31:58.808Z] [INFO] [W0] [C21852435] [Admin] → Change category Is Active filter to "No"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852435]
+Status: FAILED
+Duration: 16118ms
+[2026-12-19T06:32:08.879Z] [ERROR] [W0] [C21852435] [object Object]
+────────────────────────────────────────────────────────

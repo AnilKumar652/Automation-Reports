@@ -1,0 +1,16 @@
+[2026-12-19T06:05:10.984Z] [ERROR] [W1] [C78340] [Admin] ✗ Wait until Asset management setup list row for "County Fermanagh Team" is visible (60005ms)
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] Locator: role=cell[name="County Fermanagh Team"i]
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Fermanagh Team"i]') to be visible
+
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] [Admin] ✗ Save equipment group "County Fermanagh Team" (60207ms)
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Fermanagh Team"i]') to be visible
+
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] [Admin] ✗ Create equipment group "County Fermanagh Team" (61984ms)
+[2026-12-19T06:05:10.985Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="County Fermanagh Team"i]') to be visible
+

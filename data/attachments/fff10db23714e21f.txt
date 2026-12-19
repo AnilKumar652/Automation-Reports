@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C10485260]
+Title: Verify autogenerate toggle for same credential type across different clients
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:48:43.802Z] [INFO] [W1] [C10485260] [Admin] → Open Agency Credentials page
+[2026-12-19T05:48:46.791Z] [INFO] [W1] [C10485260] [Admin] ✓ Open Agency Credentials page (2989ms)
+[2026-12-19T05:48:46.792Z] [INFO] [W1] [C10485260] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:48:46.837Z] [INFO] [W1] [C10485260] [Admin] ✓ Agency Credentials page is ready (45ms)
+[2026-12-19T05:48:46.844Z] [INFO] [W1] [C10485260] [Admin] → Create agency credential "initiatives Certificate"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C10485260]
+Status: FAILED
+Duration: 21054ms
+[2026-12-19T05:49:04.541Z] [ERROR] [W1] [C10485260] [object Object]
+────────────────────────────────────────────────────────

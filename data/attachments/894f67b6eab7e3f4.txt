@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C10485260]
+Title: Verify autogenerate toggle for same credential type across different clients
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:49:10.232Z] [INFO] [W1] [C10485260] [Admin] → Open Agency Credentials page
+[2026-12-19T05:49:14.931Z] [INFO] [W1] [C10485260] [Admin] ✓ Open Agency Credentials page (4699ms)
+[2026-12-19T05:49:14.933Z] [INFO] [W1] [C10485260] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:49:15.809Z] [INFO] [W1] [C10485260] [Admin] ✓ Agency Credentials page is ready (876ms)
+[2026-12-19T05:49:15.827Z] [INFO] [W1] [C10485260] [Admin] → Create agency credential "mindshare Certification"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C10485260]
+Status: FAILED
+Duration: 23585ms
+[2026-12-19T05:49:33.487Z] [ERROR] [W1] [C10485260] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,21 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C54133]
+Title: Verify mandatory field validations when saving a credential without required details
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:55:58.175Z] [INFO] [W1] [C54133] [Admin] → Open Agency Credentials page
+[2026-12-19T05:56:00.220Z] [INFO] [W1] [C54133] [Admin] ✓ Open Agency Credentials page (2045ms)
+[2026-12-19T05:56:00.220Z] [INFO] [W1] [C54133] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:56:00.233Z] [INFO] [W1] [C54133] [Admin] ✓ Agency Credentials page is ready (13ms)
+[2026-12-19T05:56:00.236Z] [INFO] [W1] [C54133] [Admin] → Open Add Credential form
+[2026-12-19T05:56:00.977Z] [INFO] [W1] [C54133] [Admin] ✓ Open Add Credential form (741ms)
+[2026-12-19T05:56:00.977Z] [INFO] [W1] [C54133] [Admin] → Submit Blank Agency Credential Form
+[2026-12-19T05:56:01.145Z] [INFO] [W1] [C54133] [Admin] ✓ Submit Blank Agency Credential Form (168ms)
+[2026-12-19T05:56:01.145Z] [INFO] [W1] [C54133] [Admin] → Credential Validation Dialog Text
+[2026-12-19T05:56:01.177Z] [INFO] [W1] [C54133] [Admin] ✓ Credential Validation Dialog Text (32ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C54133]
+Status: FAILED
+Duration: 3289ms
+[2026-12-19T05:56:02.517Z] [ERROR] [W1] [C54133] [object Object]
+────────────────────────────────────────────────────────

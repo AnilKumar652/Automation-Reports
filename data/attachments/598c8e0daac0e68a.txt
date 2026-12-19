@@ -1,0 +1,11 @@
+[2026-12-19T06:29:12.009Z] [ERROR] [W0] [C58123] [Admin] ✗ Wait until Scheduling setup list row for "Central Assurance" is visible (60010ms)
+[2026-12-19T06:29:12.009Z] [ERROR] [W0] [C58123] Locator: role=cell[name="Central Assurance"i]
+[2026-12-19T06:29:12.010Z] [ERROR] [W0] [C58123] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Central Assurance"i]') to be visible
+
+[2026-12-19T06:29:12.010Z] [ERROR] [W0] [C58123] [Admin] ✗ Create qualifier "Central Assurance" (67360ms)
+[2026-12-19T06:29:12.010Z] [ERROR] [W0] [C58123] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Central Assurance"i]') to be visible
+

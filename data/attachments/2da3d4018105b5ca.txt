@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877542]
+Title: Verify user can add an organization rank
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:40:12.892Z] [INFO] [W1] [C5877542] [Admin] → Open Agency Setup Organization page
+[2026-12-19T05:40:16.255Z] [INFO] [W1] [C5877542] [Admin] ✓ Open Agency Setup Organization page (3363ms)
+[2026-12-19T05:40:16.256Z] [INFO] [W1] [C5877542] [Admin] → Is Agency Setup Organization Ready
+[2026-12-19T05:40:16.313Z] [INFO] [W1] [C5877542] [Admin] ✓ Is Agency Setup Organization Ready (57ms)
+[2026-12-19T05:40:16.316Z] [INFO] [W1] [C5877542] [Admin] → Select Organization Rank tab
+[2026-12-19T05:40:16.672Z] [INFO] [W1] [C5877542] [Admin] ✓ Select Organization Rank tab (356ms)
+[2026-12-19T05:40:16.673Z] [INFO] [W1] [C5877542] [Admin] → Add organization rank "Paramedic"

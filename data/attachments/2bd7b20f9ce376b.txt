@@ -1,0 +1,8 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852430]
+Title: Verify user can add a category with a required name and optional associations
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:28:25.529Z] [INFO] [W1] [C21852430] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:28:28.517Z] [INFO] [W1] [C21852430] [Admin] ✓ Open Training Setup Categories page (2988ms)
+[2026-12-19T06:28:28.518Z] [INFO] [W1] [C21852430] [Admin] → Create category "Fantastic Beauty"

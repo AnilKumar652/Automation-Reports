@@ -1,0 +1,11 @@
+[2026-12-19T05:41:18.923Z] [ERROR] [W1] [C5877542] [Admin] ✗ Wait until Organization row for "Paramedic" is visible (60002ms)
+[2026-12-19T05:41:18.924Z] [ERROR] [W1] [C5877542] Locator: role=gridcell[name="Paramedic"i]
+[2026-12-19T05:41:18.924Z] [ERROR] [W1] [C5877542] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Paramedic"i]') to be visible
+
+[2026-12-19T05:41:18.924Z] [ERROR] [W1] [C5877542] [Admin] ✗ Add organization rank "Paramedic" (62251ms)
+[2026-12-19T05:41:18.924Z] [ERROR] [W1] [C5877542] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Paramedic"i]') to be visible
+

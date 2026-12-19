@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5883872]
+Title: Verify unique credential ID validation
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:01:59.574Z] [INFO] [W0] [C5883872] [Admin] → Open Agency Credentials page
+[2026-12-19T06:02:02.491Z] [INFO] [W0] [C5883872] [Admin] ✓ Open Agency Credentials page (2917ms)
+[2026-12-19T06:02:02.492Z] [INFO] [W0] [C5883872] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T06:02:02.509Z] [INFO] [W0] [C5883872] [Admin] ✓ Agency Credentials page is ready (17ms)
+[2026-12-19T06:02:02.517Z] [INFO] [W0] [C5883872] [Admin] → Create agency credential "deliverables Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5883872]
+Status: FAILED
+Duration: 20582ms
+[2026-12-19T06:02:19.728Z] [ERROR] [W0] [C5883872] [object Object]
+────────────────────────────────────────────────────────

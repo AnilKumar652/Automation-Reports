@@ -1,0 +1,16 @@
+[2026-12-19T05:46:57.535Z] [ERROR] [W1] [C45059] [Admin] ✗ Wait until Asset management setup list row for "Gloucestershire Group" is visible (60011ms)
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] Locator: role=cell[name="Gloucestershire Group"i]
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gloucestershire Group"i]') to be visible
+
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] [Admin] ✗ Save location group "Gloucestershire Group" (60288ms)
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gloucestershire Group"i]') to be visible
+
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] [Admin] ✗ Create location group "Gloucestershire Group" (63241ms)
+[2026-12-19T05:46:57.536Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gloucestershire Group"i]') to be visible
+

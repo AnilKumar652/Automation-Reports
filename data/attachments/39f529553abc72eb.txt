@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181792]
+Title: Verify State / Province is optional when creating a regular credential
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:49:10.718Z] [INFO] [W0] [C22181792] [Admin] → Open Agency Credentials page
+[2026-12-19T05:49:14.455Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Agency Credentials page (3737ms)
+[2026-12-19T05:49:14.455Z] [INFO] [W0] [C22181792] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:49:14.543Z] [INFO] [W0] [C22181792] [Admin] ✓ Agency Credentials page is ready (88ms)
+[2026-12-19T05:49:14.556Z] [INFO] [W0] [C22181792] [Admin] → Open Add Credential form
+[2026-12-19T05:49:18.693Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Add Credential form (4137ms)
+[2026-12-19T05:49:18.694Z] [INFO] [W0] [C22181792] [Admin] → State Province Mandatory Indicator
+[2026-12-19T05:49:18.763Z] [INFO] [W0] [C22181792] [Admin] ✓ State Province Mandatory Indicator (69ms)
+[2026-12-19T05:49:18.767Z] [INFO] [W0] [C22181792] [Admin] → Create agency credential "mindshare Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181792]
+Status: FAILED
+Duration: 21555ms
+[2026-12-19T05:49:32.048Z] [ERROR] [W0] [C22181792] [object Object]
+────────────────────────────────────────────────────────

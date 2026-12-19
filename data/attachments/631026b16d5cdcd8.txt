@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-19T05:45:48.364Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-19T05:45:52.116Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3752ms)
+[2026-12-19T05:45:52.121Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-19T05:45:52.322Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (201ms)
+[2026-12-19T05:45:52.342Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "Jackson County Team"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 68873ms
+[2026-12-19T05:46:56.911Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

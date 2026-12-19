@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C52165]
+Title: Verify duplicate credential name validation on create
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:55:27.735Z] [INFO] [W0] [C52165] [Admin] → Open Agency Credentials page
+[2026-12-19T05:55:29.718Z] [INFO] [W0] [C52165] [Admin] ✓ Open Agency Credentials page (1983ms)
+[2026-12-19T05:55:29.718Z] [INFO] [W0] [C52165] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:55:29.737Z] [INFO] [W0] [C52165] [Admin] ✓ Agency Credentials page is ready (19ms)
+[2026-12-19T05:55:29.741Z] [INFO] [W0] [C52165] [Admin] → Create agency credential "smart contracts Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C52165]
+Status: FAILED
+Duration: 16826ms
+[2026-12-19T05:55:44.358Z] [ERROR] [W0] [C52165] [object Object]
+────────────────────────────────────────────────────────

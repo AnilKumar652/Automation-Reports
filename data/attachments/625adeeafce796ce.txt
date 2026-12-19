@@ -1,0 +1,16 @@
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] [Admin] ✗ Wait until Asset management setup list row for "Cleveland Group" is visible (60062ms)
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] Locator: role=cell[name="Cleveland Group"i]
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Cleveland Group"i]') to be visible
+
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] [Admin] ✗ Save equipment group "Cleveland Group" (60229ms)
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Cleveland Group"i]') to be visible
+
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] [Admin] ✗ Create equipment group "Cleveland Group" (61771ms)
+[2026-12-19T05:48:26.581Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Cleveland Group"i]') to be visible
+

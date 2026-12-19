@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:32:11.165Z] [INFO] [W0] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:32:17.738Z] [INFO] [W0] [C21852435] [Admin] ✓ Open Training Setup Categories page (6573ms)
+[2026-12-19T06:32:17.750Z] [INFO] [W0] [C21852435] [Admin] → Create category "Unbranded Computers"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852435]
+Status: FAILED
+Duration: 68506ms
+[2026-12-19T06:33:19.427Z] [ERROR] [W0] [C21852435] [object Object]
+────────────────────────────────────────────────────────

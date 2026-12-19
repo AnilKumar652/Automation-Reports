@@ -1,0 +1,19 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C15628545]
+Title: Verify user can create a dispatch unit
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:03:49.361Z] [INFO] [W1] [C15628545] [Admin] → Open Dispatch Unit list page
+[2026-12-19T06:03:52.373Z] [INFO] [W1] [C15628545] [Admin] ✓ Open Dispatch Unit list page (3012ms)
+[2026-12-19T06:03:52.375Z] [INFO] [W1] [C15628545] [Admin] → Is Dispatch Unit List Ready
+[2026-12-19T06:03:52.685Z] [INFO] [W1] [C15628545] [Admin] ✓ Is Dispatch Unit List Ready (310ms)
+[2026-12-19T06:03:52.689Z] [INFO] [W1] [C15628545] [Admin] → Open new dispatch unit form
+[2026-12-19T06:03:56.398Z] [INFO] [W1] [C15628545] [Admin] ✓ Open new dispatch unit form (3709ms)
+[2026-12-19T06:03:56.398Z] [INFO] [W1] [C15628545] [Admin] → Fill dispatch unit form for code "AU177517"
+[2026-12-19T06:03:57.006Z] [INFO] [W1] [C15628545] [Admin] ✓ Fill dispatch unit form for code "AU177517" (608ms)
+[2026-12-19T06:03:57.006Z] [INFO] [W1] [C15628545] [Admin] → Submit dispatch unit create form
+[2026-12-19T06:04:00.696Z] [INFO] [W1] [C15628545] [Admin] ✓ Submit dispatch unit create form (3690ms)
+[2026-12-19T06:04:00.698Z] [INFO] [W1] [C15628545] [Admin] → Search dispatch units by name "Rescue 74"
+[2026-12-19T06:04:02.731Z] [INFO] [W1] [C15628545] [Admin] ✓ Search dispatch units by name "Rescue 74" (2033ms)
+[2026-12-19T06:04:02.732Z] [INFO] [W1] [C15628545] [Admin] → Dispatch Unit Row Visible
+[2026-12-19T06:04:02.856Z] [INFO] [W1] [C15628545] [Admin] ✓ Dispatch Unit Row Visible (124ms)

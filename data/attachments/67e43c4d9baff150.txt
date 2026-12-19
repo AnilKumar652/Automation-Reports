@@ -1,0 +1,24 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852430]
+Title: Verify user can add a category with a required name and optional associations
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:29:37.093Z] [INFO] [W1] [C21852430] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:29:40.798Z] [INFO] [W1] [C21852430] [Admin] ✓ Open Training Setup Categories page (3705ms)
+[2026-12-19T06:29:40.799Z] [INFO] [W1] [C21852430] [Admin] → Create category "Small Sports"
+[2026-12-19T06:29:42.728Z] [INFO] [W1] [C21852430] [Admin] ✓ Create category "Small Sports" (1929ms)
+[2026-12-19T06:29:42.728Z] [INFO] [W1] [C21852430] [Admin] → Search categories by name "Small Sports" (exact match)
+[2026-12-19T06:29:43.795Z] [INFO] [W1] [C21852430] [Admin] ✓ Search categories by name "Small Sports" (exact match) (1067ms)
+[2026-12-19T06:29:43.796Z] [INFO] [W1] [C21852430] [Admin] → Category Row Visible
+[2026-12-19T06:29:43.825Z] [INFO] [W1] [C21852430] [Admin] ✓ Category Row Visible (29ms)
+[2026-12-19T06:29:43.831Z] [INFO] [W1] [C21852430] [Admin] → Open Edit Category Modal
+[2026-12-19T06:29:44.052Z] [INFO] [W1] [C21852430] [Admin] ✓ Open Edit Category Modal (221ms)
+[2026-12-19T06:29:44.052Z] [INFO] [W1] [C21852430] [Admin] → Is Edit Category Modal Open
+[2026-12-19T06:29:44.084Z] [INFO] [W1] [C21852430] [Admin] ✓ Is Edit Category Modal Open (32ms)
+[2026-12-19T06:29:44.086Z] [INFO] [W1] [C21852430] [Admin] → Category Modal Name Value
+[2026-12-19T06:29:44.138Z] [INFO] [W1] [C21852430] [Admin] ✓ Category Modal Name Value (52ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852430]
+Status: PASSED
+Duration: 7337ms
+────────────────────────────────────────────────────────

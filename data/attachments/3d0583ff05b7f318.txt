@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:39:59.497Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2026-12-19T05:40:06.263Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (6766ms)
+[2026-12-19T05:40:06.269Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2026-12-19T05:40:06.432Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (163ms)
+[2026-12-19T05:40:06.461Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2026-12-19T05:40:08.845Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (2384ms)
+[2026-12-19T05:40:08.845Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Jewelry"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 71771ms
+[2026-12-19T05:41:10.970Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

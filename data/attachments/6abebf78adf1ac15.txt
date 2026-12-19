@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:31:04.609Z] [INFO] [W1] [C21852431] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:31:14.137Z] [INFO] [W1] [C21852431] [Admin] ✓ Open Training Setup Categories page (9528ms)
+[2026-12-19T06:31:14.141Z] [INFO] [W1] [C21852431] [Admin] → Create category "Unbranded Books"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852431]
+Status: FAILED
+Duration: 71348ms
+[2026-12-19T06:32:15.617Z] [ERROR] [W1] [C21852431] [object Object]
+────────────────────────────────────────────────────────

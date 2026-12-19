@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5883872]
+Title: Verify unique credential ID validation
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:02:22.355Z] [INFO] [W0] [C5883872] [Admin] → Open Agency Credentials page
+[2026-12-19T06:02:25.110Z] [INFO] [W0] [C5883872] [Admin] ✓ Open Agency Credentials page (2755ms)
+[2026-12-19T06:02:25.111Z] [INFO] [W0] [C5883872] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T06:02:25.148Z] [INFO] [W0] [C5883872] [Admin] ✓ Agency Credentials page is ready (37ms)
+[2026-12-19T06:02:25.156Z] [INFO] [W0] [C5883872] [Admin] → Create agency credential "e-commerce Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5883872]
+Status: FAILED
+Duration: 17660ms
+[2026-12-19T06:02:39.754Z] [ERROR] [W0] [C5883872] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58114]
+Title: Verify third edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:59:58.046Z] [INFO] [W1] [C58114] [Admin] → Prepare and assign credential "e-commerce Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58114]
+Status: FAILED
+Duration: 32300ms
+[2026-12-19T06:00:30.182Z] [ERROR] [W1] [C58114] [object Object]
+────────────────────────────────────────────────────────

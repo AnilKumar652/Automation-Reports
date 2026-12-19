@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22670970]
+Title: Verify status tabs filter credentials on My Credentials page
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:07:42.627Z] [INFO] [W1] [C22670970] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22670970]
+Status: FAILED
+Duration: 60714ms
+[2026-12-19T06:08:43.100Z] [ERROR] [W1] [C22670970] [object Object]
+────────────────────────────────────────────────────────

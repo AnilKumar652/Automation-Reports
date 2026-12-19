@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22682823]
+Title: Verify Progress column displays completion percentage for credentials with requirements
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:22:45.661Z] [INFO] [W0] [C22682823] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22682823]
+Status: FAILED
+Duration: 60583ms
+[2026-12-19T06:23:45.990Z] [ERROR] [W0] [C22682823] [object Object]
+────────────────────────────────────────────────────────

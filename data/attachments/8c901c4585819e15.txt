@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C54656]
+Title: Verify single unused credential can be deleted
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:56:32.574Z] [INFO] [W0] [C54656] [Admin] → Open Agency Credentials page
+[2026-12-19T05:56:35.130Z] [INFO] [W0] [C54656] [Admin] ✓ Open Agency Credentials page (2556ms)
+[2026-12-19T05:56:35.130Z] [INFO] [W0] [C54656] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:56:35.184Z] [INFO] [W0] [C54656] [Admin] ✓ Agency Credentials page is ready (54ms)
+[2026-12-19T05:56:35.189Z] [INFO] [W0] [C54656] [Admin] → Create agency credential "e-commerce Certificate"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C54656]
+Status: FAILED
+Duration: 22643ms
+[2026-12-19T05:56:54.996Z] [ERROR] [W0] [C54656] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877542]
+Title: Verify user can add an organization rank
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:41:34.512Z] [INFO] [W1] [C5877542] [Admin] → Open Agency Setup Organization page
+[2026-12-19T05:41:40.767Z] [INFO] [W1] [C5877542] [Admin] ✓ Open Agency Setup Organization page (6255ms)
+[2026-12-19T05:41:40.769Z] [INFO] [W1] [C5877542] [Admin] → Is Agency Setup Organization Ready
+[2026-12-19T05:41:40.856Z] [INFO] [W1] [C5877542] [Admin] ✓ Is Agency Setup Organization Ready (87ms)
+[2026-12-19T05:41:40.858Z] [INFO] [W1] [C5877542] [Admin] → Select Organization Rank tab
+[2026-12-19T05:41:41.311Z] [INFO] [W1] [C5877542] [Admin] ✓ Select Organization Rank tab (453ms)
+[2026-12-19T05:41:41.311Z] [INFO] [W1] [C5877542] [Admin] → Add organization rank "Firefighter"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877542]
+Status: FAILED
+Duration: 68158ms
+[2026-12-19T05:42:42.429Z] [ERROR] [W1] [C5877542] [object Object]
+────────────────────────────────────────────────────────

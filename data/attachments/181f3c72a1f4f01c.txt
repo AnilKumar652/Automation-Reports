@@ -1,0 +1,16 @@
+[2026-12-19T05:45:32.205Z] [ERROR] [W1] [C45556] [Admin] ✗ Wait until Asset management setup list row for "Gwent Group" is visible (60027ms)
+[2026-12-19T05:45:32.205Z] [ERROR] [W1] [C45556] Locator: role=cell[name="Gwent Group"i]
+[2026-12-19T05:45:32.205Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gwent Group"i]') to be visible
+
+[2026-12-19T05:45:32.206Z] [ERROR] [W1] [C45556] [Admin] ✗ Save apparatus group "Gwent Group" (60162ms)
+[2026-12-19T05:45:32.206Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gwent Group"i]') to be visible
+
+[2026-12-19T05:45:32.206Z] [ERROR] [W1] [C45556] [Admin] ✗ Create apparatus group "Gwent Group" (63348ms)
+[2026-12-19T05:45:32.206Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Gwent Group"i]') to be visible
+

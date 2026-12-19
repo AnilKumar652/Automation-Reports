@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C54659]
+Title: Verify in-use credential cannot be deleted
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:57:20.795Z] [INFO] [W0] [C54659] [Admin] → Open Agency Credentials page
+[2026-12-19T05:57:23.313Z] [INFO] [W0] [C54659] [Admin] ✓ Open Agency Credentials page (2518ms)
+[2026-12-19T05:57:23.314Z] [INFO] [W0] [C54659] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T05:57:23.468Z] [INFO] [W0] [C54659] [Admin] ✓ Agency Credentials page is ready (154ms)
+[2026-12-19T05:57:23.473Z] [INFO] [W0] [C54659] [Admin] → Create agency credential "lifetime value Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C54659]
+Status: FAILED
+Duration: 16959ms
+[2026-12-19T05:57:37.529Z] [ERROR] [W0] [C54659] [object Object]
+────────────────────────────────────────────────────────

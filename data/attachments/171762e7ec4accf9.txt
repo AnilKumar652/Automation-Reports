@@ -1,0 +1,10 @@
+[2026-12-19T05:56:59.650Z] [ERROR] [W1] [C54657] [Admin] ✗ Select first available linked training plan (10029ms)
+[2026-12-19T05:56:59.650Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-19T05:56:59.651Z] [ERROR] [W1] [C54657] [Admin] ✗ Create agency credential "Ward, Klein and Cummings-1" (14351ms)
+[2026-12-19T05:56:59.651Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

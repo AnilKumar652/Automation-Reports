@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:30:39.101Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:30:42.029Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (2928ms)
+[2026-12-19T06:30:42.032Z] [INFO] [W0] [C21852432] [Admin] → Create category "Schaden, Heller and Gulgowski Incredible Kids"
+[2026-12-19T06:30:43.740Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Schaden, Heller and Gulgowski Incredible Kids" (1708ms)
+[2026-12-19T06:30:43.740Z] [INFO] [W0] [C21852432] [Admin] → Create category "Schaden, Heller and Gulgowski Fresh Grocery"
+[2026-12-19T06:30:44.371Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Schaden, Heller and Gulgowski Fresh Grocery" (631ms)
+[2026-12-19T06:30:44.371Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:30:44.385Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (14ms)
+[2026-12-19T06:30:44.392Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Schaden, Heller and Gulgowski" (matching results)
+[2026-12-19T06:30:45.381Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Schaden, Heller and Gulgowski" (matching results) (989ms)
+[2026-12-19T06:30:45.381Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2026-12-19T06:30:45.411Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (30ms)
+[2026-12-19T06:30:45.415Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-19T06:30:45.478Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (63ms)
+[2026-12-19T06:30:45.478Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:30:45.484Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (6ms)
+[2026-12-19T06:30:45.485Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:30:45.490Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (5ms)
+[2026-12-19T06:30:45.490Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-19T06:30:45.710Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (220ms)
+[2026-12-19T06:30:45.711Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-19T06:30:45.741Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (30ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852432]
+Status: FAILED
+Duration: 6913ms
+[2026-12-19T06:30:45.812Z] [ERROR] [W0] [C21852432] [object Object]
+────────────────────────────────────────────────────────

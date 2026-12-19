@@ -1,0 +1,16 @@
+[2026-12-19T05:44:02.721Z] [ERROR] [W0] [C22779515] [Admin] ✗ Wait until Asset management setup list row for "Marshall County Team" is visible (60010ms)
+[2026-12-19T05:44:02.721Z] [ERROR] [W0] [C22779515] Locator: role=cell[name="Marshall County Team"i]
+[2026-12-19T05:44:02.721Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marshall County Team"i]') to be visible
+
+[2026-12-19T05:44:02.721Z] [ERROR] [W0] [C22779515] [Admin] ✗ Save apparatus group "Marshall County Team" (60173ms)
+[2026-12-19T05:44:02.721Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marshall County Team"i]') to be visible
+
+[2026-12-19T05:44:02.722Z] [ERROR] [W0] [C22779515] [Admin] ✗ Create apparatus group "Marshall County Team" (62881ms)
+[2026-12-19T05:44:02.722Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marshall County Team"i]') to be visible
+

@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:04:21.896Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2026-12-19T06:04:23.829Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (1933ms)
+[2026-12-19T06:04:23.829Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2026-12-19T06:04:23.867Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (38ms)
+[2026-12-19T06:04:23.871Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2026-12-19T06:04:25.685Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (1814ms)
+[2026-12-19T06:04:25.685Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2026-12-19T06:04:26.503Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (818ms)
+[2026-12-19T06:04:26.504Z] [INFO] [W0] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2026-12-19T06:04:27.541Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (1037ms)
+[2026-12-19T06:04:27.548Z] [INFO] [W0] [C77675] [Admin] → Create fire station "Halvorsonworth Fire Station"
+[2026-12-19T06:04:31.544Z] [INFO] [W0] [C77675] [Admin] ✓ Create fire station "Halvorsonworth Fire Station" (3996ms)
+[2026-12-19T06:04:31.545Z] [INFO] [W0] [C77675] [Admin] → Search fire stations by name "Halvorsonworth Fire Station"
+[2026-12-19T06:04:34.757Z] [INFO] [W0] [C77675] [Admin] ✓ Search fire stations by name "Halvorsonworth Fire Station" (3212ms)
+[2026-12-19T06:04:34.758Z] [INFO] [W0] [C77675] [Admin] → Fire Station Row Visible
+[2026-12-19T06:04:34.774Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Row Visible (16ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: PASSED
+Duration: 13125ms
+────────────────────────────────────────────────────────

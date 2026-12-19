@@ -1,0 +1,28 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C2796236]
+Title: Create Group with toggle "show on shift board" ON
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:27:51.060Z] [INFO] [W0] [C2796236] [Admin] → Open Scheduling Setup Groups page
+[2026-12-19T06:27:53.504Z] [INFO] [W0] [C2796236] [Admin] ✓ Open Scheduling Setup Groups page (2444ms)
+[2026-12-19T06:27:53.504Z] [INFO] [W0] [C2796236] [Admin] → Is Groups Page Ready
+[2026-12-19T06:27:53.555Z] [INFO] [W0] [C2796236] [Admin] ✓ Is Groups Page Ready (51ms)
+[2026-12-19T06:27:53.560Z] [INFO] [W0] [C2796236] [Admin] → Open create group form
+[2026-12-19T06:27:54.869Z] [INFO] [W0] [C2796236] [Admin] ✓ Open create group form (1309ms)
+[2026-12-19T06:27:54.869Z] [INFO] [W0] [C2796236] [Admin] → Fill group form for "Buckinghamshire Team"
+[2026-12-19T06:27:55.026Z] [INFO] [W0] [C2796236] [Admin] ✓ Fill group form for "Buckinghamshire Team" (157ms)
+[2026-12-19T06:27:55.026Z] [INFO] [W0] [C2796236] [Admin] → Group Show On Shift Board Toggle State
+[2026-12-19T06:27:55.052Z] [INFO] [W0] [C2796236] [Admin] ✓ Group Show On Shift Board Toggle State (26ms)
+[2026-12-19T06:27:55.058Z] [INFO] [W0] [C2796236] [Admin] → Ensure group show on shift board toggle is on
+[2026-12-19T06:27:55.094Z] [INFO] [W0] [C2796236] [Admin] ✓ Ensure group show on shift board toggle is on (36ms)
+[2026-12-19T06:27:55.094Z] [INFO] [W0] [C2796236] [Admin] → Save group "Buckinghamshire Team"
+[2026-12-19T06:27:56.046Z] [INFO] [W0] [C2796236] [Admin] ✓ Save group "Buckinghamshire Team" (952ms)
+[2026-12-19T06:27:56.047Z] [INFO] [W0] [C2796236] [Admin] → Group Created Success Message
+[2026-12-19T06:27:58.448Z] [INFO] [W0] [C2796236] [Admin] ✓ Group Created Success Message (2401ms)
+[2026-12-19T06:27:58.449Z] [INFO] [W0] [C2796236] [Admin] → Scheduling Setup Row Visible
+[2026-12-19T06:27:58.516Z] [INFO] [W0] [C2796236] [Admin] ✓ Scheduling Setup Row Visible (67ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C2796236]
+Status: PASSED
+Duration: 7714ms
+────────────────────────────────────────────────────────

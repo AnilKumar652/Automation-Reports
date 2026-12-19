@@ -1,0 +1,16 @@
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] [Admin] ✗ Click Is Active filter field dropdown trigger (10009ms)
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] Locator: [data-testid="training_setup_category_list-filter-is_active"] >> [title="Open dropdown"]
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="training_setup_category_list-filter-is_active"]').locator('[title="Open dropdown"]')
+
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] [Admin] ✗ Select "No" in Is Active filter field (10010ms)
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="training_setup_category_list-filter-is_active"]').locator('[title="Open dropdown"]')
+
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] [Admin] ✗ Change category Is Active filter to "No" (10027ms)
+[2026-12-19T06:32:08.835Z] [ERROR] [W0] [C21852435] locator.click: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="training_setup_category_list-filter-is_active"]').locator('[title="Open dropdown"]')
+

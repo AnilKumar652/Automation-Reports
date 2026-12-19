@@ -1,0 +1,30 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C7106606]
+Title: Verify credential types
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:02:51.433Z] [INFO] [W1] [C7106606] [Admin] → Open Agency Credentials page
+[2026-12-19T06:02:55.605Z] [INFO] [W1] [C7106606] [Admin] ✓ Open Agency Credentials page (4172ms)
+[2026-12-19T06:02:55.605Z] [INFO] [W1] [C7106606] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T06:02:55.693Z] [INFO] [W1] [C7106606] [Admin] ✓ Agency Credentials page is ready (88ms)
+[2026-12-19T06:02:55.703Z] [INFO] [W1] [C7106606] [Admin] → Open Add Credential form
+[2026-12-19T06:02:57.737Z] [INFO] [W1] [C7106606] [Admin] ✓ Open Add Credential form (2034ms)
+[2026-12-19T06:02:57.738Z] [INFO] [W1] [C7106606] [Admin] → Credential Type Options
+[2026-12-19T06:02:58.030Z] [INFO] [W1] [C7106606] [Admin] ✓ Credential Type Options (292ms)
+[2026-12-19T06:02:58.044Z] [INFO] [W1] [C7106606] [Admin] → Submit Blank Agency Credential Form
+[2026-12-19T06:02:58.246Z] [INFO] [W1] [C7106606] [Admin] ✓ Submit Blank Agency Credential Form (202ms)
+[2026-12-19T06:02:58.246Z] [INFO] [W1] [C7106606] [Admin] → Credential Validation Dialog Text
+[2026-12-19T06:02:58.274Z] [INFO] [W1] [C7106606] [Admin] ✓ Credential Validation Dialog Text (28ms)
+[2026-12-19T06:02:58.278Z] [INFO] [W1] [C7106606] [Admin] → Dismiss Credential Validation Dialog
+[2026-12-19T06:02:58.323Z] [INFO] [W1] [C7106606] [Admin] ✓ Dismiss Credential Validation Dialog (45ms)
+[2026-12-19T06:02:58.323Z] [INFO] [W1] [C7106606] [Admin] → Close Credential form
+[2026-12-19T06:02:58.508Z] [INFO] [W1] [C7106606] [Admin] ✓ Close Credential form (185ms)
+[2026-12-19T06:02:58.508Z] [INFO] [W1] [C7106606] [Admin] → Open Agency Credentials page
+[2026-12-19T06:02:59.458Z] [INFO] [W1] [C7106606] [Admin] ✓ Open Agency Credentials page (950ms)
+[2026-12-19T06:02:59.459Z] [INFO] [W1] [C7106606] [Admin] → Create agency credential "architectures Credential"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C7106606]
+Status: FAILED
+Duration: 20195ms
+[2026-12-19T06:03:11.347Z] [ERROR] [W1] [C7106606] [object Object]
+────────────────────────────────────────────────────────

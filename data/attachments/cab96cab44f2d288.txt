@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-19T05:47:14.881Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-19T05:47:22.399Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (7518ms)
+[2026-12-19T05:47:22.400Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-19T05:47:24.794Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (2394ms)
+[2026-12-19T05:47:24.810Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "Cleveland Group"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 71993ms
+[2026-12-19T05:48:26.651Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

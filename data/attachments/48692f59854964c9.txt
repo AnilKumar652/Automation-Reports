@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22670971]
+Title: Verify My Credentials grid displays all expected columns
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:07:59.303Z] [INFO] [W0] [C22670971] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22670971]
+Status: FAILED
+Duration: 60603ms
+[2026-12-19T06:08:59.646Z] [ERROR] [W0] [C22670971] [object Object]
+────────────────────────────────────────────────────────

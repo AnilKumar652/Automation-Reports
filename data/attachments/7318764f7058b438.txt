@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:00:33.296Z] [INFO] [W0] [C58122] [Admin] → Prepare and assign credential "blockchains Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58122]
+Status: FAILED
+Duration: 34442ms
+[2026-12-19T06:01:07.293Z] [ERROR] [W0] [C58122] [object Object]
+────────────────────────────────────────────────────────

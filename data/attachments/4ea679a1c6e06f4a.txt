@@ -1,0 +1,27 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852429]
+Title: Validate blank name shows validation when attempting to create a category
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:28:19.998Z] [INFO] [W1] [C21852429] [Admin] → Open Training Setup Categories page
+[2026-12-19T06:28:23.316Z] [INFO] [W1] [C21852429] [Admin] ✓ Open Training Setup Categories page (3318ms)
+[2026-12-19T06:28:23.316Z] [INFO] [W1] [C21852429] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:28:23.409Z] [INFO] [W1] [C21852429] [Admin] ✓ Categories grid contains records verified (93ms)
+[2026-12-19T06:28:23.410Z] [INFO] [W1] [C21852429] [Admin] → Open Add Category Modal
+[2026-12-19T06:28:24.623Z] [INFO] [W1] [C21852429] [Admin] ✓ Open Add Category Modal (1213ms)
+[2026-12-19T06:28:24.623Z] [INFO] [W1] [C21852429] [Admin] → Is Add Category Modal Open
+[2026-12-19T06:28:24.641Z] [INFO] [W1] [C21852429] [Admin] ✓ Is Add Category Modal Open (18ms)
+[2026-12-19T06:28:24.646Z] [INFO] [W1] [C21852429] [Admin] → Category Modal Name Value
+[2026-12-19T06:28:24.666Z] [INFO] [W1] [C21852429] [Admin] ✓ Category Modal Name Value (20ms)
+[2026-12-19T06:28:24.667Z] [INFO] [W1] [C21852429] [Admin] → Submit Blank Category Form
+[2026-12-19T06:28:24.794Z] [INFO] [W1] [C21852429] [Admin] ✓ Submit Blank Category Form (127ms)
+[2026-12-19T06:28:24.794Z] [INFO] [W1] [C21852429] [Admin] → Category Name Validation Error
+[2026-12-19T06:28:24.827Z] [INFO] [W1] [C21852429] [Admin] ✓ Category Name Validation Error (33ms)
+[2026-12-19T06:28:24.833Z] [INFO] [W1] [C21852429] [Admin] → Is Add Category Modal Open
+[2026-12-19T06:28:24.854Z] [INFO] [W1] [C21852429] [Admin] ✓ Is Add Category Modal Open (21ms)
+[2026-12-19T06:28:24.856Z] [INFO] [W1] [C21852429] [Admin] → Cancel Category Modal
+[2026-12-19T06:28:25.056Z] [INFO] [W1] [C21852429] [Admin] ✓ Cancel Category Modal (200ms)
+[2026-12-19T06:28:25.056Z] [INFO] [W1] [C21852429] [Admin] → Is Add Category Modal Open
+[2026-12-19T06:28:25.061Z] [INFO] [W1] [C21852429] [Admin] ✓ Is Add Category Modal Open (5ms)
+[2026-12-19T06:28:25.062Z] [INFO] [W1] [C21852429] [Admin] → Verify Categories grid contains records
+[2026-12-19T06:28:25.065Z] [INFO] [W1] [C21852429] [Admin] ✓ Categories grid contains records verified (3ms)

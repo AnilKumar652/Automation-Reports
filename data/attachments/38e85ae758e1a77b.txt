@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22682824]
+Title: Verify User can submit Upload External Credential with valid required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T06:24:44.807Z] [INFO] [W1] [C22682824] [Admin] → Open Agency Credentials page
+[2026-12-19T06:24:47.011Z] [INFO] [W1] [C22682824] [Admin] ✓ Open Agency Credentials page (2204ms)
+[2026-12-19T06:24:47.012Z] [INFO] [W1] [C22682824] [Admin] → Verify Agency Credentials page is ready
+[2026-12-19T06:24:47.034Z] [INFO] [W1] [C22682824] [Admin] ✓ Agency Credentials page is ready (22ms)
+[2026-12-19T06:24:47.038Z] [INFO] [W1] [C22682824] [Admin] → Create agency credential "paradigms Certification"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22682824]
+Status: FAILED
+Duration: 16508ms
+[2026-12-19T06:25:01.058Z] [ERROR] [W1] [C22682824] [object Object]
+────────────────────────────────────────────────────────

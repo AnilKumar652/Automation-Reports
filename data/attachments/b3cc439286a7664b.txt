@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181794]
+Title: Verify imported Global Credential does not require State / Province at agency level
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:51:41.482Z] [INFO] [W0] [C22181794] [Super Admin] → Open Global Credentials page
+[2026-12-19T05:51:51.158Z] [INFO] [W0] [C22181794] [Super Admin] ✓ Open Global Credentials page (9676ms)
+[2026-12-19T05:51:51.158Z] [INFO] [W0] [C22181794] [Super Admin] → Create global credential "lifetime value License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181794]
+Status: FAILED
+Duration: 82775ms
+[2026-12-19T05:53:03.093Z] [ERROR] [W0] [C22181794] [object Object]
+────────────────────────────────────────────────────────

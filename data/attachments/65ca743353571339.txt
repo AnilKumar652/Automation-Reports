@@ -1,0 +1,11 @@
+[2026-12-19T05:41:10.811Z] [ERROR] [W0] [C5877540] [Admin] ✗ Wait until Organization row for "Jewelry" is visible (60012ms)
+[2026-12-19T05:41:10.811Z] [ERROR] [W0] [C5877540] Locator: role=gridcell[name="Jewelry"i]
+[2026-12-19T05:41:10.812Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Jewelry"i]') to be visible
+
+[2026-12-19T05:41:10.812Z] [ERROR] [W0] [C5877540] [Admin] ✗ Add organization division "Jewelry" (61967ms)
+[2026-12-19T05:41:10.812Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Jewelry"i]') to be visible
+

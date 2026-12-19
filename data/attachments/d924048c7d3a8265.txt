@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-19T05:41:18.706Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2026-12-19T05:41:29.968Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (11260ms)
+[2026-12-19T05:41:29.990Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2026-12-19T05:41:30.559Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (569ms)
+[2026-12-19T05:41:30.567Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2026-12-19T05:41:30.867Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (299ms)
+[2026-12-19T05:41:30.867Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Grocery"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 74373ms
+[2026-12-19T05:42:32.842Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

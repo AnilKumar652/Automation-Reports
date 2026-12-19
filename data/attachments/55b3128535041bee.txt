@@ -1,0 +1,11 @@
+[2026-12-19T05:42:32.794Z] [ERROR] [W0] [C5877540] [Admin] ✗ Wait until Organization row for "Grocery" is visible (60608ms)
+[2026-12-19T05:42:32.794Z] [ERROR] [W0] [C5877540] Locator: role=gridcell[name="Grocery"i]
+[2026-12-19T05:42:32.794Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Grocery"i]') to be visible
+
+[2026-12-19T05:42:32.794Z] [ERROR] [W0] [C5877540] [Admin] ✗ Add organization division "Grocery" (61927ms)
+[2026-12-19T05:42:32.794Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Grocery"i]') to be visible
+
