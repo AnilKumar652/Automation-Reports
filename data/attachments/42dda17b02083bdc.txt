@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:26:43.715Z] [INFO] [W1] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:26:53.258Z] [INFO] [W1] [C21852432] [Admin] ✓ Open Training Setup Categories page (9543ms)
+[2026-12-26T07:26:53.262Z] [INFO] [W1] [C21852432] [Admin] → Create category "Raynor - Windler Incredible Computers"
+[2026-12-26T07:26:54.701Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Raynor - Windler Incredible Computers" (1439ms)
+[2026-12-26T07:26:54.701Z] [INFO] [W1] [C21852432] [Admin] → Create category "Raynor - Windler Practical Grocery"
+[2026-12-26T07:26:56.718Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Raynor - Windler Practical Grocery" (2017ms)
+[2026-12-26T07:26:56.718Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:26:56.799Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (81ms)
+[2026-12-26T07:26:56.799Z] [INFO] [W1] [C21852432] [Admin] → Search categories by name "Raynor - Windler" (matching results)
+[2026-12-26T07:26:58.307Z] [INFO] [W1] [C21852432] [Admin] ✓ Search categories by name "Raynor - Windler" (matching results) (1508ms)
+[2026-12-26T07:26:58.307Z] [INFO] [W1] [C21852432] [Admin] → Visible Category Names
+[2026-12-26T07:26:58.468Z] [INFO] [W1] [C21852432] [Admin] ✓ Visible Category Names (161ms)
+[2026-12-26T07:26:58.476Z] [INFO] [W1] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-26T07:26:58.597Z] [INFO] [W1] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (121ms)
+[2026-12-26T07:26:58.597Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:26:58.615Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (18ms)
+[2026-12-26T07:26:58.616Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:26:58.634Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (18ms)
+[2026-12-26T07:26:58.634Z] [INFO] [W1] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-26T07:26:59.193Z] [INFO] [W1] [C21852432] [Admin] ✓ Toggle Header Row Selection (559ms)
+[2026-12-26T07:26:59.193Z] [INFO] [W1] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-26T07:26:59.215Z] [INFO] [W1] [C21852432] [Admin] ✓ Selected Category Row Count (22ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852432]
+Status: FAILED
+Duration: 15901ms
+[2026-12-26T07:26:59.332Z] [ERROR] [W1] [C21852432] [object Object]
+────────────────────────────────────────────────────────

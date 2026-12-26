@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:27:48.972Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:27:52.600Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (3628ms)
+[2026-12-26T07:27:52.606Z] [INFO] [W0] [C22680549] [Admin] → Create category "Frozen Shoes"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22680549]
+Status: FAILED
+Duration: 65927ms
+[2026-12-26T07:28:54.643Z] [ERROR] [W0] [C22680549] [object Object]
+────────────────────────────────────────────────────────

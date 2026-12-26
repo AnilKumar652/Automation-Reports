@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:54:31.291Z] [INFO] [W0] [C58122] [Admin] → Prepare and assign credential "ROI Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58122]
+Status: FAILED
+Duration: 33887ms
+[2026-12-26T06:55:04.880Z] [ERROR] [W0] [C58122] [object Object]
+────────────────────────────────────────────────────────

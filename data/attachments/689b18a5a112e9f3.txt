@@ -1,0 +1,32 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852428]
+Title: Verify Training setup Categories page renders filters, grid, toolbar, and vertical setup navigation
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:23:25.978Z] [INFO] [W0] [C21852428] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:23:34.161Z] [INFO] [W0] [C21852428] [Admin] ✓ Open Training Setup Categories page (8183ms)
+[2026-12-26T07:23:34.163Z] [INFO] [W0] [C21852428] [Admin] → Verify Categories page loaded successfully
+[2026-12-26T07:23:34.313Z] [INFO] [W0] [C21852428] [Admin] ✓ Categories page loaded successfully verified (150ms)
+[2026-12-26T07:23:34.325Z] [INFO] [W0] [C21852428] [Admin] → Get current URL
+[2026-12-26T07:23:34.326Z] [INFO] [W0] [C21852428] [Admin] ✓ Get current URL (1ms)
+[2026-12-26T07:23:34.331Z] [INFO] [W0] [C21852428] [Admin] → Verify left navigation menu links
+[2026-12-26T07:23:34.589Z] [INFO] [W0] [C21852428] [Admin] ✓ left navigation menu links verified (258ms)
+[2026-12-26T07:23:34.594Z] [INFO] [W0] [C21852428] [Admin] → Verify Add Category button is visible
+[2026-12-26T07:23:34.625Z] [INFO] [W0] [C21852428] [Admin] ✓ Add Category button is visible (30ms)
+[2026-12-26T07:23:34.628Z] [INFO] [W0] [C21852428] [Admin] → Verify Import Categories button is visible
+[2026-12-26T07:23:34.637Z] [INFO] [W0] [C21852428] [Admin] ✓ Import Categories button is visible (9ms)
+[2026-12-26T07:23:34.641Z] [INFO] [W0] [C21852428] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:23:34.650Z] [INFO] [W0] [C21852428] [Admin] ✓ Categories grid contains records verified (9ms)
+[2026-12-26T07:23:34.652Z] [INFO] [W0] [C21852428] [Admin] → Verify Associated Courses help icon is visible
+[2026-12-26T07:23:34.659Z] [INFO] [W0] [C21852428] [Admin] ✓ Associated Courses help icon is visible (7ms)
+[2026-12-26T07:23:34.661Z] [INFO] [W0] [C21852428] [Admin] → Hover Associated Courses help icon
+[2026-12-26T07:23:34.721Z] [INFO] [W0] [C21852428] [Admin] ✓ Hover Associated Courses help icon (60ms)
+[2026-12-26T07:23:34.721Z] [INFO] [W0] [C21852428] [Admin] → Verify Tooltip is visible
+[2026-12-26T07:23:34.745Z] [INFO] [W0] [C21852428] [Admin] ✓ Tooltip is visible (24ms)
+[2026-12-26T07:23:34.746Z] [INFO] [W0] [C21852428] [Admin] → Verify Associated Courses help tooltip is displayed
+[2026-12-26T07:23:34.789Z] [INFO] [W0] [C21852428] [Admin] ✓ Associated Courses help tooltip is displayed verified (43ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852428]
+Status: PASSED
+Duration: 9084ms
+────────────────────────────────────────────────────────

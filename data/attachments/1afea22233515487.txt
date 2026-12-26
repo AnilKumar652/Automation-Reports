@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:58:46.696Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2026-12-26T06:58:50.094Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (3398ms)
+[2026-12-26T06:58:50.095Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2026-12-26T06:58:51.098Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (1003ms)
+[2026-12-26T06:58:51.109Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2026-12-26T06:58:53.337Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (2228ms)
+[2026-12-26T06:58:53.338Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2026-12-26T06:58:54.206Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (868ms)
+[2026-12-26T06:58:54.210Z] [INFO] [W0] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2026-12-26T06:58:57.859Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (3649ms)
+[2026-12-26T06:58:57.860Z] [INFO] [W0] [C77675] [Admin] → Create fire station "Ryanfield Fire Station"
+[2026-12-26T06:59:00.507Z] [INFO] [W0] [C77675] [Admin] ✓ Create fire station "Ryanfield Fire Station" (2647ms)
+[2026-12-26T06:59:00.511Z] [INFO] [W0] [C77675] [Admin] → Search fire stations by name "Ryanfield Fire Station"
+[2026-12-26T06:59:05.303Z] [INFO] [W0] [C77675] [Admin] ✓ Search fire stations by name "Ryanfield Fire Station" (4796ms)
+[2026-12-26T06:59:05.303Z] [INFO] [W0] [C77675] [Admin] → Fire Station Row Visible
+[2026-12-26T06:59:05.320Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Row Visible (17ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: PASSED
+Duration: 19057ms
+────────────────────────────────────────────────────────

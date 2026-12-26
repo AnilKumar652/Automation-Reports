@@ -1,0 +1,11 @@
+[2026-12-26T06:33:46.852Z] [ERROR] [W1] [C5877543] [Admin] ✗ Wait until Organization row for "Senior Assurance Director" is visible (60014ms)
+[2026-12-26T06:33:46.852Z] [ERROR] [W1] [C5877543] Locator: role=gridcell[name="Senior Assurance Director"i]
+[2026-12-26T06:33:46.852Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Senior Assurance Director"i]') to be visible
+
+[2026-12-26T06:33:46.854Z] [ERROR] [W1] [C5877543] [Admin] ✗ Add organization position "Senior Assurance Director" (61226ms)
+[2026-12-26T06:33:46.854Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Senior Assurance Director"i]') to be visible
+

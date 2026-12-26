@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7135673]
+Title: Verify clone action duplicates a credential successfully
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:58:09.518Z] [INFO] [W0] [C7135673] [Admin] → Open Agency Credentials page
+[2026-12-26T06:58:15.451Z] [INFO] [W0] [C7135673] [Admin] ✓ Open Agency Credentials page (5933ms)
+[2026-12-26T06:58:15.454Z] [INFO] [W0] [C7135673] [Admin] → Verify Agency Credentials page is ready
+[2026-12-26T06:58:21.562Z] [INFO] [W0] [C7135673] [Admin] ✓ Agency Credentials page is ready (6108ms)
+[2026-12-26T06:58:21.567Z] [INFO] [W0] [C7135673] [Admin] → Create agency credential "large language models License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7135673]
+Status: FAILED
+Duration: 28661ms
+[2026-12-26T06:58:37.838Z] [ERROR] [W0] [C7135673] [object Object]
+────────────────────────────────────────────────────────

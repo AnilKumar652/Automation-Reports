@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:27:02.591Z] [INFO] [W1] [C21852432] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:27:12.176Z] [INFO] [W1] [C21852432] [Admin] ✓ Open Training Setup Categories page (9585ms)
+[2026-12-26T07:27:12.184Z] [INFO] [W1] [C21852432] [Admin] → Create category "Pollich - Sanford Sleek Computers"
+[2026-12-26T07:27:13.767Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Pollich - Sanford Sleek Computers" (1583ms)
+[2026-12-26T07:27:13.768Z] [INFO] [W1] [C21852432] [Admin] → Create category "Pollich - Sanford Rustic Toys"
+[2026-12-26T07:27:14.596Z] [INFO] [W1] [C21852432] [Admin] ✓ Create category "Pollich - Sanford Rustic Toys" (828ms)
+[2026-12-26T07:27:14.596Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:27:14.905Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (309ms)
+[2026-12-26T07:27:14.906Z] [INFO] [W1] [C21852432] [Admin] → Search categories by name "Pollich - Sanford" (matching results)
+[2026-12-26T07:27:15.829Z] [INFO] [W1] [C21852432] [Admin] ✓ Search categories by name "Pollich - Sanford" (matching results) (923ms)
+[2026-12-26T07:27:15.830Z] [INFO] [W1] [C21852432] [Admin] → Visible Category Names
+[2026-12-26T07:27:15.862Z] [INFO] [W1] [C21852432] [Admin] ✓ Visible Category Names (32ms)
+[2026-12-26T07:27:15.867Z] [INFO] [W1] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2026-12-26T07:27:15.964Z] [INFO] [W1] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (97ms)
+[2026-12-26T07:27:15.965Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:27:15.992Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (27ms)
+[2026-12-26T07:27:15.993Z] [INFO] [W1] [C21852432] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:27:16.003Z] [INFO] [W1] [C21852432] [Admin] ✓ Categories grid contains records verified (10ms)
+[2026-12-26T07:27:16.003Z] [INFO] [W1] [C21852432] [Admin] → Toggle Header Row Selection
+[2026-12-26T07:27:16.375Z] [INFO] [W1] [C21852432] [Admin] ✓ Toggle Header Row Selection (372ms)
+[2026-12-26T07:27:16.376Z] [INFO] [W1] [C21852432] [Admin] → Selected Category Row Count
+[2026-12-26T07:27:16.415Z] [INFO] [W1] [C21852432] [Admin] ✓ Selected Category Row Count (39ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852432]
+Status: FAILED
+Duration: 14650ms
+[2026-12-26T07:27:16.482Z] [ERROR] [W1] [C21852432] [object Object]
+────────────────────────────────────────────────────────

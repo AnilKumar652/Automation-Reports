@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22779515]
+Title: Verify apparatus can be created successfully with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:35:03.749Z] [INFO] [W0] [C22779515] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-26T06:35:07.315Z] [INFO] [W0] [C22779515] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (3566ms)
+[2026-12-26T06:35:07.315Z] [INFO] [W0] [C22779515] [Admin] → Create apparatus group "West Sussex Team"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22779515]
+Status: FAILED
+Duration: 66486ms
+[2026-12-26T06:36:09.914Z] [ERROR] [W0] [C22779515] [object Object]
+────────────────────────────────────────────────────────

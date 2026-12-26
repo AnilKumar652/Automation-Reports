@@ -1,0 +1,16 @@
+[2026-12-26T06:37:53.104Z] [ERROR] [W1] [C45556] [Admin] ✗ Wait until Asset management setup list row for "Berkshire Unit" is visible (60021ms)
+[2026-12-26T06:37:53.104Z] [ERROR] [W1] [C45556] Locator: role=cell[name="Berkshire Unit"i]
+[2026-12-26T06:37:53.104Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Berkshire Unit"i]') to be visible
+
+[2026-12-26T06:37:53.104Z] [ERROR] [W1] [C45556] [Admin] ✗ Save apparatus group "Berkshire Unit" (60174ms)
+[2026-12-26T06:37:53.104Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Berkshire Unit"i]') to be visible
+
+[2026-12-26T06:37:53.105Z] [ERROR] [W1] [C45556] [Admin] ✗ Create apparatus group "Berkshire Unit" (62573ms)
+[2026-12-26T06:37:53.105Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Berkshire Unit"i]') to be visible
+

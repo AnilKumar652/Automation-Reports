@@ -1,0 +1,10 @@
+[2026-12-26T06:42:14.540Z] [ERROR] [W0] [C22181793] [Admin] ✗ Select first available linked training plan (10042ms)
+[2026-12-26T06:42:14.541Z] [ERROR] [W0] [C22181793] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-26T06:42:14.541Z] [ERROR] [W0] [C22181793] [Admin] ✗ Create agency credential "convergence License" (12457ms)
+[2026-12-26T06:42:14.541Z] [ERROR] [W0] [C22181793] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

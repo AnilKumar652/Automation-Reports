@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45556]
+Title: Create Apparatus Groups
+────────────────────────────────────────────────────────
+[2026-12-26T06:35:25.760Z] [INFO] [W1] [C45556] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-26T06:35:29.539Z] [INFO] [W1] [C45556] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (3779ms)
+[2026-12-26T06:35:29.540Z] [INFO] [W1] [C45556] [Admin] → Is Apparatus Groups List Ready
+[2026-12-26T06:35:29.852Z] [INFO] [W1] [C45556] [Admin] ✓ Is Apparatus Groups List Ready (312ms)
+[2026-12-26T06:35:29.864Z] [INFO] [W1] [C45556] [Admin] → Create apparatus group "Surrey Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45556]
+Status: FAILED
+Duration: 66639ms
+[2026-12-26T06:36:32.081Z] [ERROR] [W1] [C45556] [object Object]
+────────────────────────────────────────────────────────

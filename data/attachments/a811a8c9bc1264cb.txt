@@ -1,0 +1,4 @@
+[2026-12-26T06:57:21.025Z] [ERROR] [W1] [C7106606] [Admin] ✗ Toggle Credential Autogenerate (10166ms)
+[2026-12-26T06:57:21.025Z] [ERROR] [W1] [C7106606] page.waitForFunction: Timeout 10000ms exceeded.
+[2026-12-26T06:57:21.025Z] [ERROR] [W1] [C7106606] [Admin] ✗ Create agency credential "architectures License" (12417ms)
+[2026-12-26T06:57:21.025Z] [ERROR] [W1] [C7106606] page.waitForFunction: Timeout 10000ms exceeded.

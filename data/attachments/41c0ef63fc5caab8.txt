@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:25:14.857Z] [INFO] [W0] [C21852431] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:25:26.140Z] [INFO] [W0] [C21852431] [Admin] ✓ Open Training Setup Categories page (11283ms)
+[2026-12-26T07:25:26.141Z] [INFO] [W0] [C21852431] [Admin] → Create category "Recycled Shoes"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852431]
+Status: FAILED
+Duration: 72940ms
+[2026-12-26T07:26:27.432Z] [ERROR] [W0] [C21852431] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,10 @@
+[2026-12-26T06:55:59.567Z] [ERROR] [W1] [C58129] [Admin] ✗ Enable Personnel Record for "halFD@firstduesizeup.com" (30777ms)
+[2026-12-26T06:55:59.567Z] [ERROR] [W1] [C58129] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+
+[2026-12-26T06:55:59.567Z] [ERROR] [W1] [C58129] [Admin] ✗ Prepare and assign credential "ROI License" to personnel "Ravi Last" (32923ms)
+[2026-12-26T06:55:59.569Z] [ERROR] [W1] [C58129] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+

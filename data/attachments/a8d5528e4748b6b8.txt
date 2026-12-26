@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58114]
+Title: Verify third edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:54:42.635Z] [INFO] [W1] [C58114] [Admin] → Prepare and assign credential "metrics Certificate" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58114]
+Status: FAILED
+Duration: 34038ms
+[2026-12-26T06:55:16.436Z] [ERROR] [W1] [C58114] [object Object]
+────────────────────────────────────────────────────────

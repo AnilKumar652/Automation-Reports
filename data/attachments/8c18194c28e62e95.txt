@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22670980]
+Title: Verify pagination and page size controls display on My Credentials grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:13:00.767Z] [INFO] [W1] [C22670980] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22670980]
+Status: FAILED
+Duration: 61132ms
+[2026-12-26T07:14:01.186Z] [ERROR] [W1] [C22670980] [object Object]
+────────────────────────────────────────────────────────

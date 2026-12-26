@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5883872]
+Title: Verify unique credential ID validation
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:55:58.123Z] [INFO] [W0] [C5883872] [Admin] → Open Agency Credentials page
+[2026-12-26T06:56:01.738Z] [INFO] [W0] [C5883872] [Admin] ✓ Open Agency Credentials page (3616ms)
+[2026-12-26T06:56:01.738Z] [INFO] [W0] [C5883872] [Admin] → Verify Agency Credentials page is ready
+[2026-12-26T06:56:01.782Z] [INFO] [W0] [C5883872] [Admin] ✓ Agency Credentials page is ready (44ms)
+[2026-12-26T06:56:01.793Z] [INFO] [W0] [C5883872] [Admin] → Create agency credential "mindshare License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5883872]
+Status: FAILED
+Duration: 22478ms
+[2026-12-26T06:56:20.313Z] [ERROR] [W0] [C5883872] [object Object]
+────────────────────────────────────────────────────────

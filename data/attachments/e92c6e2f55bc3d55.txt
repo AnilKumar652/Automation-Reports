@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877543]
+Title: Verify user can add an organization position
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:32:39.551Z] [INFO] [W1] [C5877543] [Admin] → Open Agency Setup Organization page
+[2026-12-26T06:32:43.336Z] [INFO] [W1] [C5877543] [Admin] ✓ Open Agency Setup Organization page (3785ms)
+[2026-12-26T06:32:43.337Z] [INFO] [W1] [C5877543] [Admin] → Is Agency Setup Organization Ready
+[2026-12-26T06:32:43.421Z] [INFO] [W1] [C5877543] [Admin] ✓ Is Agency Setup Organization Ready (84ms)
+[2026-12-26T06:32:43.422Z] [INFO] [W1] [C5877543] [Admin] → Select Organization Positions tab
+[2026-12-26T06:32:45.627Z] [INFO] [W1] [C5877543] [Admin] ✓ Select Organization Positions tab (2205ms)
+[2026-12-26T06:32:45.628Z] [INFO] [W1] [C5877543] [Admin] → Add organization position "Senior Assurance Director"

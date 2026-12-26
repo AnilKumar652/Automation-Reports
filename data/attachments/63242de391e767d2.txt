@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C52162]
+Title: Verify credential status in Personnel matches Training Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:48:01.639Z] [INFO] [W1] [C52162] [Admin] → Prepare and assign credential "smart contracts License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C52162]
+Status: FAILED
+Duration: 38692ms
+[2026-12-26T06:48:39.991Z] [ERROR] [W1] [C52162] [object Object]
+────────────────────────────────────────────────────────

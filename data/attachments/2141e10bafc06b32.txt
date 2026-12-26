@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C10485260]
+Title: Verify autogenerate toggle for same credential type across different clients
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:40:18.807Z] [INFO] [W0] [C10485260] [Admin] → Open Agency Credentials page
+[2026-12-26T06:40:21.406Z] [INFO] [W0] [C10485260] [Admin] ✓ Open Agency Credentials page (2599ms)
+[2026-12-26T06:40:21.406Z] [INFO] [W0] [C10485260] [Admin] → Verify Agency Credentials page is ready
+[2026-12-26T06:40:21.485Z] [INFO] [W0] [C10485260] [Admin] ✓ Agency Credentials page is ready (79ms)
+[2026-12-26T06:40:21.490Z] [INFO] [W0] [C10485260] [Admin] → Create agency credential "networks License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C10485260]
+Status: FAILED
+Duration: 17492ms
+[2026-12-26T06:40:36.178Z] [ERROR] [W0] [C10485260] [object Object]
+────────────────────────────────────────────────────────

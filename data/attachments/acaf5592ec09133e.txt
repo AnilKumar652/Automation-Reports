@@ -1,0 +1,34 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852435]
+Title: Verify combined filters by date range, creator, active status, topics, and courses refine the category grid
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:28:40.445Z] [INFO] [W1] [C21852435] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:28:46.808Z] [INFO] [W1] [C21852435] [Admin] ✓ Open Training Setup Categories page (6363ms)
+[2026-12-26T07:28:46.817Z] [INFO] [W1] [C21852435] [Admin] → Create category "Refined Kids"
+[2026-12-26T07:28:47.954Z] [INFO] [W1] [C21852435] [Admin] ✓ Create category "Refined Kids" (1137ms)
+[2026-12-26T07:28:47.954Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:28:48.037Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (83ms)
+[2026-12-26T07:28:48.037Z] [INFO] [W1] [C21852435] [Admin] → Search categories by name "Refined Kids" (exact match)
+[2026-12-26T07:28:48.829Z] [INFO] [W1] [C21852435] [Admin] ✓ Search categories by name "Refined Kids" (exact match) (792ms)
+[2026-12-26T07:28:48.829Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:28:48.858Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (29ms)
+[2026-12-26T07:28:48.860Z] [INFO] [W1] [C21852435] [Admin] → Visible Category Names
+[2026-12-26T07:28:48.912Z] [INFO] [W1] [C21852435] [Admin] ✓ Visible Category Names (52ms)
+[2026-12-26T07:28:48.919Z] [INFO] [W1] [C21852435] [Admin] → Change category Is Active filter to "No"
+[2026-12-26T07:28:49.923Z] [INFO] [W1] [C21852435] [Admin] ✓ Change category Is Active filter to "No" (1004ms)
+[2026-12-26T07:28:49.924Z] [INFO] [W1] [C21852435] [Admin] → Read the applied Is Active filter value from the filter tag
+[2026-12-26T07:28:50.011Z] [INFO] [W1] [C21852435] [Admin] ✓ Read the applied Is Active filter value from the filter tag (87ms)
+[2026-12-26T07:28:50.012Z] [INFO] [W1] [C21852435] [Admin] → Clear category filters and restore the default grid
+[2026-12-26T07:28:50.365Z] [INFO] [W1] [C21852435] [Admin] ✓ Clear category filters and restore the default grid (353ms)
+[2026-12-26T07:28:50.366Z] [INFO] [W1] [C21852435] [Admin] → Open category filters panel
+[2026-12-26T07:28:50.954Z] [INFO] [W1] [C21852435] [Admin] ✓ Open category filters panel (588ms)
+[2026-12-26T07:28:50.955Z] [INFO] [W1] [C21852435] [Admin] → Category Search Field Value
+[2026-12-26T07:28:51.007Z] [INFO] [W1] [C21852435] [Admin] ✓ Category Search Field Value (52ms)
+[2026-12-26T07:28:51.008Z] [INFO] [W1] [C21852435] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:28:51.031Z] [INFO] [W1] [C21852435] [Admin] ✓ Categories grid contains records verified (23ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852435]
+Status: PASSED
+Duration: 10903ms
+────────────────────────────────────────────────────────

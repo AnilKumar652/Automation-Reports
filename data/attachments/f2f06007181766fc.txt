@@ -1,0 +1,7 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C78340]
+Title: Equipment List - Create an Equipment
+────────────────────────────────────────────────────────
+[2026-12-26T06:58:35.210Z] [INFO] [W1] [C78340] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-26T06:58:38.743Z] [INFO] [W1] [C78340] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3533ms)
+[2026-12-26T06:58:38.743Z] [INFO] [W1] [C78340] [Admin] → Create equipment group "Avon Unit"

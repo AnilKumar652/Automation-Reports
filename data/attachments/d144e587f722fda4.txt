@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181793]
+Title: Verify State / Province is optional when creating a credential from Setup
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:41:50.005Z] [INFO] [W0] [C22181793] [Admin] → Open Agency Credentials page
+[2026-12-26T06:42:01.402Z] [INFO] [W0] [C22181793] [Admin] ✓ Open Agency Credentials page (11397ms)
+[2026-12-26T06:42:01.402Z] [INFO] [W0] [C22181793] [Admin] → Verify Agency Credentials page is ready
+[2026-12-26T06:42:01.437Z] [INFO] [W0] [C22181793] [Admin] ✓ Agency Credentials page is ready (35ms)
+[2026-12-26T06:42:01.441Z] [INFO] [W0] [C22181793] [Admin] → Open Add Credential form
+[2026-12-26T06:42:02.040Z] [INFO] [W0] [C22181793] [Admin] ✓ Open Add Credential form (599ms)
+[2026-12-26T06:42:02.040Z] [INFO] [W0] [C22181793] [Admin] → State Province Mandatory Indicator
+[2026-12-26T06:42:02.080Z] [INFO] [W0] [C22181793] [Admin] ✓ State Province Mandatory Indicator (40ms)
+[2026-12-26T06:42:02.084Z] [INFO] [W0] [C22181793] [Admin] → Create agency credential "convergence License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181793]
+Status: FAILED
+Duration: 25248ms
+[2026-12-26T06:42:14.600Z] [ERROR] [W0] [C22181793] [object Object]
+────────────────────────────────────────────────────────

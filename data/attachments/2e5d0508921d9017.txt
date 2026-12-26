@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:32:14.766Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2026-12-26T06:32:22.541Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (7775ms)
+[2026-12-26T06:32:22.549Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2026-12-26T06:32:25.482Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (2933ms)
+[2026-12-26T06:32:25.490Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2026-12-26T06:32:25.746Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (256ms)
+[2026-12-26T06:32:25.746Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Health"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 72974ms
+[2026-12-26T06:33:27.294Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2026-12-26T06:37:41.689Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-26T06:37:44.899Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3211ms)
+[2026-12-26T06:37:44.905Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2026-12-26T06:37:45.022Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (117ms)
+[2026-12-26T06:37:45.032Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "East Sussex Unit"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 66375ms
+[2026-12-26T06:38:47.801Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,16 @@
+[2026-12-26T06:36:09.855Z] [ERROR] [W0] [C22779515] [Admin] ✗ Wait until Asset management setup list row for "West Sussex Team" is visible (60004ms)
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] Locator: role=cell[name="West Sussex Team"i]
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Sussex Team"i]') to be visible
+
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] [Admin] ✗ Save apparatus group "West Sussex Team" (60212ms)
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Sussex Team"i]') to be visible
+
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] [Admin] ✗ Create apparatus group "West Sussex Team" (62541ms)
+[2026-12-26T06:36:09.856Z] [ERROR] [W0] [C22779515] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Sussex Team"i]') to be visible
+

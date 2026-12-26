@@ -1,0 +1,13 @@
+[2026-12-26T06:43:36.307Z] [ERROR] [W0] [C22181795] [Super Admin] ✗ Wait until Save global credential button is hidden (60023ms)
+[2026-12-26T06:43:36.311Z] [ERROR] [W0] [C22181795] Locator: [data-testid="global-credential-form-save"]
+[2026-12-26T06:43:36.311Z] [ERROR] [W0] [C22181795] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    123 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+
+[2026-12-26T06:43:36.312Z] [ERROR] [W0] [C22181795] [Super Admin] ✗ Create global credential "relationships Credential" (66515ms)
+[2026-12-26T06:43:36.312Z] [ERROR] [W0] [C22181795] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    123 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+

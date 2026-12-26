@@ -1,0 +1,10 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22807562]
+Title: Open view course modal for targeted course when clicking Enroll on My Training Plan requirement
+────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22807562]
+Status: FAILED
+Duration: 546ms
+[2026-12-26T07:20:32.145Z] [ERROR] [W0] [C22807562] [object Object]
+────────────────────────────────────────────────────────

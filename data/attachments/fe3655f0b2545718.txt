@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58129]
+Title: Verify personnel removal from Admin Users reflects in Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:56:11.589Z] [INFO] [W1] [C58129] [Admin] → Prepare and assign credential "ROI Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58129]
+Status: FAILED
+Duration: 36048ms
+[2026-12-26T06:56:47.458Z] [ERROR] [W1] [C58129] [object Object]
+────────────────────────────────────────────────────────

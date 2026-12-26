@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22779515]
+Title: Verify apparatus can be created successfully with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:36:21.980Z] [INFO] [W0] [C22779515] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2026-12-26T06:36:26.893Z] [INFO] [W0] [C22779515] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (4913ms)
+[2026-12-26T06:36:26.894Z] [INFO] [W0] [C22779515] [Admin] → Create apparatus group "Hampshire Unit"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22779515]
+Status: FAILED
+Duration: 68182ms
+[2026-12-26T06:37:29.906Z] [ERROR] [W0] [C22779515] [object Object]
+────────────────────────────────────────────────────────

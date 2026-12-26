@@ -1,0 +1,16 @@
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] [Admin] ✗ Wait until Asset management setup list row for "East Sussex Unit" is visible (60004ms)
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] Locator: role=cell[name="East Sussex Unit"i]
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="East Sussex Unit"i]') to be visible
+
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] [Admin] ✗ Save equipment group "East Sussex Unit" (60135ms)
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="East Sussex Unit"i]') to be visible
+
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] [Admin] ✗ Create equipment group "East Sussex Unit" (62717ms)
+[2026-12-26T06:38:47.749Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="East Sussex Unit"i]') to be visible
+

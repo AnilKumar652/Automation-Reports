@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7135673]
+Title: Verify clone action duplicates a credential successfully
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:57:43.877Z] [INFO] [W0] [C7135673] [Admin] → Open Agency Credentials page
+[2026-12-26T06:57:48.634Z] [INFO] [W0] [C7135673] [Admin] ✓ Open Agency Credentials page (4757ms)
+[2026-12-26T06:57:48.640Z] [INFO] [W0] [C7135673] [Admin] → Verify Agency Credentials page is ready
+[2026-12-26T06:57:48.670Z] [INFO] [W0] [C7135673] [Admin] ✓ Agency Credentials page is ready (30ms)
+[2026-12-26T06:57:48.678Z] [INFO] [W0] [C7135673] [Admin] → Create agency credential "models Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7135673]
+Status: FAILED
+Duration: 19556ms
+[2026-12-26T06:58:03.103Z] [ERROR] [W0] [C7135673] [object Object]
+────────────────────────────────────────────────────────

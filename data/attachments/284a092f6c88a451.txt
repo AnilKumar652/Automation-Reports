@@ -1,0 +1,13 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C78340]
+Title: Equipment List - Create an Equipment
+────────────────────────────────────────────────────────
+[2026-12-26T06:59:57.068Z] [INFO] [W1] [C78340] [Admin] → Open Asset Management Setup Equipment Groups page
+[2026-12-26T07:00:02.156Z] [INFO] [W1] [C78340] [Admin] ✓ Open Asset Management Setup Equipment Groups page (5088ms)
+[2026-12-26T07:00:02.157Z] [INFO] [W1] [C78340] [Admin] → Create equipment group "Hertfordshire Unit"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C78340]
+Status: FAILED
+Duration: 69057ms
+[2026-12-26T07:01:05.846Z] [ERROR] [W1] [C78340] [object Object]
+────────────────────────────────────────────────────────

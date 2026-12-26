@@ -1,0 +1,16 @@
+[2026-12-26T06:40:28.480Z] [ERROR] [W1] [C45059] [Admin] ✗ Wait until Asset management setup list row for "Isle of Wight Team" is visible (60025ms)
+[2026-12-26T06:40:28.480Z] [ERROR] [W1] [C45059] Locator: role=cell[name="Isle of Wight Team"i]
+[2026-12-26T06:40:28.481Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Isle of Wight Team"i]') to be visible
+
+[2026-12-26T06:40:28.481Z] [ERROR] [W1] [C45059] [Admin] ✗ Save location group "Isle of Wight Team" (60176ms)
+[2026-12-26T06:40:28.481Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Isle of Wight Team"i]') to be visible
+
+[2026-12-26T06:40:28.481Z] [ERROR] [W1] [C45059] [Admin] ✗ Create location group "Isle of Wight Team" (62059ms)
+[2026-12-26T06:40:28.481Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Isle of Wight Team"i]') to be visible
+

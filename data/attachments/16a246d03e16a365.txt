@@ -1,0 +1,23 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:29:02.610Z] [INFO] [W1] [C22680549] [Admin] → Open Training Setup Categories page
+[2026-12-26T07:29:09.136Z] [INFO] [W1] [C22680549] [Admin] ✓ Open Training Setup Categories page (6526ms)
+[2026-12-26T07:29:09.141Z] [INFO] [W1] [C22680549] [Admin] → Create category "Fantastic Home"
+[2026-12-26T07:29:10.509Z] [INFO] [W1] [C22680549] [Admin] ✓ Create category "Fantastic Home" (1368ms)
+[2026-12-26T07:29:10.509Z] [INFO] [W1] [C22680549] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:29:10.559Z] [INFO] [W1] [C22680549] [Admin] ✓ Categories grid contains records verified (50ms)
+[2026-12-26T07:29:10.559Z] [INFO] [W1] [C22680549] [Admin] → Open Import Categories Modal
+[2026-12-26T07:29:10.717Z] [INFO] [W1] [C22680549] [Admin] ✓ Open Import Categories Modal (158ms)
+[2026-12-26T07:29:10.718Z] [INFO] [W1] [C22680549] [Admin] → Is Import Modal Open
+[2026-12-26T07:29:10.748Z] [INFO] [W1] [C22680549] [Admin] ✓ Is Import Modal Open (30ms)
+[2026-12-26T07:29:10.750Z] [INFO] [W1] [C22680549] [Admin] → Read Import Categories help text
+[2026-12-26T07:29:10.793Z] [INFO] [W1] [C22680549] [Admin] ✓ Read Import Categories help text (43ms)
+[2026-12-26T07:29:10.795Z] [INFO] [W1] [C22680549] [Admin] → Upload categories import file "/home/runner/work/playwright-screenplay/playwright-screenplay/test-assets/training-setup/categories-non-csv.txt"
+[2026-12-26T07:29:10.900Z] [INFO] [W1] [C22680549] [Admin] ✓ Upload categories import file "/home/runner/work/playwright-screenplay/playwright-screenplay/test-assets/training-setup/categories-non-csv.txt" (105ms)
+[2026-12-26T07:29:10.901Z] [INFO] [W1] [C22680549] [Admin] → Read Import Categories validation messages
+[2026-12-26T07:29:10.980Z] [INFO] [W1] [C22680549] [Admin] ✓ Read Import Categories validation messages (79ms)
+[2026-12-26T07:29:10.980Z] [INFO] [W1] [C22680549] [Admin] → Verify Categories grid contains records
+[2026-12-26T07:29:10.993Z] [INFO] [W1] [C22680549] [Admin] ✓ Categories grid contains records verified (13ms)

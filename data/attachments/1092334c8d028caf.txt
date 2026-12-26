@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58112]
+Title: Verify first edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T06:53:15.408Z] [INFO] [W1] [C58112] [Admin] → Prepare and assign credential "ROI License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58112]
+Status: FAILED
+Duration: 36333ms
+[2026-12-26T06:53:51.491Z] [ERROR] [W1] [C58112] [object Object]
+────────────────────────────────────────────────────────

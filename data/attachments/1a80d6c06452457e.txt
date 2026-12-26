@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C22682822]
+Title: Verify View opens In Progress credential renewal details with progress hours
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2026-12-26T07:17:40.701Z] [INFO] [W1] [C22682822] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W1] [C22682822]
+Status: FAILED
+Duration: 61002ms
+[2026-12-26T07:18:41.106Z] [ERROR] [W1] [C22682822] [object Object]
+────────────────────────────────────────────────────────

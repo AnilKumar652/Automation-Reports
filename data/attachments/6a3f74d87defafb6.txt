@@ -1,0 +1,10 @@
+[2026-12-26T06:58:37.655Z] [ERROR] [W0] [C7135673] [Admin] ✗ Select first available linked training plan (10101ms)
+[2026-12-26T06:58:37.657Z] [ERROR] [W0] [C7135673] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2026-12-26T06:58:37.657Z] [ERROR] [W0] [C7135673] [Admin] ✗ Create agency credential "large language models License" (16090ms)
+[2026-12-26T06:58:37.657Z] [ERROR] [W0] [C7135673] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
