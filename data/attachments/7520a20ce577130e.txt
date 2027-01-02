@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58113]
+Title: Verify second edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:21:57.696Z] [INFO] [W0] [C58113] [Admin] → Prepare and assign credential "web services Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58113]
+Status: FAILED
+Duration: 37160ms
+[2027-01-02T07:22:34.612Z] [ERROR] [W0] [C58113] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22670975]
+Title: Verify saved views options are available on My Credentials page
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:35:55.379Z] [INFO] [W0] [C22670975] [User] → Open My Credentials page
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22670975]
+Status: FAILED
+Duration: 60627ms
+[2027-01-02T07:36:55.727Z] [ERROR] [W0] [C22670975] [object Object]
+────────────────────────────────────────────────────────

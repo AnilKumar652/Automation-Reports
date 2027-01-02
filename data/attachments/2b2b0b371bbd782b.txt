@@ -1,0 +1,10 @@
+[2027-01-02T07:08:35.561Z] [ERROR] [W0] [C10485260] [Admin] ✗ Select first available linked training plan (10014ms)
+[2027-01-02T07:08:35.562Z] [ERROR] [W0] [C10485260] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2027-01-02T07:08:35.562Z] [ERROR] [W0] [C10485260] [Admin] ✗ Create agency credential "synergies Certification" (15117ms)
+[2027-01-02T07:08:35.562Z] [ERROR] [W0] [C10485260] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

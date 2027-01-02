@@ -1,0 +1,16 @@
+[2027-01-02T07:07:45.288Z] [ERROR] [W1] [C45556] [Admin] ✗ Wait until Asset management setup list row for "Marion County Team" is visible (60021ms)
+[2027-01-02T07:07:45.288Z] [ERROR] [W1] [C45556] Locator: role=cell[name="Marion County Team"i]
+[2027-01-02T07:07:45.288Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marion County Team"i]') to be visible
+
+[2027-01-02T07:07:45.288Z] [ERROR] [W1] [C45556] [Admin] ✗ Save apparatus group "Marion County Team" (60214ms)
+[2027-01-02T07:07:45.289Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marion County Team"i]') to be visible
+
+[2027-01-02T07:07:45.289Z] [ERROR] [W1] [C45556] [Admin] ✗ Create apparatus group "Marion County Team" (60906ms)
+[2027-01-02T07:07:45.289Z] [ERROR] [W1] [C45556] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Marion County Team"i]') to be visible
+

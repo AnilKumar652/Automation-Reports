@@ -1,0 +1,10 @@
+[2027-01-02T07:25:55.454Z] [ERROR] [W1] [C58129] [Admin] ✗ Enable Personnel Record for "halFD@firstduesizeup.com" (33318ms)
+[2027-01-02T07:25:55.454Z] [ERROR] [W1] [C58129] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+
+[2027-01-02T07:25:55.454Z] [ERROR] [W1] [C58129] [Admin] ✗ Prepare and assign credential "paradigms License" to personnel "Ravi Last" (36311ms)
+[2027-01-02T07:25:55.454Z] [ERROR] [W1] [C58129] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+

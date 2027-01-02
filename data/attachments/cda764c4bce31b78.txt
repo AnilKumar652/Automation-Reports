@@ -1,0 +1,16 @@
+[2027-01-02T07:10:48.303Z] [ERROR] [W1] [C45059] [Admin] ✗ Wait until Asset management setup list row for "Northamptonshire Group" is visible (60028ms)
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] Locator: role=cell[name="Northamptonshire Group"i]
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Northamptonshire Group"i]') to be visible
+
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] [Admin] ✗ Save location group "Northamptonshire Group" (60230ms)
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Northamptonshire Group"i]') to be visible
+
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] [Admin] ✗ Create location group "Northamptonshire Group" (60776ms)
+[2027-01-02T07:10:48.304Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Northamptonshire Group"i]') to be visible
+

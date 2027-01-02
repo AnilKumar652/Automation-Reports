@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:24:16.955Z] [INFO] [W0] [C58122] [Admin] → Prepare and assign credential "relationships Certificate" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58122]
+Status: FAILED
+Duration: 40621ms
+[2027-01-02T07:24:57.306Z] [ERROR] [W0] [C58122] [object Object]
+────────────────────────────────────────────────────────

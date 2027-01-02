@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58123]
+Title: Create Qualifier
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:53:27.701Z] [INFO] [W0] [C58123] [Admin] → Open Scheduling Setup Qualifiers page
+[2027-01-02T07:53:34.115Z] [INFO] [W0] [C58123] [Admin] ✓ Open Scheduling Setup Qualifiers page (6414ms)
+[2027-01-02T07:53:34.117Z] [INFO] [W0] [C58123] [Admin] → Is Qualifiers Page Ready
+[2027-01-02T07:53:34.230Z] [INFO] [W0] [C58123] [Admin] ✓ Is Qualifiers Page Ready (113ms)
+[2027-01-02T07:53:34.237Z] [INFO] [W0] [C58123] [Admin] → Create qualifier "Customer Identity"
+[2027-01-02T07:53:42.975Z] [INFO] [W0] [C58123] [Admin] ✓ Create qualifier "Customer Identity" (8738ms)
+[2027-01-02T07:53:42.976Z] [INFO] [W0] [C58123] [Admin] → Qualifier Created Success Message
+[2027-01-02T07:53:43.053Z] [INFO] [W0] [C58123] [Admin] ✓ Qualifier Created Success Message (77ms)
+[2027-01-02T07:53:43.059Z] [INFO] [W0] [C58123] [Admin] → Scheduling Setup Row Visible
+[2027-01-02T07:53:43.192Z] [INFO] [W0] [C58123] [Admin] ✓ Scheduling Setup Row Visible (133ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58123]
+Status: PASSED
+Duration: 15988ms
+────────────────────────────────────────────────────────

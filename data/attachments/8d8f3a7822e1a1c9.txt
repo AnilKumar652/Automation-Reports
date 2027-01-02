@@ -1,0 +1,10 @@
+[2027-01-02T07:19:07.297Z] [ERROR] [W1] [C54657] [Admin] ✗ Select first available linked training plan (10011ms)
+[2027-01-02T07:19:07.297Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2027-01-02T07:19:07.298Z] [ERROR] [W1] [C54657] [Admin] ✗ Create agency credential "Little - Towne-1" (14984ms)
+[2027-01-02T07:19:07.298Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

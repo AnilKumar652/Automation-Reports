@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:59:24.192Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:59:31.558Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (7366ms)
+[2027-01-02T07:59:31.560Z] [INFO] [W0] [C22680549] [Admin] → Create category "Electronic Beauty"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22680549]
+Status: FAILED
+Duration: 68474ms
+[2027-01-02T08:00:32.423Z] [ERROR] [W0] [C22680549] [object Object]
+────────────────────────────────────────────────────────

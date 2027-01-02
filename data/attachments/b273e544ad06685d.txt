@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:57:06.076Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:57:16.634Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (10558ms)
+[2027-01-02T07:57:16.641Z] [INFO] [W0] [C21852432] [Admin] → Create category "Feeney, Murazik and Kunde Fantastic Music"
+[2027-01-02T07:57:18.761Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Feeney, Murazik and Kunde Fantastic Music" (2120ms)
+[2027-01-02T07:57:18.761Z] [INFO] [W0] [C21852432] [Admin] → Create category "Feeney, Murazik and Kunde Recycled Industrial"
+[2027-01-02T07:57:20.114Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Feeney, Murazik and Kunde Recycled Industrial" (1353ms)
+[2027-01-02T07:57:20.115Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:20.147Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (32ms)
+[2027-01-02T07:57:20.147Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Feeney, Murazik and Kunde" (matching results)
+[2027-01-02T07:57:21.446Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Feeney, Murazik and Kunde" (matching results) (1299ms)
+[2027-01-02T07:57:21.447Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2027-01-02T07:57:21.554Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (107ms)
+[2027-01-02T07:57:21.567Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2027-01-02T07:57:21.659Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (92ms)
+[2027-01-02T07:57:21.660Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:21.665Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (5ms)
+[2027-01-02T07:57:21.666Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:21.671Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (5ms)
+[2027-01-02T07:57:21.671Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2027-01-02T07:57:22.044Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (373ms)
+[2027-01-02T07:57:22.044Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2027-01-02T07:57:22.070Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (26ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852432]
+Status: FAILED
+Duration: 16607ms
+[2027-01-02T07:57:22.188Z] [ERROR] [W0] [C21852432] [object Object]
+────────────────────────────────────────────────────────

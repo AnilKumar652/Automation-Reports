@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58122]
+Title: Verify credential log can be removed from Personnel
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:23:34.855Z] [INFO] [W0] [C58122] [Admin] → Prepare and assign credential "solutions Credential" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58122]
+Status: FAILED
+Duration: 35319ms
+[2027-01-02T07:24:09.754Z] [ERROR] [W0] [C58122] [object Object]
+────────────────────────────────────────────────────────

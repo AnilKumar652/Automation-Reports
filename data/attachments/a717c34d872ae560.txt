@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877543]
+Title: Verify user can add an organization position
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:03:34.652Z] [INFO] [W1] [C5877543] [Admin] → Open Agency Setup Organization page
+[2027-01-02T07:03:49.451Z] [INFO] [W1] [C5877543] [Admin] ✓ Open Agency Setup Organization page (14799ms)
+[2027-01-02T07:03:49.455Z] [INFO] [W1] [C5877543] [Admin] → Is Agency Setup Organization Ready
+[2027-01-02T07:03:49.671Z] [INFO] [W1] [C5877543] [Admin] ✓ Is Agency Setup Organization Ready (216ms)
+[2027-01-02T07:03:49.676Z] [INFO] [W1] [C5877543] [Admin] → Select Organization Positions tab
+[2027-01-02T07:03:51.566Z] [INFO] [W1] [C5877543] [Admin] ✓ Select Organization Positions tab (1890ms)
+[2027-01-02T07:03:51.569Z] [INFO] [W1] [C5877543] [Admin] → Add organization position "Central Accounts Director"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877543]
+Status: FAILED
+Duration: 80509ms
+[2027-01-02T07:04:54.720Z] [ERROR] [W1] [C5877543] [object Object]
+────────────────────────────────────────────────────────

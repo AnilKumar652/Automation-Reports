@@ -1,0 +1,24 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C52160]
+Title: Verify credential creation modal displays all configured fields, controls, and default values
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:15:38.880Z] [INFO] [W0] [C52160] [Admin] → Open Agency Credentials page
+[2027-01-02T07:15:42.613Z] [INFO] [W0] [C52160] [Admin] ✓ Open Agency Credentials page (3733ms)
+[2027-01-02T07:15:42.613Z] [INFO] [W0] [C52160] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:15:43.078Z] [INFO] [W0] [C52160] [Admin] ✓ Agency Credentials page is ready (465ms)
+[2027-01-02T07:15:43.103Z] [INFO] [W0] [C52160] [Admin] → Open Add Credential form
+[2027-01-02T07:15:49.276Z] [INFO] [W0] [C52160] [Admin] ✓ Open Add Credential form (6173ms)
+[2027-01-02T07:15:49.276Z] [INFO] [W0] [C52160] [Admin] → Verify credential form controls are visible
+[2027-01-02T07:15:49.416Z] [INFO] [W0] [C52160] [Admin] ✓ Credential form controls are visible (140ms)
+[2027-01-02T07:15:49.424Z] [INFO] [W0] [C52160] [Admin] → Verify Total Hours default value
+[2027-01-02T07:15:49.458Z] [INFO] [W0] [C52160] [Admin] ✓ Total Hours default value verified (34ms)
+[2027-01-02T07:15:49.459Z] [INFO] [W0] [C52160] [Admin] → Close Credential form
+[2027-01-02T07:15:49.711Z] [INFO] [W0] [C52160] [Admin] ✓ Close Credential form (252ms)
+[2027-01-02T07:15:49.711Z] [INFO] [W0] [C52160] [Admin] → Verify Add Credential modal is closed
+[2027-01-02T07:15:49.737Z] [INFO] [W0] [C52160] [Admin] ✓ Add Credential modal is closed (26ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C52160]
+Status: PASSED
+Duration: 11695ms
+────────────────────────────────────────────────────────

@@ -1,0 +1,33 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852432]
+Title: Verify category name search matches results, Reset restores defaults, and select-all toggles row selection
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:57:25.553Z] [INFO] [W0] [C21852432] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:57:39.160Z] [INFO] [W0] [C21852432] [Admin] ✓ Open Training Setup Categories page (13607ms)
+[2027-01-02T07:57:39.167Z] [INFO] [W0] [C21852432] [Admin] → Create category "Howell, Runte and Welch Small Industrial"
+[2027-01-02T07:57:40.592Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Howell, Runte and Welch Small Industrial" (1425ms)
+[2027-01-02T07:57:40.593Z] [INFO] [W0] [C21852432] [Admin] → Create category "Howell, Runte and Welch Small Kids"
+[2027-01-02T07:57:42.004Z] [INFO] [W0] [C21852432] [Admin] ✓ Create category "Howell, Runte and Welch Small Kids" (1411ms)
+[2027-01-02T07:57:42.006Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:42.072Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (66ms)
+[2027-01-02T07:57:42.072Z] [INFO] [W0] [C21852432] [Admin] → Search categories by name "Howell, Runte and Welch" (matching results)
+[2027-01-02T07:57:43.202Z] [INFO] [W0] [C21852432] [Admin] ✓ Search categories by name "Howell, Runte and Welch" (matching results) (1130ms)
+[2027-01-02T07:57:43.202Z] [INFO] [W0] [C21852432] [Admin] → Visible Category Names
+[2027-01-02T07:57:43.219Z] [INFO] [W0] [C21852432] [Admin] ✓ Visible Category Names (17ms)
+[2027-01-02T07:57:43.224Z] [INFO] [W0] [C21852432] [Admin] → Clear category filters and restore the default grid
+[2027-01-02T07:57:43.332Z] [INFO] [W0] [C21852432] [Admin] ✓ Clear category filters and restore the default grid (108ms)
+[2027-01-02T07:57:43.332Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:43.349Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (17ms)
+[2027-01-02T07:57:43.350Z] [INFO] [W0] [C21852432] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:43.368Z] [INFO] [W0] [C21852432] [Admin] ✓ Categories grid contains records verified (17ms)
+[2027-01-02T07:57:43.368Z] [INFO] [W0] [C21852432] [Admin] → Toggle Header Row Selection
+[2027-01-02T07:57:43.790Z] [INFO] [W0] [C21852432] [Admin] ✓ Toggle Header Row Selection (422ms)
+[2027-01-02T07:57:43.791Z] [INFO] [W0] [C21852432] [Admin] → Selected Category Row Count
+[2027-01-02T07:57:43.826Z] [INFO] [W0] [C21852432] [Admin] ✓ Selected Category Row Count (35ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852432]
+Status: FAILED
+Duration: 18814ms
+[2027-01-02T07:57:43.873Z] [ERROR] [W0] [C21852432] [object Object]
+────────────────────────────────────────────────────────

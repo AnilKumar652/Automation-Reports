@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2027-01-02T07:06:50.559Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2027-01-02T07:06:55.432Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (4873ms)
+[2027-01-02T07:06:55.433Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2027-01-02T07:06:56.039Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (606ms)
+[2027-01-02T07:06:56.045Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "Kent Team"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 69283ms
+[2027-01-02T07:07:59.624Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

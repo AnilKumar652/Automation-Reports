@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5911763]
+Title: Verify filters in Training > Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:26:27.153Z] [INFO] [W0] [C5911763] [Admin] → Open Agency Credentials page
+[2027-01-02T07:26:30.541Z] [INFO] [W0] [C5911763] [Admin] ✓ Open Agency Credentials page (3388ms)
+[2027-01-02T07:26:30.541Z] [INFO] [W0] [C5911763] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:26:30.592Z] [INFO] [W0] [C5911763] [Admin] ✓ Agency Credentials page is ready (51ms)
+[2027-01-02T07:26:30.601Z] [INFO] [W0] [C5911763] [Admin] → Create agency credential "channels License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5911763]
+Status: FAILED
+Duration: 24882ms
+[2027-01-02T07:26:51.770Z] [ERROR] [W0] [C5911763] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45556]
+Title: Create Apparatus Groups
+────────────────────────────────────────────────────────
+[2027-01-02T07:06:30.751Z] [INFO] [W1] [C45556] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2027-01-02T07:06:39.996Z] [INFO] [W1] [C45556] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (9245ms)
+[2027-01-02T07:06:39.996Z] [INFO] [W1] [C45556] [Admin] → Is Apparatus Groups List Ready
+[2027-01-02T07:06:44.360Z] [INFO] [W1] [C45556] [Admin] ✓ Is Apparatus Groups List Ready (4364ms)
+[2027-01-02T07:06:44.383Z] [INFO] [W1] [C45556] [Admin] → Create apparatus group "Marion County Team"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45556]
+Status: FAILED
+Duration: 74885ms
+[2027-01-02T07:07:45.343Z] [ERROR] [W1] [C45556] [object Object]
+────────────────────────────────────────────────────────

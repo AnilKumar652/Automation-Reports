@@ -1,0 +1,8 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22680549]
+Title: Verify Import Categories rejects non-CSV and oversized files
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:58:05.953Z] [INFO] [W0] [C22680549] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:58:11.426Z] [INFO] [W0] [C22680549] [Admin] ✓ Open Training Setup Categories page (5473ms)
+[2027-01-02T07:58:11.427Z] [INFO] [W0] [C22680549] [Admin] → Create category "Fantastic Baby"

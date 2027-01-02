@@ -1,0 +1,16 @@
+[2027-01-02T07:06:32.090Z] [ERROR] [W0] [C45539] [Admin] ✗ Wait until Asset management setup list row for "Union County Group" is visible (60013ms)
+[2027-01-02T07:06:32.091Z] [ERROR] [W0] [C45539] Locator: role=cell[name="Union County Group"i]
+[2027-01-02T07:06:32.091Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Union County Group"i]') to be visible
+
+[2027-01-02T07:06:32.091Z] [ERROR] [W0] [C45539] [Admin] ✗ Save equipment group "Union County Group" (60185ms)
+[2027-01-02T07:06:32.091Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Union County Group"i]') to be visible
+
+[2027-01-02T07:06:32.091Z] [ERROR] [W0] [C45539] [Admin] ✗ Create equipment group "Union County Group" (62872ms)
+[2027-01-02T07:06:32.092Z] [ERROR] [W0] [C45539] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Union County Group"i]') to be visible
+

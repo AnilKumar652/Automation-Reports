@@ -1,0 +1,8 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:54:04.285Z] [INFO] [W1] [C21852431] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:54:10.165Z] [INFO] [W1] [C21852431] [Admin] ✓ Open Training Setup Categories page (5880ms)
+[2027-01-02T07:54:10.180Z] [INFO] [W1] [C21852431] [Admin] → Create category "Handmade Home"

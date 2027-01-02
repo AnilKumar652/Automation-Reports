@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C52164]
+Title: Verify user can edit an existing credential successfully
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:17:08.861Z] [INFO] [W0] [C52164] [Admin] → Open Agency Credentials page
+[2027-01-02T07:17:11.330Z] [INFO] [W0] [C52164] [Admin] ✓ Open Agency Credentials page (2469ms)
+[2027-01-02T07:17:11.331Z] [INFO] [W0] [C52164] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:17:11.367Z] [INFO] [W0] [C52164] [Admin] ✓ Agency Credentials page is ready (36ms)
+[2027-01-02T07:17:11.372Z] [INFO] [W0] [C52164] [Admin] → Create agency credential "niches License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C52164]
+Status: FAILED
+Duration: 16471ms
+[2027-01-02T07:17:25.053Z] [ERROR] [W0] [C52164] [object Object]
+────────────────────────────────────────────────────────

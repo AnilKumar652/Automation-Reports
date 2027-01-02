@@ -1,0 +1,10 @@
+[2027-01-02T07:19:35.920Z] [ERROR] [W1] [C54657] [Admin] ✗ Select first available linked training plan (10064ms)
+[2027-01-02T07:19:35.920Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2027-01-02T07:19:35.920Z] [ERROR] [W1] [C54657] [Admin] ✗ Create agency credential "Moore Group-1" (13094ms)
+[2027-01-02T07:19:35.920Z] [ERROR] [W1] [C54657] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

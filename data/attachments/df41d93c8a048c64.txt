@@ -1,0 +1,16 @@
+[2027-01-02T07:09:09.026Z] [ERROR] [W1] [C45059] [Admin] ✗ Wait until Asset management setup list row for "West Yorkshire Group" is visible (60009ms)
+[2027-01-02T07:09:09.026Z] [ERROR] [W1] [C45059] Locator: role=cell[name="West Yorkshire Group"i]
+[2027-01-02T07:09:09.026Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Yorkshire Group"i]') to be visible
+
+[2027-01-02T07:09:09.027Z] [ERROR] [W1] [C45059] [Admin] ✗ Save location group "West Yorkshire Group" (60242ms)
+[2027-01-02T07:09:09.027Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Yorkshire Group"i]') to be visible
+
+[2027-01-02T07:09:09.027Z] [ERROR] [W1] [C45059] [Admin] ✗ Create location group "West Yorkshire Group" (64806ms)
+[2027-01-02T07:09:09.027Z] [ERROR] [W1] [C45059] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="West Yorkshire Group"i]') to be visible
+

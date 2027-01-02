@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58112]
+Title: Verify first edit of credential in Personnel updates correctly
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:21:57.158Z] [INFO] [W1] [C58112] [Admin] → Prepare and assign credential "networks Certificate" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58112]
+Status: FAILED
+Duration: 42668ms
+[2027-01-02T07:22:39.312Z] [ERROR] [W1] [C58112] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,10 @@
+[2027-01-02T07:22:34.489Z] [ERROR] [W0] [C58113] [Admin] ✗ Enable Personnel Record for "halFD@firstduesizeup.com" (33499ms)
+[2027-01-02T07:22:34.489Z] [ERROR] [W0] [C58113] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+
+[2027-01-02T07:22:34.490Z] [ERROR] [W0] [C58113] [Admin] ✗ Prepare and assign credential "web services Certification" to personnel "Ravi Last" (36795ms)
+[2027-01-02T07:22:34.490Z] [ERROR] [W0] [C58113] locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('row', { name: /halFD@firstduesizeup.com/i }).first() to be visible
+

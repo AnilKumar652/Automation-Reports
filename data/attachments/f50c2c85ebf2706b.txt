@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877543]
+Title: Verify user can add an organization position
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:02:04.414Z] [INFO] [W1] [C5877543] [Admin] → Open Agency Setup Organization page
+[2027-01-02T07:02:12.448Z] [INFO] [W1] [C5877543] [Admin] ✓ Open Agency Setup Organization page (8034ms)
+[2027-01-02T07:02:12.452Z] [INFO] [W1] [C5877543] [Admin] → Is Agency Setup Organization Ready
+[2027-01-02T07:02:12.539Z] [INFO] [W1] [C5877543] [Admin] ✓ Is Agency Setup Organization Ready (87ms)
+[2027-01-02T07:02:12.564Z] [INFO] [W1] [C5877543] [Admin] → Select Organization Positions tab
+[2027-01-02T07:02:19.165Z] [INFO] [W1] [C5877543] [Admin] ✓ Select Organization Positions tab (6601ms)
+[2027-01-02T07:02:19.165Z] [INFO] [W1] [C5877543] [Admin] → Add organization position "Product Brand Developer"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877543]
+Status: FAILED
+Duration: 77017ms
+[2027-01-02T07:03:20.813Z] [ERROR] [W1] [C5877543] [object Object]
+────────────────────────────────────────────────────────

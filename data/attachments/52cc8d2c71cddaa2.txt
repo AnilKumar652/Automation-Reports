@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181795]
+Title: Verify Global Credential can be imported successfully from Super Admin to Agency Credentials
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:13:27.009Z] [INFO] [W0] [C22181795] [Super Admin] → Open Global Credentials page
+[2027-01-02T07:13:35.568Z] [INFO] [W0] [C22181795] [Super Admin] ✓ Open Global Credentials page (8559ms)
+[2027-01-02T07:13:35.571Z] [INFO] [W0] [C22181795] [Super Admin] → Is Global Credentials Page Ready
+[2027-01-02T07:13:35.657Z] [INFO] [W0] [C22181795] [Super Admin] ✓ Is Global Credentials Page Ready (86ms)
+[2027-01-02T07:13:35.667Z] [INFO] [W0] [C22181795] [Super Admin] → Create global credential "experiences Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181795]
+Status: FAILED
+Duration: 77530ms
+[2027-01-02T07:14:43.483Z] [ERROR] [W0] [C22181795] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852431]
+Title: Verify user can edit an existing category and persist changes from the grid
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:55:31.960Z] [INFO] [W1] [C21852431] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:55:44.731Z] [INFO] [W1] [C21852431] [Admin] ✓ Open Training Setup Categories page (12771ms)
+[2027-01-02T07:55:44.746Z] [INFO] [W1] [C21852431] [Admin] → Create category "Luxurious Home"
+[2027-01-02T07:55:48.001Z] [INFO] [W1] [C21852431] [Admin] ✓ Create category "Luxurious Home" (3255ms)
+[2027-01-02T07:55:48.001Z] [INFO] [W1] [C21852431] [Admin] → Search categories by name "Luxurious Home" (exact match)
+[2027-01-02T07:55:49.262Z] [INFO] [W1] [C21852431] [Admin] ✓ Search categories by name "Luxurious Home" (exact match) (1261ms)
+[2027-01-02T07:55:49.263Z] [INFO] [W1] [C21852431] [Admin] → Edit Category
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852431]
+Status: FAILED
+Duration: 78502ms
+[2027-01-02T07:56:49.948Z] [ERROR] [W1] [C21852431] [object Object]
+────────────────────────────────────────────────────────

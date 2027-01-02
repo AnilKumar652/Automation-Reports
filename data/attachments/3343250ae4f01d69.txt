@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C52162]
+Title: Verify credential status in Personnel matches Training Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:16:50.438Z] [INFO] [W1] [C52162] [Admin] → Prepare and assign credential "partnerships Certification" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C52162]
+Status: FAILED
+Duration: 38800ms
+[2027-01-02T07:17:28.915Z] [ERROR] [W1] [C52162] [object Object]
+────────────────────────────────────────────────────────

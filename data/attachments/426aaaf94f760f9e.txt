@@ -1,0 +1,8 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852430]
+Title: Verify user can add a category with a required name and optional associations
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:53:58.848Z] [INFO] [W0] [C21852430] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:54:10.515Z] [INFO] [W0] [C21852430] [Admin] ✓ Open Training Setup Categories page (11667ms)
+[2027-01-02T07:54:10.516Z] [INFO] [W0] [C21852430] [Admin] → Create category "Unbranded Books"

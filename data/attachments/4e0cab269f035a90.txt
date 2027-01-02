@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7135673]
+Title: Verify clone action duplicates a credential successfully
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:27:01.868Z] [INFO] [W0] [C7135673] [Admin] → Open Agency Credentials page
+[2027-01-02T07:27:04.472Z] [INFO] [W0] [C7135673] [Admin] ✓ Open Agency Credentials page (2605ms)
+[2027-01-02T07:27:04.473Z] [INFO] [W0] [C7135673] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:27:04.518Z] [INFO] [W0] [C7135673] [Admin] ✓ Agency Credentials page is ready (45ms)
+[2027-01-02T07:27:04.527Z] [INFO] [W0] [C7135673] [Admin] → Create agency credential "mindshare Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7135673]
+Status: FAILED
+Duration: 18142ms
+[2027-01-02T07:27:19.617Z] [ERROR] [W0] [C7135673] [object Object]
+────────────────────────────────────────────────────────

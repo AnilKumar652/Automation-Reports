@@ -1,0 +1,10 @@
+[2027-01-02T07:18:41.141Z] [ERROR] [W1] [C52165] [Admin] ✗ Select first available linked training plan (10095ms)
+[2027-01-02T07:18:41.143Z] [ERROR] [W1] [C52165] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+
+[2027-01-02T07:18:41.144Z] [ERROR] [W1] [C52165] [Admin] ✗ Create agency credential "supply-chains Credential" (16619ms)
+[2027-01-02T07:18:41.144Z] [ERROR] [W1] [C52165] locator.scrollIntoViewIfNeeded: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="linked_training_plan"]')
+

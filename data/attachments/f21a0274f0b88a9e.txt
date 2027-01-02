@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C10485260]
+Title: Verify autogenerate toggle for same credential type across different clients
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:08:39.580Z] [INFO] [W0] [C10485260] [Admin] → Open Agency Credentials page
+[2027-01-02T07:08:43.005Z] [INFO] [W0] [C10485260] [Admin] ✓ Open Agency Credentials page (3426ms)
+[2027-01-02T07:08:43.005Z] [INFO] [W0] [C10485260] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:08:43.057Z] [INFO] [W0] [C10485260] [Admin] ✓ Agency Credentials page is ready (52ms)
+[2027-01-02T07:08:43.062Z] [INFO] [W0] [C10485260] [Admin] → Create agency credential "communities Certification"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C10485260]
+Status: FAILED
+Duration: 20048ms
+[2027-01-02T07:08:59.358Z] [ERROR] [W0] [C10485260] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C58129]
+Title: Verify personnel removal from Admin Users reflects in Credentials
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:24:31.309Z] [INFO] [W1] [C58129] [Admin] → Prepare and assign credential "channels License" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C58129]
+Status: FAILED
+Duration: 33250ms
+[2027-01-02T07:25:04.389Z] [ERROR] [W1] [C58129] [object Object]
+────────────────────────────────────────────────────────

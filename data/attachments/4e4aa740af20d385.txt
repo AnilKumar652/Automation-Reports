@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C21852430]
+Title: Verify user can add a category with a required name and optional associations
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:55:30.518Z] [INFO] [W0] [C21852430] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:55:44.781Z] [INFO] [W0] [C21852430] [Admin] ✓ Open Training Setup Categories page (14263ms)
+[2027-01-02T07:55:44.792Z] [INFO] [W0] [C21852430] [Admin] → Create category "Rustic Tools"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C21852430]
+Status: FAILED
+Duration: 77287ms
+[2027-01-02T07:56:47.348Z] [ERROR] [W0] [C21852430] [object Object]
+────────────────────────────────────────────────────────

@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C45539]
+Title: Create/Edit Equipment Groups
+────────────────────────────────────────────────────────
+[2027-01-02T07:05:25.843Z] [INFO] [W0] [C45539] [Admin] → Open Asset Management Setup Equipment Groups page
+[2027-01-02T07:05:29.181Z] [INFO] [W0] [C45539] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3338ms)
+[2027-01-02T07:05:29.185Z] [INFO] [W0] [C45539] [Admin] → Is Equipment Groups List Ready
+[2027-01-02T07:05:29.214Z] [INFO] [W0] [C45539] [Admin] ✓ Is Equipment Groups List Ready (29ms)
+[2027-01-02T07:05:29.219Z] [INFO] [W0] [C45539] [Admin] → Create equipment group "Union County Group"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C45539]
+Status: FAILED
+Duration: 66557ms
+[2027-01-02T07:06:32.236Z] [ERROR] [W0] [C45539] [object Object]
+────────────────────────────────────────────────────────

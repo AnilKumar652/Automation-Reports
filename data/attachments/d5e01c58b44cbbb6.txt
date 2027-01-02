@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C5877541]
+Title: Verify user can add an organization shift
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T06:58:45.376Z] [INFO] [W1] [C5877541] [Admin] → Open Agency Setup Organization page
+[2027-01-02T06:58:53.459Z] [INFO] [W1] [C5877541] [Admin] ✓ Open Agency Setup Organization page (8083ms)
+[2027-01-02T06:58:53.468Z] [INFO] [W1] [C5877541] [Admin] → Is Agency Setup Organization Ready
+[2027-01-02T06:58:53.601Z] [INFO] [W1] [C5877541] [Admin] ✓ Is Agency Setup Organization Ready (133ms)
+[2027-01-02T06:58:53.612Z] [INFO] [W1] [C5877541] [Admin] → Select Organization Shift tab
+[2027-01-02T06:58:58.538Z] [INFO] [W1] [C5877541] [Admin] ✓ Select Organization Shift tab (4926ms)
+[2027-01-02T06:58:58.539Z] [INFO] [W1] [C5877541] [Admin] → Add organization shift "B Shift"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C5877541]
+Status: FAILED
+Duration: 76019ms
+[2027-01-02T07:00:01.128Z] [ERROR] [W1] [C5877541] [object Object]
+────────────────────────────────────────────────────────

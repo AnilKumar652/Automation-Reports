@@ -1,0 +1,16 @@
+[2027-01-02T07:28:54.899Z] [ERROR] [W1] [C78340] [Admin] ✗ Wait until Asset management setup list row for "Essex Group" is visible (60007ms)
+[2027-01-02T07:28:54.899Z] [ERROR] [W1] [C78340] Locator: role=cell[name="Essex Group"i]
+[2027-01-02T07:28:54.899Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Essex Group"i]') to be visible
+
+[2027-01-02T07:28:54.900Z] [ERROR] [W1] [C78340] [Admin] ✗ Save equipment group "Essex Group" (60203ms)
+[2027-01-02T07:28:54.900Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Essex Group"i]') to be visible
+
+[2027-01-02T07:28:54.900Z] [ERROR] [W1] [C78340] [Admin] ✗ Create equipment group "Essex Group" (62797ms)
+[2027-01-02T07:28:54.900Z] [ERROR] [W1] [C78340] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=cell[name="Essex Group"i]') to be visible
+

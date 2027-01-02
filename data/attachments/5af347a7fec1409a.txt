@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45556]
+Title: Create Apparatus Groups
+────────────────────────────────────────────────────────
+[2027-01-02T07:05:08.910Z] [INFO] [W1] [C45556] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2027-01-02T07:05:14.051Z] [INFO] [W1] [C45556] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (5141ms)
+[2027-01-02T07:05:14.058Z] [INFO] [W1] [C45556] [Admin] → Is Apparatus Groups List Ready
+[2027-01-02T07:05:14.160Z] [INFO] [W1] [C45556] [Admin] ✓ Is Apparatus Groups List Ready (102ms)
+[2027-01-02T07:05:14.184Z] [INFO] [W1] [C45556] [Admin] → Create apparatus group "Gwynedd County Team"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45556]
+Status: FAILED
+Duration: 71396ms
+[2027-01-02T07:06:19.845Z] [ERROR] [W1] [C45556] [object Object]
+────────────────────────────────────────────────────────

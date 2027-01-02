@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877542]
+Title: Verify user can add an organization rank
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:02:02.868Z] [INFO] [W0] [C5877542] [Admin] → Open Agency Setup Organization page
+[2027-01-02T07:02:09.943Z] [INFO] [W0] [C5877542] [Admin] ✓ Open Agency Setup Organization page (7075ms)
+[2027-01-02T07:02:09.951Z] [INFO] [W0] [C5877542] [Admin] → Is Agency Setup Organization Ready
+[2027-01-02T07:02:10.170Z] [INFO] [W0] [C5877542] [Admin] ✓ Is Agency Setup Organization Ready (219ms)
+[2027-01-02T07:02:10.189Z] [INFO] [W0] [C5877542] [Admin] → Select Organization Rank tab
+[2027-01-02T07:02:15.572Z] [INFO] [W0] [C5877542] [Admin] ✓ Select Organization Rank tab (5383ms)
+[2027-01-02T07:02:15.573Z] [INFO] [W0] [C5877542] [Admin] → Add organization rank "Battalion Chief"
+[2027-01-02T07:02:17.415Z] [INFO] [W0] [C5877542] [Admin] ✓ Add organization rank "Battalion Chief" (1842ms)
+[2027-01-02T07:02:17.415Z] [INFO] [W0] [C5877542] [Admin] → Organization Row Visible
+[2027-01-02T07:02:17.517Z] [INFO] [W0] [C5877542] [Admin] ✓ Organization Row Visible (102ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877542]
+Status: PASSED
+Duration: 15128ms
+────────────────────────────────────────────────────────

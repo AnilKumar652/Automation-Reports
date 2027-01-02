@@ -1,0 +1,18 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C5877540]
+Title: Verify user can add an organization division
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:00:20.894Z] [INFO] [W0] [C5877540] [Admin] → Open Agency Setup Organization page
+[2027-01-02T07:00:37.867Z] [INFO] [W0] [C5877540] [Admin] ✓ Open Agency Setup Organization page (16974ms)
+[2027-01-02T07:00:37.870Z] [INFO] [W0] [C5877540] [Admin] → Is Agency Setup Organization Ready
+[2027-01-02T07:00:38.006Z] [INFO] [W0] [C5877540] [Admin] ✓ Is Agency Setup Organization Ready (136ms)
+[2027-01-02T07:00:38.012Z] [INFO] [W0] [C5877540] [Admin] → Select Organization Division tab
+[2027-01-02T07:00:38.432Z] [INFO] [W0] [C5877540] [Admin] ✓ Select Organization Division tab (420ms)
+[2027-01-02T07:00:38.432Z] [INFO] [W0] [C5877540] [Admin] → Add organization division "Outdoors"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C5877540]
+Status: FAILED
+Duration: 81016ms
+[2027-01-02T07:01:41.394Z] [ERROR] [W0] [C5877540] [object Object]
+────────────────────────────────────────────────────────

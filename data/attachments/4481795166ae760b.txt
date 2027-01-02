@@ -1,0 +1,12 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C58111]
+Title: Verify credential date range displays correctly in Personnel
+Tags: @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:21:05.854Z] [INFO] [W0] [C58111] [Admin] → Prepare and assign credential "convergence Certificate" to personnel "Ravi Last"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C58111]
+Status: FAILED
+Duration: 41417ms
+[2027-01-02T07:21:47.015Z] [ERROR] [W0] [C58111] [object Object]
+────────────────────────────────────────────────────────

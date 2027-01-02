@@ -1,0 +1,7 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C78340]
+Title: Equipment List - Create an Equipment
+────────────────────────────────────────────────────────
+[2027-01-02T07:27:48.784Z] [INFO] [W1] [C78340] [Admin] → Open Asset Management Setup Equipment Groups page
+[2027-01-02T07:27:52.100Z] [INFO] [W1] [C78340] [Admin] ✓ Open Asset Management Setup Equipment Groups page (3316ms)
+[2027-01-02T07:27:52.103Z] [INFO] [W1] [C78340] [Admin] → Create equipment group "Essex Group"

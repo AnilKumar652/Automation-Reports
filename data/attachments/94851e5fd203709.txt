@@ -1,0 +1,11 @@
+[2027-01-02T07:00:00.754Z] [ERROR] [W0] [C5877540] [Admin] ✗ Wait until Organization row for "Sports" is visible (60009ms)
+[2027-01-02T07:00:00.755Z] [ERROR] [W0] [C5877540] Locator: role=gridcell[name="Sports"i]
+[2027-01-02T07:00:00.755Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Sports"i]') to be visible
+
+[2027-01-02T07:00:00.755Z] [ERROR] [W0] [C5877540] [Admin] ✗ Add organization division "Sports" (62289ms)
+[2027-01-02T07:00:00.755Z] [ERROR] [W0] [C5877540] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Sports"i]') to be visible
+

@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C54657]
+Title: Verify bulk delete removes multiple unused credentials
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:19:14.192Z] [INFO] [W1] [C54657] [Admin] → Open Agency Credentials page
+[2027-01-02T07:19:19.745Z] [INFO] [W1] [C54657] [Admin] ✓ Open Agency Credentials page (5553ms)
+[2027-01-02T07:19:19.746Z] [INFO] [W1] [C54657] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:19:22.822Z] [INFO] [W1] [C54657] [Admin] ✓ Agency Credentials page is ready (3076ms)
+[2027-01-02T07:19:22.826Z] [INFO] [W1] [C54657] [Admin] → Create agency credential "Moore Group-1"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C54657]
+Status: FAILED
+Duration: 22535ms
+[2027-01-02T07:19:36.062Z] [ERROR] [W1] [C54657] [object Object]
+────────────────────────────────────────────────────────

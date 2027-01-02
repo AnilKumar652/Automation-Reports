@@ -1,0 +1,15 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C45059]
+Title: Create/Edit Station Groups
+────────────────────────────────────────────────────────
+[2027-01-02T07:09:33.188Z] [INFO] [W1] [C45059] [Admin] → Open Asset Management Setup Location Groups page
+[2027-01-02T07:09:47.409Z] [INFO] [W1] [C45059] [Admin] ✓ Open Asset Management Setup Location Groups page (14224ms)
+[2027-01-02T07:09:47.409Z] [INFO] [W1] [C45059] [Admin] → Is Location Groups List Ready
+[2027-01-02T07:09:47.517Z] [INFO] [W1] [C45059] [Admin] ✓ Is Location Groups List Ready (108ms)
+[2027-01-02T07:09:47.528Z] [INFO] [W1] [C45059] [Admin] → Create location group "Northamptonshire Group"
+────────────────────────────────────────────────────────
+TEST END | [W1] [C45059]
+Status: FAILED
+Duration: 75935ms
+[2027-01-02T07:10:48.361Z] [ERROR] [W1] [C45059] [object Object]
+────────────────────────────────────────────────────────

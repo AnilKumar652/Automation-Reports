@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C7135673]
+Title: Verify clone action duplicates a credential successfully
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:27:27.273Z] [INFO] [W0] [C7135673] [Admin] → Open Agency Credentials page
+[2027-01-02T07:27:40.173Z] [INFO] [W0] [C7135673] [Admin] ✓ Open Agency Credentials page (12900ms)
+[2027-01-02T07:27:40.174Z] [INFO] [W0] [C7135673] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:27:40.282Z] [INFO] [W0] [C7135673] [Admin] ✓ Agency Credentials page is ready (108ms)
+[2027-01-02T07:27:40.313Z] [INFO] [W0] [C7135673] [Admin] → Create agency credential "infrastructures Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C7135673]
+Status: FAILED
+Duration: 28681ms
+[2027-01-02T07:27:55.413Z] [ERROR] [W0] [C7135673] [object Object]
+────────────────────────────────────────────────────────

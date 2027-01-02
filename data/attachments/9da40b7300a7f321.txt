@@ -1,0 +1,11 @@
+[2027-01-02T07:03:20.755Z] [ERROR] [W1] [C5877543] [Admin] ✗ Wait until Organization row for "Product Brand Developer" is visible (60010ms)
+[2027-01-02T07:03:20.756Z] [ERROR] [W1] [C5877543] Locator: role=gridcell[name="Product Brand Developer"i]
+[2027-01-02T07:03:20.756Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Product Brand Developer"i]') to be visible
+
+[2027-01-02T07:03:20.756Z] [ERROR] [W1] [C5877543] [Admin] ✗ Add organization position "Product Brand Developer" (61591ms)
+[2027-01-02T07:03:20.756Z] [ERROR] [W1] [C5877543] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('role=gridcell[name="Product Brand Developer"i]') to be visible
+

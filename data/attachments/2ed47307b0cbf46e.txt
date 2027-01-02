@@ -1,0 +1,26 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:28:15.939Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2027-01-02T07:28:20.363Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (4424ms)
+[2027-01-02T07:28:20.366Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2027-01-02T07:28:20.438Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (72ms)
+[2027-01-02T07:28:20.447Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2027-01-02T07:28:29.746Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (9299ms)
+[2027-01-02T07:28:29.747Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2027-01-02T07:28:31.639Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (1892ms)
+[2027-01-02T07:28:31.645Z] [INFO] [W0] [C77675] [Admin] → Fire Station Create Form Fields Visible
+[2027-01-02T07:28:34.625Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Create Form Fields Visible (2980ms)
+[2027-01-02T07:28:34.627Z] [INFO] [W0] [C77675] [Admin] → Create fire station "West Cristinaville Fire Station"
+[2027-01-02T07:28:40.227Z] [INFO] [W0] [C77675] [Admin] ✓ Create fire station "West Cristinaville Fire Station" (5600ms)
+[2027-01-02T07:28:40.227Z] [INFO] [W0] [C77675] [Admin] → Search fire stations by name "West Cristinaville Fire Station"
+[2027-01-02T07:28:45.818Z] [INFO] [W0] [C77675] [Admin] ✓ Search fire stations by name "West Cristinaville Fire Station" (5591ms)
+[2027-01-02T07:28:45.819Z] [INFO] [W0] [C77675] [Admin] → Fire Station Row Visible
+[2027-01-02T07:28:45.912Z] [INFO] [W0] [C77675] [Admin] ✓ Fire Station Row Visible (93ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: PASSED
+Duration: 30351ms
+────────────────────────────────────────────────────────

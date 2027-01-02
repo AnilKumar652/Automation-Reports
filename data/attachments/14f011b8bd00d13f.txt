@@ -1,0 +1,19 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C77675]
+Title: Verify user can create a fire station with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:28:01.041Z] [INFO] [W0] [C77675] [Admin] → Open Fire Station list page
+[2027-01-02T07:28:03.700Z] [INFO] [W0] [C77675] [Admin] ✓ Open Fire Station list page (2659ms)
+[2027-01-02T07:28:03.701Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station List Ready
+[2027-01-02T07:28:03.780Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station List Ready (79ms)
+[2027-01-02T07:28:03.796Z] [INFO] [W0] [C77675] [Admin] → Open new fire station form
+[2027-01-02T07:28:08.671Z] [INFO] [W0] [C77675] [Admin] ✓ Open new fire station form (4875ms)
+[2027-01-02T07:28:08.671Z] [INFO] [W0] [C77675] [Admin] → Is Fire Station Create Form Open
+[2027-01-02T07:28:09.032Z] [INFO] [W0] [C77675] [Admin] ✓ Is Fire Station Create Form Open (361ms)
+────────────────────────────────────────────────────────
+TEST END | [W0] [C77675]
+Status: FAILED
+Duration: 8328ms
+[2027-01-02T07:28:10.909Z] [ERROR] [W0] [C77675] [object Object]
+────────────────────────────────────────────────────────

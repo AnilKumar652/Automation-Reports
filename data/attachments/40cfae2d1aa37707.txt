@@ -1,0 +1,8 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22779515]
+Title: Verify apparatus can be created successfully with required fields
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:02:19.873Z] [INFO] [W0] [C22779515] [Admin] → Open Asset Management Setup Apparatus Groups page
+[2027-01-02T07:02:24.822Z] [INFO] [W0] [C22779515] [Admin] ✓ Open Asset Management Setup Apparatus Groups page (4949ms)
+[2027-01-02T07:02:24.823Z] [INFO] [W0] [C22779515] [Admin] → Create apparatus group "Oxfordshire Team"

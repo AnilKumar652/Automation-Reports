@@ -1,0 +1,13 @@
+[2027-01-02T07:14:33.252Z] [ERROR] [W1] [C22181794] [Super Admin] ✗ Wait until Save global credential button is hidden (60359ms)
+[2027-01-02T07:14:33.252Z] [ERROR] [W1] [C22181794] Locator: [data-testid="global-credential-form-save"]
+[2027-01-02T07:14:33.252Z] [ERROR] [W1] [C22181794] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    122 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+
+[2027-01-02T07:14:33.252Z] [ERROR] [W1] [C22181794] [Super Admin] ✗ Create global credential "technologies Certificate" (73122ms)
+[2027-01-02T07:14:33.252Z] [ERROR] [W1] [C22181794] locator.waitFor: Timeout 60000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="global-credential-form-save"]') to be hidden
+    122 × locator resolved to visible <button title="Save" type="button" data-v-17a65496="" data-v-3303eb08="" class="button is-large is-primary" data-testid="global-credential-form-save">…</button>
+

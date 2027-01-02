@@ -1,0 +1,36 @@
+────────────────────────────────────────────────────────
+TEST START | [W1] [C21852433]
+Title: Verify Import Categories flow, CSV sample download, column sorting, and pagination controls
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:57:11.321Z] [INFO] [W1] [C21852433] [Admin] → Open Training Setup Categories page
+[2027-01-02T07:57:23.007Z] [INFO] [W1] [C21852433] [Admin] ✓ Open Training Setup Categories page (11687ms)
+[2027-01-02T07:57:23.008Z] [INFO] [W1] [C21852433] [Admin] → Open Import Categories Modal
+[2027-01-02T07:57:23.247Z] [INFO] [W1] [C21852433] [Admin] ✓ Open Import Categories Modal (239ms)
+[2027-01-02T07:57:23.247Z] [INFO] [W1] [C21852433] [Admin] → Is Import Modal Open
+[2027-01-02T07:57:23.267Z] [INFO] [W1] [C21852433] [Admin] ✓ Is Import Modal Open (20ms)
+[2027-01-02T07:57:23.273Z] [INFO] [W1] [C21852433] [Admin] → Verify role=link[name=/Download sample spreadsheet/i] is visible
+[2027-01-02T07:57:23.285Z] [INFO] [W1] [C21852433] [Admin] ✓ role=link[name=/Download sample spreadsheet/i] is visible (12ms)
+[2027-01-02T07:57:23.286Z] [INFO] [W1] [C21852433] [Admin] → Verify role=link[name=/Download sample spreadsheet/i] is visible
+[2027-01-02T07:57:23.303Z] [INFO] [W1] [C21852433] [Admin] ✓ role=link[name=/Download sample spreadsheet/i] is visible (17ms)
+[2027-01-02T07:57:23.307Z] [INFO] [W1] [C21852433] [Admin] → Attribute
+[2027-01-02T07:57:23.336Z] [INFO] [W1] [C21852433] [Admin] ✓ Attribute (29ms)
+[2027-01-02T07:57:23.343Z] [INFO] [W1] [C21852433] [Admin] → Close Import Categories Modal
+[2027-01-02T07:57:23.555Z] [INFO] [W1] [C21852433] [Admin] ✓ Close Import Categories Modal (212ms)
+[2027-01-02T07:57:23.555Z] [INFO] [W1] [C21852433] [Admin] → Is Import Modal Open
+[2027-01-02T07:57:23.583Z] [INFO] [W1] [C21852433] [Admin] ✓ Is Import Modal Open (28ms)
+[2027-01-02T07:57:23.584Z] [INFO] [W1] [C21852433] [Admin] → Visible Category Names
+[2027-01-02T07:57:23.704Z] [INFO] [W1] [C21852433] [Admin] ✓ Visible Category Names (119ms)
+[2027-01-02T07:57:23.704Z] [INFO] [W1] [C21852433] [Admin] → Sort Categories By Column
+[2027-01-02T07:57:24.021Z] [INFO] [W1] [C21852433] [Admin] ✓ Sort Categories By Column (317ms)
+[2027-01-02T07:57:24.021Z] [INFO] [W1] [C21852433] [Admin] → Visible Category Names
+[2027-01-02T07:57:24.408Z] [INFO] [W1] [C21852433] [Admin] ✓ Visible Category Names (387ms)
+[2027-01-02T07:57:24.409Z] [INFO] [W1] [C21852433] [Admin] → Verify Categories grid contains records
+[2027-01-02T07:57:24.467Z] [INFO] [W1] [C21852433] [Admin] ✓ Categories grid contains records verified (58ms)
+[2027-01-02T07:57:24.467Z] [INFO] [W1] [C21852433] [Admin] → Verify role=button[name="Select page size"i] is visible
+[2027-01-02T07:57:24.503Z] [INFO] [W1] [C21852433] [Admin] ✓ role=button[name="Select page size"i] is visible (36ms)
+────────────────────────────────────────────────────────
+TEST END | [W1] [C21852433]
+Status: PASSED
+Duration: 13710ms
+────────────────────────────────────────────────────────

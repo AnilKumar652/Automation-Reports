@@ -1,0 +1,16 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C54656]
+Title: Verify single unused credential can be deleted
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:18:37.037Z] [INFO] [W0] [C54656] [Admin] → Open Agency Credentials page
+[2027-01-02T07:18:39.670Z] [INFO] [W0] [C54656] [Admin] ✓ Open Agency Credentials page (2633ms)
+[2027-01-02T07:18:39.671Z] [INFO] [W0] [C54656] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:18:39.748Z] [INFO] [W0] [C54656] [Admin] ✓ Agency Credentials page is ready (77ms)
+[2027-01-02T07:18:39.757Z] [INFO] [W0] [C54656] [Admin] → Create agency credential "niches Credential"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C54656]
+Status: FAILED
+Duration: 21953ms
+[2027-01-02T07:18:58.715Z] [ERROR] [W0] [C54656] [object Object]
+────────────────────────────────────────────────────────

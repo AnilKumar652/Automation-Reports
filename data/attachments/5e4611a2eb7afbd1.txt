@@ -1,0 +1,20 @@
+────────────────────────────────────────────────────────
+TEST START | [W0] [C22181792]
+Title: Verify State / Province is optional when creating a regular credential
+Tags: @smoke @regression
+────────────────────────────────────────────────────────
+[2027-01-02T07:10:06.441Z] [INFO] [W0] [C22181792] [Admin] → Open Agency Credentials page
+[2027-01-02T07:10:09.936Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Agency Credentials page (3495ms)
+[2027-01-02T07:10:09.936Z] [INFO] [W0] [C22181792] [Admin] → Verify Agency Credentials page is ready
+[2027-01-02T07:10:10.449Z] [INFO] [W0] [C22181792] [Admin] ✓ Agency Credentials page is ready (513ms)
+[2027-01-02T07:10:10.468Z] [INFO] [W0] [C22181792] [Admin] → Open Add Credential form
+[2027-01-02T07:10:13.877Z] [INFO] [W0] [C22181792] [Admin] ✓ Open Add Credential form (3409ms)
+[2027-01-02T07:10:13.878Z] [INFO] [W0] [C22181792] [Admin] → State Province Mandatory Indicator
+[2027-01-02T07:10:13.930Z] [INFO] [W0] [C22181792] [Admin] ✓ State Province Mandatory Indicator (52ms)
+[2027-01-02T07:10:13.938Z] [INFO] [W0] [C22181792] [Admin] → Create agency credential "synergies License"
+────────────────────────────────────────────────────────
+TEST END | [W0] [C22181792]
+Status: FAILED
+Duration: 20591ms
+[2027-01-02T07:10:26.739Z] [ERROR] [W0] [C22181792] [object Object]
+────────────────────────────────────────────────────────
